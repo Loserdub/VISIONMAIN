@@ -833,9 +833,46 @@ aside.author-colophon strong {
 /* ─── Section [02]: Audio Tools & DSP Suite ─── */
 .lab-tools-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 1.25rem;
 }
+
+.lab-tools-explore-wrap { display: flex; justify-content: center; padding-top: 1.5rem; padding-left: min(8vw, 5rem); }
+.lab-tools-explore {
+  position: relative;
+  isolation: isolate;
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2rem;
+  max-width: 100%;
+  padding: 0.8rem 1.25rem;
+  background: #08090a;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.5);
+  font: 600 0.7rem/1.4 var(--font-mono);
+  letter-spacing: 0.12em;
+  text-decoration: none;
+  overflow: hidden;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+.lab-tools-explore::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: #ff9f1c;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.25s ease;
+}
+.lab-tools-explore:is(:hover, :focus-visible) { color: #08090a; border-color: #ff9f1c; }
+.lab-tools-explore:is(:hover, :focus-visible)::before { transform: scaleX(1); }
+.lab-tools-explore:focus-visible { outline: 2px solid #ff9f1c; outline-offset: 4px; }
+@media (prefers-reduced-motion: reduce) {
+  .lab-tools-explore, .lab-tools-explore::before { transition: none; }
+}
+
 .lab-tool-card {
   --tool-accent: #ff9f1c;
   display: flex;
@@ -1181,3 +1218,9 @@ aside.author-colophon strong {
 }
 
 
+
+/* Homepage audio tools: linked illustrations with attached captions. */
+.lab-tool-image-card { display: flex; justify-content: flex-start; overflow: hidden; background: #08090a; }
+.lab-tool-image { display: block; width: 100%; height: auto; aspect-ratio: 1706 / 922; object-fit: contain; }
+.lab-tool-caption { flex: 1; margin: 0; padding: 0.85rem 1rem; border-top: 1px solid rgba(255,255,255,0.18); background: #08090a; color: #fff; font: 400 0.78rem/1.6 var(--font-mono); }
+.lab-tool-image-card:focus-visible { outline: 2px solid #ff9f1c; outline-offset: 4px; }

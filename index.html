@@ -573,231 +573,33 @@
       </div>
     </section>
 
-    <section class="lab-band" aria-labelledby="workflow-title">
-      <div class="lab-band-head">
-        <div class="lab-band-title-group">
-          <span class="lab-band-num">[ 01 ]</span>
-          <h2 id="workflow-title">How attestation works</h2>
-        </div>
-        <span class="lab-band-meta">3-STAGE LOCAL PROVENANCE PIPELINE</span>
-      </div>
-
-      <div class="lab-pipeline">
-        <article class="tech-card lab-step-card">
-          <div>
-            <div class="lab-step-top">
-              <span class="lab-step-index">01 // INGEST</span>
-              <span class="tech-tag tech-tag-amber">ZERO UPLOAD</span>
-            </div>
-            <h3>Open your session</h3>
-            <p>Load your DAW project container or audio stems locally in the browser across 8 supported DAW formats.</p>
-          </div>
-          <div class="lab-step-spec">
-            <span>[INPUTS]</span>
-            <strong>ALS · LPX · PTX · FLP · WAV</strong>
-          </div>
-        </article>
-
-        <article class="tech-card lab-step-card">
-          <div>
-            <div class="lab-step-top">
-              <span class="lab-step-index">02 // CLASSIFY</span>
-              <span class="tech-tag">5 AXES</span>
-            </div>
-            <h3>Review five axes</h3>
-            <p>Audit human, hybrid, and AI contributions across origination, performance, curation, sound source, and post-production.</p>
-          </div>
-          <div class="lab-step-spec">
-            <span>[CLASSIFICATION]</span>
-            <strong>H · X1-X4 · A TIERS</strong>
-          </div>
-        </article>
-
-        <article class="tech-card lab-step-card">
-          <div>
-            <div class="lab-step-top">
-              <span class="lab-step-index">03 // SEAL</span>
-              <span class="tech-tag tech-tag-platinum">SIGNED</span>
-            </div>
-            <h3>Export your report</h3>
-            <p>Generate a SHA-256 PCM essence hash and Ed25519 signature with portable documentation for labels and distributors.</p>
-          </div>
-          <div class="lab-step-spec">
-            <span>[DELIVERABLES]</span>
-            <strong>PDF · JSON · DDEX ERN 4.3</strong>
-          </div>
-        </article>
-      </div>
-
-      <div class="lab-sim tech-card" id="hps-tier-simulator">
-        <div class="lab-sim-head">
-          <div class="lab-sim-title"><span>[ LIVE ]</span> 5-AXIS TIER SIMULATOR (HPS-1.0)</div>
-          <div class="lab-sim-presets" role="group" aria-label="Production tier presets">
-            <button type="button" class="lab-preset-btn" data-preset="H">Tier H Preset</button>
-            <button type="button" class="lab-preset-btn" data-preset="X1">Tier X1 Preset</button>
-            <button type="button" class="lab-preset-btn" data-preset="X4">Tier X4 Preset</button>
-            <button type="button" class="lab-preset-btn" data-preset="A">Tier A Preset</button>
-          </div>
-        </div>
-        <div class="lab-sim-grid">
-          <div class="lab-sim-axes">
-            <div class="lab-axis-row">
-              <span class="lab-axis-label"><span>01</span>Origination (O)</span>
-              <div class="lab-axis-group" data-axis="origination" role="group" aria-label="Origination axis">
-                <button type="button" class="lab-axis-btn is-active" data-val="H" aria-pressed="true">H</button>
-                <button type="button" class="lab-axis-btn" data-val="H+A" aria-pressed="false">H+A</button>
-                <button type="button" class="lab-axis-btn" data-val="A" aria-pressed="false">A</button>
-              </div>
-            </div>
-            <div class="lab-axis-row">
-              <span class="lab-axis-label"><span>02</span>Performance (P)</span>
-              <div class="lab-axis-group" data-axis="performance" role="group" aria-label="Performance axis">
-                <button type="button" class="lab-axis-btn is-active" data-val="H" aria-pressed="true">H</button>
-                <button type="button" class="lab-axis-btn" data-val="H+A" aria-pressed="false">H+A</button>
-                <button type="button" class="lab-axis-btn" data-val="A" aria-pressed="false">A</button>
-              </div>
-            </div>
-            <div class="lab-axis-row">
-              <span class="lab-axis-label"><span>03</span>Curation (C)</span>
-              <div class="lab-axis-group" data-axis="curation" role="group" aria-label="Curation axis">
-                <button type="button" class="lab-axis-btn is-active" data-val="H" aria-pressed="true">H</button>
-                <button type="button" class="lab-axis-btn" data-val="H+A" aria-pressed="false">H+A</button>
-                <button type="button" class="lab-axis-btn" data-val="A" aria-pressed="false">A</button>
-              </div>
-            </div>
-            <div class="lab-axis-row">
-              <span class="lab-axis-label"><span>04</span>Sound Source (S)</span>
-              <div class="lab-axis-group" data-axis="sound_source" role="group" aria-label="Sound Source axis">
-                <button type="button" class="lab-axis-btn" data-val="H" aria-pressed="false">H</button>
-                <button type="button" class="lab-axis-btn is-active" data-val="H+A" aria-pressed="true">H+A</button>
-                <button type="button" class="lab-axis-btn" data-val="A" aria-pressed="false">A</button>
-              </div>
-            </div>
-            <div class="lab-axis-row">
-              <span class="lab-axis-label"><span>05</span>Post-Production (M)</span>
-              <div class="lab-axis-group" data-axis="post_production" role="group" aria-label="Post-Production axis">
-                <button type="button" class="lab-axis-btn" data-val="H" aria-pressed="false">H</button>
-                <button type="button" class="lab-axis-btn is-active" data-val="H+A" aria-pressed="true">H+A</button>
-                <button type="button" class="lab-axis-btn" data-val="A" aria-pressed="false">A</button>
-              </div>
-            </div>
-          </div>
-
-          <div class="lab-sim-readout" aria-live="polite">
-            <div>
-              <span class="lab-tier-badge" id="sim-tier-badge" data-tier="X1">[HPS-X1] HUMAN-LED HYBRID</span>
-              <div class="lab-sim-vector" id="sim-vector" style="margin-top: 0.75rem;">Vector: [O:H, P:H, C:H, S:H+A, M:H+A]</div>
-              <p class="lab-sim-desc" id="sim-desc" style="margin-top: 0.75rem;">Human core composition, live performance, and DAW arrangement, with generative textures or assistive mastering.</p>
-            </div>
-            <div class="lab-sim-meta">
-              <div>[LEGAL] <strong id="sim-legal">USCO copyrightable; synthetic elements disclaimed</strong></div>
-              <div>[FULL ENGINE] <a class="lab-link" href="./hps5axes.html">5-Axis Deep Dive →</a></div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="lab-reference-links">
-        <a class="lab-link" href="./hybridproductionstandard.html">HPS-1.0 specification →</a>
-        <a class="lab-link" href="./what-is-hybrid.html">What is hybrid production? →</a>
-        <a class="lab-link" href="https://trustnodelogic.web.app">DAW attestation web app ↗</a>
-      </div>
-    </section>
-
     <section class="lab-band" id="audio-tools" aria-labelledby="tools-title">
       <div class="lab-band-head">
         <div class="lab-band-title-group">
-          <span class="lab-band-num">[ 02 ]</span>
+          <span class="lab-band-num">[ 01 ]</span>
           <h2 id="tools-title"><a href="./projects.html">Audio tools &amp; DSP suite</a></h2>
         </div>
-        <a class="lab-link" href="./projects.html">All 11 engines <span aria-hidden="true">→</span></a>
       </div>
 
       <div class="lab-tools-grid">
-        <a class="lab-tool-card lab-tool-mixr" href="./mixrstudio.html">
-          <div class="lab-schematic-box">
-            <div class="lab-schematic-bar">
-              <span class="lab-schematic-chip"><i></i><span>3-BAND DSP // MASTERING</span></span>
-              <span>WEB AUDIO API</span>
-            </div>
-            <img class="lab-schematic-media" src="./assets/images/mixr-eq-preview.svg" width="440" height="140" loading="lazy" decoding="async" alt="">
-          </div>
-          <div class="lab-tool-body">
-            <div>
-              <div class="lab-tool-kicker">
-                <span>[ MASTERING // MIXING ]</span>
-                <span>INTERNAL</span>
-              </div>
-              <h3>MIXR Studio</h3>
-              <p>Browser-native mastering, multi-band EQ analysis, and audio segment arranging with zero server uploads.</p>
-            </div>
-            <div class="lab-tool-foot">
-              <span class="lab-tool-spec">CLIENT DSP</span>
-              <span class="lab-tool-cta">OPEN MIXR STUDIO →</span>
-            </div>
-          </div>
+        <a class="lab-tool-card lab-tool-void lab-tool-image-card" href="./void.html" aria-label="Open VOID 1.5 Web Sampler">
+          <img class="lab-tool-image" src="./assets/images/void-1-5-live-slicer.webp" width="1706" height="922" loading="lazy" decoding="async" alt="VØID 1.5 Slicer with waveform selection and clip editor">
+          <p class="lab-tool-caption">Slice, sample, and perform audio in your browser with VØID 1.5.</p>
         </a>
-
-        <a class="lab-tool-card lab-tool-void" href="./void.html">
-          <div class="lab-schematic-box">
-            <div class="lab-schematic-bar">
-              <span class="lab-schematic-chip"><i></i><span>16-PAD MATRIX // MASHUP</span></span>
-              <span>WEB WORKERS</span>
-            </div>
-            <img class="lab-schematic-media" src="./assets/images/void-1-5-live-slicer.webp" width="1706" height="922" loading="lazy" decoding="async" alt="VØID 1.5 Slicer showing a waveform selection, clip editor, and performance pads">
-          </div>
-          <div class="lab-tool-body">
-            <div>
-              <div class="lab-tool-kicker">
-                <span>[ SLICER // SAMPLER ]</span>
-                <span>v1.5</span>
-              </div>
-              <h3>VOID 1.5 Web Sampler</h3>
-              <p>Sample, slice, and play audio on a 16-pad browser grid with off-thread Camelot harmonic mashup tools.</p>
-            </div>
-            <div class="lab-tool-foot">
-              <span class="lab-tool-spec">CAMELOT DSP</span>
-              <span class="lab-tool-cta">LAUNCH SAMPLER →</span>
-            </div>
-          </div>
+        <a class="lab-tool-card lab-tool-synth lab-tool-image-card" href="https://loserdub.github.io/Subtractive/" target="_blank" rel="noopener noreferrer" aria-label="Open VISION Subtractive Synth in a new tab">
+          <img class="lab-tool-image" src="./assets/images/vision-synth-opening.svg" width="1706" height="922" loading="lazy" decoding="async" alt="VISION Subtractive synthesizer, with cream typography layout and layered waveforms">
+          <p class="lab-tool-caption">Shape sounds and sequence rhythms in your browser with VISION Synth.</p>
         </a>
-
-        <a class="lab-tool-card lab-tool-synth" href="https://loserdub.github.io/Subtractive/" target="_blank" rel="noopener noreferrer" aria-label="Open V I S I O N Subtractive Synth in new tab">
-          <div class="lab-schematic-box">
-            <div class="lab-schematic-bar">
-              <span class="lab-schematic-chip"><i></i><span>DUAL OSC + ADSR RESONANCE</span></span>
-              <span>POLYPHONIC</span>
-            </div>
-            <svg class="lab-schematic-media" viewBox="0 0 220 90" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-              <line x1="15" y1="72" x2="205" y2="72" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
-              <path d="M 20,72 L 58,20 L 106,42 L 166,42 L 200,72" fill="rgba(129,140,248,0.12)" stroke="#818CF8" stroke-width="2"/>
-              <circle cx="58" cy="20" r="3.5" fill="#A855F7"/>
-              <circle cx="106" cy="42" r="3.5" fill="#818CF8"/>
-              <circle cx="166" cy="42" r="3.5" fill="#818CF8"/>
-            </svg>
-          </div>
-          <div class="lab-tool-body">
-            <div>
-              <div class="lab-tool-kicker">
-                <span>[ SYNTH // SUBTRACTIVE ]</span>
-                <span>EXTERNAL ↗</span>
-              </div>
-              <h3>V I S I O N SYNTH</h3>
-              <p>Polyphonic subtractive web synthesizer with dual oscillators, custom ADSR envelopes, and resonant low-pass filters.</p>
-            </div>
-            <div class="lab-tool-foot">
-              <span class="lab-tool-spec">ADSR ENGINE</span>
-              <span class="lab-tool-cta">TRY SYNTH ↗</span>
-            </div>
-          </div>
-        </a>
+      </div>
+      <div class="lab-tools-explore-wrap">
+        <a class="lab-tools-explore" href="./projects.html"><span>EXPLORE AUDIO TOOLS</span><span aria-hidden="true">→</span></a>
       </div>
     </section>
 
     <section class="lab-band" id="field-notes" aria-labelledby="notes-title">
       <div class="lab-band-head">
         <div class="lab-band-title-group">
-          <span class="lab-band-num">[ 03 ]</span>
+          <span class="lab-band-num">[ 02 ]</span>
           <h2 id="notes-title"><a href="./field-notes.html">Field notes &amp; provenance research</a></h2>
         </div>
         <a class="lab-link" href="./field-notes.html">VIEW ALL 29 ARTICLES <span aria-hidden="true">→</span></a>
@@ -854,7 +656,7 @@
     <section class="lab-band" id="music-studio" aria-labelledby="studio-title">
       <div class="lab-band-head">
         <div class="lab-band-title-group">
-          <span class="lab-band-num">[ 04 ]</span>
+          <span class="lab-band-num">[ 03 ]</span>
           <h2 id="studio-title"><a href="./music.html">Music catalog &amp; studio services</a></h2>
         </div>
         <a class="lab-link" href="./services.html">EXPLORE SERVICES <span aria-hidden="true">→</span></a>
@@ -1051,121 +853,5 @@
     })();
   </script>
 
-  <!-- Interactive HPS-1.0 5-Axis Tier Simulator -->
-  <script>
-    (function() {
-      var sim = document.getElementById('hps-tier-simulator');
-      if (!sim) return;
-
-      var state = {
-        origination: 'H',
-        performance: 'H',
-        curation: 'H',
-        sound_source: 'H+A',
-        post_production: 'H+A'
-      };
-
-      var presets = {
-        H: { origination: 'H', performance: 'H', curation: 'H', sound_source: 'H', post_production: 'H' },
-        X1: { origination: 'H', performance: 'H', curation: 'H', sound_source: 'H+A', post_production: 'H+A' },
-        X4: { origination: 'A', performance: 'A', curation: 'H', sound_source: 'A', post_production: 'H+A' },
-        A: { origination: 'A', performance: 'A', curation: 'A', sound_source: 'A', post_production: 'A' }
-      };
-
-      var badgeEl = document.getElementById('sim-tier-badge');
-      var vectorEl = document.getElementById('sim-vector');
-      var descEl = document.getElementById('sim-desc');
-      var legalEl = document.getElementById('sim-legal');
-
-      function scoreTier(s) {
-        var o = s.origination, p = s.performance, c = s.curation, ss = s.sound_source, m = s.post_production;
-        if (o === 'H' && p === 'H' && c === 'H' && ss === 'H' && (m === 'H' || m === 'H+A')) {
-          return {
-            code: 'H',
-            badge: '[HPS-H] HUMAN PRODUCTION',
-            desc: '100% human composition, live performance, acoustic/instrument sources, and arrangement with optional assistive mastering.',
-            legal: 'Full USCO human authorship; exempt from EU AI Act Art. 50 synthetic marking'
-          };
-        }
-        if (o === 'H' && p === 'H' && c === 'H') {
-          return {
-            code: 'X1',
-            badge: '[HPS-X1] HUMAN-LED HYBRID',
-            desc: 'Human core composition, live performance, and DAW arrangement, with generative textures or assistive mastering.',
-            legal: 'USCO copyrightable; synthetic elements disclaimed'
-          };
-        }
-        if (o === 'A' && p === 'A' && c === 'A' && ss === 'A') {
-          return {
-            code: 'A',
-            badge: '[HPS-A] AI PRODUCTION',
-            desc: 'Autonomous generative synthesis where human input is restricted to prompting or unedited audio export.',
-            legal: 'No USCO human authorship; EU AI Act Art. 50 synthetic marking required'
-          };
-        }
-        if (o === 'A' && p === 'A' && c === 'H') {
-          return {
-            code: 'X4',
-            badge: '[HPS-X4] CURATED HYBRID',
-            desc: 'AI executed composition and vocal synthesis while a human producer performed selection, chopping, and arrangement.',
-            legal: 'Raw stems uncopyrightable; compilation/arrangement claim under Circular 56'
-          };
-        }
-        if (o === 'A' && (p === 'H' || p === 'H+A') && c === 'H') {
-          return {
-            code: 'X3',
-            badge: '[HPS-X3] AI-LED HYBRID',
-            desc: 'AI model generated the initial seed while a human producer re-tracked instruments and rebuilt structure.',
-            legal: 'Protectable human derivative work; prompt seed disclaimed'
-          };
-        }
-        return {
-          code: 'X2',
-          badge: '[HPS-X2] CO-CREATIVE HYBRID',
-          desc: 'Collaborative human and generative ideation during melody writing or tracking while keeping human structural control.',
-          legal: 'Case-by-case USCO registration; human layers isolated in manifest'
-        };
-      }
-
-      function syncUI() {
-        sim.querySelectorAll('.lab-axis-group').forEach(function(group) {
-          var axis = group.getAttribute('data-axis');
-          var val = state[axis];
-          group.querySelectorAll('.lab-axis-btn').forEach(function(btn) {
-            var active = btn.getAttribute('data-val') === val;
-            btn.classList.toggle('is-active', active);
-            btn.setAttribute('aria-pressed', active ? 'true' : 'false');
-          });
-        });
-
-        var res = scoreTier(state);
-        badgeEl.setAttribute('data-tier', res.code);
-        badgeEl.textContent = res.badge;
-        vectorEl.textContent = 'Vector: [O:' + state.origination + ', P:' + state.performance + ', C:' + state.curation + ', S:' + state.sound_source + ', M:' + state.post_production + ']';
-        descEl.textContent = res.desc;
-        legalEl.textContent = res.legal;
-      }
-
-      sim.addEventListener('click', function(e) {
-        var axisBtn = e.target.closest('.lab-axis-btn');
-        if (axisBtn) {
-          var group = axisBtn.closest('.lab-axis-group');
-          if (group) {
-            state[group.getAttribute('data-axis')] = axisBtn.getAttribute('data-val');
-            syncUI();
-          }
-          return;
-        }
-        var presetBtn = e.target.closest('.lab-preset-btn');
-        if (presetBtn) {
-          var p = presets[presetBtn.getAttribute('data-preset')];
-          if (p) {
-            Object.keys(p).forEach(function(k) { state[k] = p[k]; });
-            syncUI();
-          }
-        }
-      }, { passive: true });
-    })();
-  </script>
 </body>
 </html>
