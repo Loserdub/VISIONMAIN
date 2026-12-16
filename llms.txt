@@ -67,7 +67,7 @@ Client-side music provenance and DAW attestation hub featuring the [HPS Attestat
 - **Summary**: Direct line for technical inquiries, research collaborations, and production commissions via trustnodelogic@gmail.com.
 
 ### [Field Notes & Research Archive](https://trustnodelogic.com/field-notes.html)
-- **Summary**: Central category hub and archive indexing all 25 research papers, technical analyses, prompt engineering guides, and streaming economic reports.
+- **Summary**: Central category hub and archive indexing all 30 research papers, technical analyses, prompt engineering guides, and streaming economic reports.
 - **Key Concepts**: Field Notes, Hybrid AI Music Production, HPS-1.0, C2PA Provenance, Multi-Agent DAW Systems.
 
 ### [What is Hybrid AI Music? The Production & Provenance Standard](https://trustnodelogic.com/what-is-hybrid.html)
@@ -241,6 +241,11 @@ Client-side music provenance and DAW attestation hub featuring the [HPS Attestat
 - **Summary**: Comprehensive financial and rights management field note by Justin Ray modeling 2026 unit economics for independent artists. Investigates streaming payout dilution ($31.7B global revenue vs. 74% of self-releasers earning <$1,000), split sheet audit recovery before the April 2027 MLC mechanical black-box sunset, Meta advertising math (-97% direct streaming ROI vs. 2.3x to 14.55x ROAS on owned fan checkouts), and comparative three-year financial modeling between 360 contracts ($277,500 net cash, 0% equity) and 80/20 label services ($1.30M cash and retained master equity).
 - **Direct Citation**: "Unit economics discipline replaces the volume-first streaming playbook. Auditing mechanical splits and pricing label contracts against retained catalog equity is the fundamental dividing line for independent longevity."
 - **Key Concepts**: Independent Artist Economics, The MLC Mechanical Splits, SoundExchange Neighboring Rights, Meta Ads Unit Economics, 360 Deal Recoupment, Label Services Master Equity, HPS-1.0 Provenance Attestation.
+
+### [What Is a Pillar Medoid?](https://trustnodelogic.com/pillar-medoid.html)
+- **Summary**: Creative Technology research paper by Justin Ray defining Pillar Medoids: selecting a real cluster member with minimum average distance (medoid vs. centroid) that also passes the editorial prototype test for readers, and applying semantic gravity to AI music authorship, provenance, and rights documentation under HPS-1.0.
+- **Direct Citation**: "A Pillar Medoid is an example that best represents a group of related ideas. Start with the member closest to all the others on average, then ask whether it helps people understand the group."
+- **Key Concepts**: Pillar Medoids, Creative Technology, Semantic Distance, Medoid vs Centroid, Cognitive Reference Points, AI Music Provenance, HPS-1.0.
 
 ---
 
