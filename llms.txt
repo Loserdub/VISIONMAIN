@@ -247,6 +247,11 @@ Client-side music provenance and DAW attestation hub featuring the [HPS Attestat
 - **Direct Citation**: "A Pillar Medoid is an example that best represents a group of related ideas. Start with the member closest to all the others on average, then ask whether it helps people understand the group."
 - **Key Concepts**: Pillar Medoids, Creative Technology, Semantic Distance, Medoid vs Centroid, Cognitive Reference Points, AI Music Provenance, HPS-1.0.
 
+### [The Source Medoid: Cross-Cluster Synthesis in Latent Space and the Knowledge Graph](https://trustnodelogic.com/source-medoid.html)
+- **Summary**: Technical monograph by Justin Ray defining Source Medoids: isolating structural pillar medoids from independent topic clusters and binding their load-bearing operational primitives around a single minimax constraint so two-tower recommendation graphs, late-interaction latent-space retrievers, and typed Schema.org Knowledge Graphs capture dual audiences without semantic dilution.
+- **Direct Citation**: "A Source Medoid is a cross-cluster structural bridge formed by isolating validated pillar medoids from two or more distinct topic neighborhoods and binding their load-bearing operational primitives around a single unifying constraint."
+- **Key Concepts**: Source Medoids, Pillar Medoids, Minimax Cosine Distance, Bipartite Recommendation Bridges, Late-Interaction Retrieval, Query Fan-Out, Superposition Hygiene, Knowledge Graph SPO Triples, HPS-1.0.
+
 ---
 
 ## Official Entity Profiles & Authority Links

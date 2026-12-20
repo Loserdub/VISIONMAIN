@@ -76,7 +76,10 @@
       "inLanguage": "en-US"
     },
     {
-      "@type": ["SoftwareApplication", "WebApplication"],
+      "@type": [
+        "SoftwareApplication",
+        "WebApplication"
+      ],
       "@id": "https://trustnodelogic.com/hps-engine.html#softwareapplication",
       "name": "HPS Attestation Engine",
       "alternateName": [
@@ -112,6 +115,23 @@
       },
       "publisher": {
         "@id": "https://trustnodelogic.com/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://trustnodelogic.com/hps-engine.html#source",
+      "name": "HPS-1.0 Hybrid Production Standard & Engine Specification",
+      "codeRepository": "https://github.com/Loserdub/HPS-1.0-Hybrid-Production-Standard",
+      "programmingLanguage": [
+        "JavaScript",
+        "JSON",
+        "XML"
+      ],
+      "targetProduct": {
+        "@id": "https://trustnodelogic.com/hps-engine.html#softwareapplication"
+      },
+      "author": {
+        "@id": "https://trustnodelogic.com/#person"
       }
     },
     {
@@ -229,19 +249,227 @@
       "@type": "Person",
       "@id": "https://trustnodelogic.com/#person",
       "name": "Justin Ray",
-      "jobTitle": [
-        "Music Producer",
-        "Audio Engineer",
-        "Author of HPS-1.0",
-        "Creative Technologist"
+      "additionalName": "Justin Tyler Ray",
+      "alternateName": [
+        "JRAY",
+        "loserdub",
+        "VISION",
+        "Flawed Future",
+        "le vide",
+        "disarray"
       ],
-      "url": "https://trustnodelogic.com/about.html"
+      "url": "https://trustnodelogic.com/about.html",
+      "mainEntityOfPage": {
+        "@id": "https://trustnodelogic.com/about.html#webpage"
+      },
+      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "email": "mailto:trustnodelogic@gmail.com",
+      "jobTitle": [
+        "Author of HPS-1.0",
+        "Founder of Trust Node Logic",
+        "Creative Technologist",
+        "Audio Engineer",
+        "Music Producer",
+        "Music Artist"
+      ],
+      "hasOccupation": [
+        {
+          "@type": "Occupation",
+          "name": "Audio Engineer & Mastering Producer",
+          "occupationalCategory": "27-4014.00",
+          "description": "Hybrid DAW engineering, multitrack null-testing, mixing, stereo mastering, and audio forensics."
+        },
+        {
+          "@type": "Occupation",
+          "name": "Creative Technologist & Audio Software Architect",
+          "occupationalCategory": "15-1252.00",
+          "description": "Client-side Web Audio DSP instruments, cryptographic provenance attestation (HPS-1.0, DDEX ERN 4.3, C2PA), and Knowledge Graph architecture."
+        }
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "East Lansing",
+        "addressRegion": "MI",
+        "addressCountry": "US"
+      },
+      "worksFor": {
+        "@id": "https://trustnodelogic.com/#organization"
+      },
+      "creator": [
+        {
+          "@id": "https://trustnodelogic.com/hybridproductionstandard.html#standard"
+        },
+        {
+          "@id": "https://trustnodelogic.com/hps-engine.html#softwareapplication"
+        },
+        {
+          "@id": "https://trustnodelogic.com/mixrstudio.html#softwareapplication"
+        },
+        {
+          "@id": "https://trustnodelogic.com/void.html#webapp"
+        },
+        {
+          "@id": "https://trustnodelogic.com/pillar-medoid.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/source-medoid.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/loserdub.html#musicgroup"
+        },
+        {
+          "@id": "https://trustnodelogic.com/music.html#vision"
+        }
+      ],
+      "performerIn": [
+        {
+          "@id": "https://trustnodelogic.com/loserdub.html#musicgroup"
+        },
+        {
+          "@id": "https://trustnodelogic.com/music.html#vision"
+        }
+      ],
+      "knowsAbout": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Hybrid Music Production",
+          "description": "The methodology of integrating generative AI audio models into professional digital audio workstation workflows."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Hybrid Production Standard (HPS-1.0)",
+          "url": "https://trustnodelogic.com/hybridproductionstandard.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Pillar Medoid",
+          "url": "https://trustnodelogic.com/pillar-medoid.html#pillar-medoid"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Source Medoid",
+          "url": "https://trustnodelogic.com/source-medoid.html#source-medoid"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Generative Artificial Intelligence",
+          "url": "https://en.wikipedia.org/wiki/Generative_artificial_intelligence",
+          "sameAs": "https://www.wikidata.org/wiki/Q116972040"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Digital Audio Workstation",
+          "url": "https://en.wikipedia.org/wiki/Digital_audio_workstation",
+          "sameAs": "https://www.wikidata.org/wiki/Q11425"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Audio Engineering",
+          "url": "https://en.wikipedia.org/wiki/Audio_engineering",
+          "sameAs": "https://www.wikidata.org/wiki/Q654390"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Search Engine Optimization",
+          "url": "https://en.wikipedia.org/wiki/Search_engine_optimization",
+          "sameAs": "https://www.wikidata.org/wiki/Q180711"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Knowledge Graph",
+          "url": "https://en.wikipedia.org/wiki/Knowledge_graph",
+          "sameAs": "https://www.wikidata.org/wiki/Q33002955"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Latent Space",
+          "sameAs": "https://www.wikidata.org/wiki/Q59777702"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Web Audio API",
+          "url": "https://en.wikipedia.org/wiki/Web_Audio_API",
+          "sameAs": "https://www.wikidata.org/wiki/Q7978553"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "C2PA",
+          "url": "https://en.wikipedia.org/wiki/C2PA",
+          "sameAs": "https://www.wikidata.org/wiki/Q105622176"
+        },
+        "EU AI Act Article 50",
+        "DDEX ERN 4.3",
+        "Generative Engine Optimization",
+        "Spectral Splitting",
+        "MIXR Studio",
+        "VOID Web Sampler",
+        "Sound Design"
+      ],
+      "memberOf": [
+        {
+          "@id": "https://trustnodelogic.com/#organization"
+        },
+        {
+          "@id": "https://www.reddit.com/r/hybridproduction/#organization"
+        }
+      ],
+      "sameAs": [
+        "https://musicbrainz.org/artist/882fdb9b-8655-45dd-8e24-a59cd750d053",
+        "https://soundcloud.com/visiontracks",
+        "https://www.youtube.com/@loserdub",
+        "https://www.linkedin.com/in/jray-me/",
+        "https://x.com/TheInnerVision",
+        "https://www.instagram.com/jray.me/",
+        "https://open.spotify.com/artist/3VZelnnW9OR0DyR2qRn4Oq",
+        "https://open.spotify.com/artist/6GGZwLOLxVxYGOcMry3NDi",
+        "https://open.spotify.com/artist/42TmrCeIumkPRyTNOPP78t",
+        "https://open.spotify.com/artist/3FNFzRyU0PCA2vjihWsg6y",
+        "https://open.spotify.com/artist/6TlAxGL1Hm4FRWfTxprlMi",
+        "https://www.reddit.com/r/hybridproduction/",
+        "https://network.landr.com/users/vision-hybrid",
+        "https://github.com/Loserdub"
+      ]
     },
     {
       "@type": "Organization",
       "@id": "https://trustnodelogic.com/#organization",
       "name": "Trust Node Logic",
-      "url": "https://trustnodelogic.com/"
+      "alternateName": [
+        "JRAY & Trust Node Logic",
+        "TNL"
+      ],
+      "url": "https://trustnodelogic.com/",
+      "logo": "https://trustnodelogic.com/favicon.png",
+      "foundingDate": "2024-08-24",
+      "email": "mailto:trustnodelogic@gmail.com",
+      "founder": {
+        "@id": "https://trustnodelogic.com/#person"
+      },
+      "slogan": "The Frontier of Hybrid AI Music Production & Creative Technology",
+      "publishingPrinciples": "https://trustnodelogic.com/hybridproductionstandard.html",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Technical Advisory & Studio Engineering",
+        "email": "trustnodelogic@gmail.com",
+        "url": "https://trustnodelogic.com/contact.html"
+      },
+      "knowsAbout": [
+        "Hybrid Production Standard (HPS-1.0)",
+        "AI Music Provenance",
+        "Audio Engineering & Forensics",
+        "Generative Audio Workflows",
+        "Knowledge Graph Architecture",
+        "DDEX ERN 4.3 & C2PA Verification"
+      ],
+      "sameAs": [
+        "https://github.com/Loserdub/HPS-1.0-Hybrid-Production-Standard",
+        "https://github.com/Loserdub/VISIONMAIN",
+        "https://hps.trustnodelogic.com/",
+        "https://trustnodelogic.web.app",
+        "https://www.reddit.com/r/hybridproduction/",
+        "https://www.youtube.com/@loserdub",
+        "https://github.com/Loserdub"
+      ]
     }
   ]
 }

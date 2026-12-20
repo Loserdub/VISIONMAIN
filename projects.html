@@ -31,11 +31,15 @@
 <link rel="icon" type="image/png" href="./favicon.png">
 
 <!-- Structured Data / JSON-LD -->
-<script type="application/ld+json">{
+<script type="application/ld+json">
+{
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": ["WebPage", "CollectionPage"],
+      "@type": [
+        "WebPage",
+        "CollectionPage"
+      ],
       "@id": "https://trustnodelogic.com/projects.html#webpage",
       "url": "https://trustnodelogic.com/projects.html",
       "name": "11 Free Browser Audio Tools & DSP Engines · Trust Node Logic",
@@ -44,12 +48,24 @@
         "@id": "https://trustnodelogic.com/#website"
       },
       "about": [
-        { "@id": "https://trustnodelogic.com/#person" },
-        { "@id": "https://trustnodelogic.com/#organization" },
-        { "@id": "https://trustnodelogic.com/hybridproductionstandard.html#article" },
-        { "@id": "https://trustnodelogic.com/hps-engine.html#softwareapplication" },
-        { "@id": "https://trustnodelogic.com/mixrstudio.html#softwareapplication" },
-        { "@id": "https://trustnodelogic.com/void.html#softwareapplication" }
+        {
+          "@id": "https://trustnodelogic.com/#person"
+        },
+        {
+          "@id": "https://trustnodelogic.com/#organization"
+        },
+        {
+          "@id": "https://trustnodelogic.com/hybridproductionstandard.html#standard"
+        },
+        {
+          "@id": "https://trustnodelogic.com/hps-engine.html#softwareapplication"
+        },
+        {
+          "@id": "https://trustnodelogic.com/mixrstudio.html#softwareapplication"
+        },
+        {
+          "@id": "https://trustnodelogic.com/void.html#webapp"
+        }
       ],
       "mainEntity": {
         "@id": "https://trustnodelogic.com/projects.html#tools-list"
@@ -121,7 +137,7 @@
           "position": 5,
           "name": "VOID 1.5 Web Sampler",
           "item": {
-            "@id": "https://trustnodelogic.com/void.html#softwareapplication"
+            "@id": "https://trustnodelogic.com/void.html#webapp"
           }
         },
         {
@@ -182,48 +198,37 @@
       "alternateName": [
         "JRAY",
         "loserdub",
-        "V I S I O N",
         "VISION",
         "Flawed Future",
         "le vide",
         "disarray"
       ],
-      "url": "https://trustnodelogic.com",
+      "url": "https://trustnodelogic.com/about.html",
+      "mainEntityOfPage": {
+        "@id": "https://trustnodelogic.com/about.html#webpage"
+      },
       "image": "https://trustnodelogic.com/bio-avatar.jpg",
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
-        "Music Producer",
-        "Music Artist",
-        "Pioneer of Hybrid AI Music Production",
+        "Author of HPS-1.0",
+        "Founder of Trust Node Logic",
+        "Creative Technologist",
         "Audio Engineer",
-        "Creative Technologist"
+        "Music Producer",
+        "Music Artist"
       ],
-      "worksFor": {
-        "@id": "https://trustnodelogic.com/#organization"
-      },
-      "creator": [
+      "hasOccupation": [
         {
-          "@id": "https://trustnodelogic.com/hybridproductionstandard.html#article"
+          "@type": "Occupation",
+          "name": "Audio Engineer & Mastering Producer",
+          "occupationalCategory": "27-4014.00",
+          "description": "Hybrid DAW engineering, multitrack null-testing, mixing, stereo mastering, and audio forensics."
         },
         {
-          "@id": "https://trustnodelogic.com/mixrstudio.html#softwareapplication"
-        },
-        {
-          "@id": "https://trustnodelogic.com/void.html#softwareapplication"
-        },
-        {
-          "@id": "https://trustnodelogic.com/music.html#loserdub"
-        },
-        {
-          "@id": "https://trustnodelogic.com/music.html#vision"
-        }
-      ],
-      "performerIn": [
-        {
-          "@id": "https://trustnodelogic.com/music.html#loserdub"
-        },
-        {
-          "@id": "https://trustnodelogic.com/music.html#vision"
+          "@type": "Occupation",
+          "name": "Creative Technologist & Audio Software Architect",
+          "occupationalCategory": "15-1252.00",
+          "description": "Client-side Web Audio DSP instruments, cryptographic provenance attestation (HPS-1.0, DDEX ERN 4.3, C2PA), and Knowledge Graph architecture."
         }
       ],
       "address": {
@@ -232,11 +237,63 @@
         "addressRegion": "MI",
         "addressCountry": "US"
       },
+      "worksFor": {
+        "@id": "https://trustnodelogic.com/#organization"
+      },
+      "creator": [
+        {
+          "@id": "https://trustnodelogic.com/hybridproductionstandard.html#standard"
+        },
+        {
+          "@id": "https://trustnodelogic.com/hps-engine.html#softwareapplication"
+        },
+        {
+          "@id": "https://trustnodelogic.com/mixrstudio.html#softwareapplication"
+        },
+        {
+          "@id": "https://trustnodelogic.com/void.html#webapp"
+        },
+        {
+          "@id": "https://trustnodelogic.com/pillar-medoid.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/source-medoid.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/loserdub.html#musicgroup"
+        },
+        {
+          "@id": "https://trustnodelogic.com/music.html#vision"
+        }
+      ],
+      "performerIn": [
+        {
+          "@id": "https://trustnodelogic.com/loserdub.html#musicgroup"
+        },
+        {
+          "@id": "https://trustnodelogic.com/music.html#vision"
+        }
+      ],
       "knowsAbout": [
         {
           "@type": "DefinedTerm",
           "name": "Hybrid Music Production",
           "description": "The methodology of integrating generative AI audio models into professional digital audio workstation workflows."
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Hybrid Production Standard (HPS-1.0)",
+          "url": "https://trustnodelogic.com/hybridproductionstandard.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Pillar Medoid",
+          "url": "https://trustnodelogic.com/pillar-medoid.html#pillar-medoid"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Source Medoid",
+          "url": "https://trustnodelogic.com/source-medoid.html#source-medoid"
         },
         {
           "@type": "DefinedTerm",
@@ -270,6 +327,11 @@
         },
         {
           "@type": "DefinedTerm",
+          "name": "Latent Space",
+          "sameAs": "https://www.wikidata.org/wiki/Q59777702"
+        },
+        {
+          "@type": "DefinedTerm",
           "name": "Web Audio API",
           "url": "https://en.wikipedia.org/wiki/Web_Audio_API",
           "sameAs": "https://www.wikidata.org/wiki/Q7978553"
@@ -280,13 +342,12 @@
           "url": "https://en.wikipedia.org/wiki/C2PA",
           "sameAs": "https://www.wikidata.org/wiki/Q105622176"
         },
-        "Hybrid Production Standard",
-        "HPS-1.0",
         "EU AI Act Article 50",
         "DDEX ERN 4.3",
+        "Generative Engine Optimization",
         "Spectral Splitting",
         "MIXR Studio",
-        "SLERP Audio",
+        "VOID Web Sampler",
         "Sound Design"
       ],
       "memberOf": [
@@ -311,26 +372,48 @@
         "https://open.spotify.com/artist/6TlAxGL1Hm4FRWfTxprlMi",
         "https://www.reddit.com/r/hybridproduction/",
         "https://network.landr.com/users/vision-hybrid",
-        "https://github.com/loserdub"
+        "https://github.com/Loserdub"
       ]
     },
     {
       "@type": "Organization",
       "@id": "https://trustnodelogic.com/#organization",
       "name": "Trust Node Logic",
-      "alternateName": "JRAY & Trust Node Logic",
-      "url": "https://trustnodelogic.com",
+      "alternateName": [
+        "JRAY & Trust Node Logic",
+        "TNL"
+      ],
+      "url": "https://trustnodelogic.com/",
       "logo": "https://trustnodelogic.com/favicon.png",
+      "foundingDate": "2024-08-24",
+      "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
         "@id": "https://trustnodelogic.com/#person"
       },
       "slogan": "The Frontier of Hybrid AI Music Production & Creative Technology",
+      "publishingPrinciples": "https://trustnodelogic.com/hybridproductionstandard.html",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Technical Advisory & Studio Engineering",
+        "email": "trustnodelogic@gmail.com",
+        "url": "https://trustnodelogic.com/contact.html"
+      },
       "knowsAbout": [
-        "Hybrid Production",
-        "AI Music Generation",
-        "Audio Engineering",
+        "Hybrid Production Standard (HPS-1.0)",
+        "AI Music Provenance",
+        "Audio Engineering & Forensics",
         "Generative Audio Workflows",
-        "HPS-1.0 Metadata Verification"
+        "Knowledge Graph Architecture",
+        "DDEX ERN 4.3 & C2PA Verification"
+      ],
+      "sameAs": [
+        "https://github.com/Loserdub/HPS-1.0-Hybrid-Production-Standard",
+        "https://github.com/Loserdub/VISIONMAIN",
+        "https://hps.trustnodelogic.com/",
+        "https://trustnodelogic.web.app",
+        "https://www.reddit.com/r/hybridproduction/",
+        "https://www.youtube.com/@loserdub",
+        "https://github.com/Loserdub"
       ]
     },
     {
@@ -345,11 +428,280 @@
       "sameAs": "https://www.reddit.com/r/hybridproduction/"
     },
     {
+      "@type": "SoftwareApplication",
+      "@id": "https://trustnodelogic.com/projects.html#vision-synth",
+      "name": "VISION Subtractive Synth",
+      "url": "https://loserdub.github.io/Subtractive/",
+      "sameAs": "https://github.com/Loserdub/Subtractive",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Web Browser",
+      "author": { "@id": "https://trustnodelogic.com/#person" },
+      "publisher": { "@id": "https://trustnodelogic.com/#organization" }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://trustnodelogic.com/projects.html#vision-synth-src",
+      "name": "VISION Subtractive Synth Source Repository",
+      "codeRepository": "https://github.com/Loserdub/Subtractive",
+      "programmingLanguage": [
+        "JavaScript",
+        "HTML5",
+        "Web Audio API"
+      ],
+      "targetProduct": {
+        "@id": "https://trustnodelogic.com/projects.html#vision-synth"
+      },
+      "author": {
+        "@id": "https://trustnodelogic.com/#person"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://trustnodelogic.com/projects.html#vision-synth-src",
+      "name": "VISION Subtractive Synth Source Repository",
+      "codeRepository": "https://github.com/Loserdub/Subtractive",
+      "programmingLanguage": ["JavaScript", "HTML5", "Web Audio API"],
+      "targetProduct": { "@id": "https://trustnodelogic.com/projects.html#vision-synth" },
+      "author": { "@id": "https://trustnodelogic.com/#person" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://trustnodelogic.com/projects.html#fractalaudio",
+      "name": "FractalAudio Non-Linear Synthesizer",
+      "url": "https://loserdub.github.io/FractalAudio/",
+      "sameAs": "https://github.com/Loserdub/FractalAudio",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Web Browser",
+      "author": { "@id": "https://trustnodelogic.com/#person" },
+      "publisher": { "@id": "https://trustnodelogic.com/#organization" }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://trustnodelogic.com/projects.html#fractalaudio-src",
+      "name": "FractalAudio Source Repository",
+      "codeRepository": "https://github.com/Loserdub/FractalAudio",
+      "programmingLanguage": [
+        "JavaScript",
+        "HTML5",
+        "Web Audio API"
+      ],
+      "targetProduct": {
+        "@id": "https://trustnodelogic.com/projects.html#fractalaudio"
+      },
+      "author": {
+        "@id": "https://trustnodelogic.com/#person"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://trustnodelogic.com/projects.html#fractalaudio-src",
+      "name": "FractalAudio Source Repository",
+      "codeRepository": "https://github.com/Loserdub/FractalAudio",
+      "programmingLanguage": ["JavaScript", "HTML5", "Web Audio API"],
+      "targetProduct": { "@id": "https://trustnodelogic.com/projects.html#fractalaudio" },
+      "author": { "@id": "https://trustnodelogic.com/#person" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://trustnodelogic.com/projects.html#artist-finder",
+      "name": "Artist Finder Music Discovery Engine",
+      "url": "https://trustnodelogic.com/artistfinder.html",
+      "sameAs": "https://github.com/Loserdub/VISIONMAIN",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web Browser",
+      "author": { "@id": "https://trustnodelogic.com/#person" },
+      "publisher": { "@id": "https://trustnodelogic.com/#organization" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://trustnodelogic.com/projects.html#jdaw",
+      "name": "J-DAW Web Audio Workstation",
+      "url": "https://loserdub.github.io/jdaw/",
+      "sameAs": "https://github.com/Loserdub/jdaw",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Web Browser",
+      "author": { "@id": "https://trustnodelogic.com/#person" },
+      "publisher": { "@id": "https://trustnodelogic.com/#organization" }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://trustnodelogic.com/projects.html#jdaw-src",
+      "name": "J-DAW Source Repository",
+      "codeRepository": "https://github.com/Loserdub/jdaw",
+      "programmingLanguage": [
+        "JavaScript",
+        "HTML5",
+        "Web Audio API"
+      ],
+      "targetProduct": {
+        "@id": "https://trustnodelogic.com/projects.html#jdaw"
+      },
+      "author": {
+        "@id": "https://trustnodelogic.com/#person"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://trustnodelogic.com/projects.html#jdaw-src",
+      "name": "J-DAW Source Repository",
+      "codeRepository": "https://github.com/Loserdub/jdaw",
+      "programmingLanguage": ["JavaScript", "HTML5", "Web Audio API"],
+      "targetProduct": { "@id": "https://trustnodelogic.com/projects.html#jdaw" },
+      "author": { "@id": "https://trustnodelogic.com/#person" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://trustnodelogic.com/projects.html#chordcompose",
+      "name": "ChordCompose Harmonic Studio",
+      "url": "https://loserdub.github.io/chordcreate/",
+      "sameAs": "https://github.com/Loserdub/chordcreate",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Web Browser",
+      "author": { "@id": "https://trustnodelogic.com/#person" },
+      "publisher": { "@id": "https://trustnodelogic.com/#organization" }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://trustnodelogic.com/projects.html#chordcompose-src",
+      "name": "ChordCompose Source Repository",
+      "codeRepository": "https://github.com/Loserdub/chordcreate",
+      "programmingLanguage": [
+        "JavaScript",
+        "HTML5",
+        "Web Audio API"
+      ],
+      "targetProduct": {
+        "@id": "https://trustnodelogic.com/projects.html#chordcompose"
+      },
+      "author": {
+        "@id": "https://trustnodelogic.com/#person"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://trustnodelogic.com/projects.html#chordcompose-src",
+      "name": "ChordCompose Source Repository",
+      "codeRepository": "https://github.com/Loserdub/chordcreate",
+      "programmingLanguage": ["JavaScript", "HTML5", "Web Audio API"],
+      "targetProduct": { "@id": "https://trustnodelogic.com/projects.html#chordcompose" },
+      "author": { "@id": "https://trustnodelogic.com/#person" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://trustnodelogic.com/projects.html#blackmirror",
+      "name": "Black Mirror Visualizer",
+      "url": "https://trustnodelogic.com/black-mirror.html",
+      "sameAs": "https://github.com/Loserdub/VISIONMAIN",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Web Browser",
+      "author": { "@id": "https://trustnodelogic.com/#person" },
+      "publisher": { "@id": "https://trustnodelogic.com/#organization" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://trustnodelogic.com/projects.html#imagesizer",
+      "name": "IMAGESIZER Asset Compressor",
+      "url": "https://loserdub.github.io/IMAGESIZER",
+      "sameAs": "https://github.com/Loserdub/IMAGESIZER",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web Browser",
+      "author": { "@id": "https://trustnodelogic.com/#person" },
+      "publisher": { "@id": "https://trustnodelogic.com/#organization" }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://trustnodelogic.com/projects.html#imagesizer-src",
+      "name": "IMAGESIZER Source Repository",
+      "codeRepository": "https://github.com/Loserdub/IMAGESIZER",
+      "programmingLanguage": [
+        "JavaScript",
+        "HTML5"
+      ],
+      "targetProduct": {
+        "@id": "https://trustnodelogic.com/projects.html#imagesizer"
+      },
+      "author": {
+        "@id": "https://trustnodelogic.com/#person"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://trustnodelogic.com/projects.html#imagesizer-src",
+      "name": "IMAGESIZER Source Repository",
+      "codeRepository": "https://github.com/Loserdub/IMAGESIZER",
+      "programmingLanguage": ["JavaScript", "HTML5"],
+      "targetProduct": { "@id": "https://trustnodelogic.com/projects.html#imagesizer" },
+      "author": { "@id": "https://trustnodelogic.com/#person" }
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://trustnodelogic.com/projects.html#deathclock",
+      "name": "DeathClock Mortality Timer",
+      "url": "https://loserdub.github.io/deathclock/",
+      "sameAs": "https://github.com/Loserdub/deathclock",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web Browser",
+      "author": { "@id": "https://trustnodelogic.com/#person" },
+      "publisher": { "@id": "https://trustnodelogic.com/#organization" }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://trustnodelogic.com/projects.html#deathclock-src",
+      "name": "DeathClock Source Repository",
+      "codeRepository": "https://github.com/Loserdub/deathclock",
+      "programmingLanguage": [
+        "JavaScript",
+        "HTML5"
+      ],
+      "targetProduct": {
+        "@id": "https://trustnodelogic.com/projects.html#deathclock"
+      },
+      "author": {
+        "@id": "https://trustnodelogic.com/#person"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://trustnodelogic.com/projects.html#visionmain-src",
+      "name": "Trust Node Logic Suite & Web Platform (VISIONMAIN)",
+      "codeRepository": "https://github.com/Loserdub/VISIONMAIN",
+      "programmingLanguage": [
+        "JavaScript",
+        "HTML5",
+        "CSS",
+        "Python"
+      ],
+      "author": {
+        "@id": "https://trustnodelogic.com/#person"
+      },
+      "publisher": {
+        "@id": "https://trustnodelogic.com/#organization"
+      }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://trustnodelogic.com/projects.html#deathclock-src",
+      "name": "DeathClock Source Repository",
+      "codeRepository": "https://github.com/Loserdub/deathclock",
+      "programmingLanguage": ["JavaScript", "HTML5"],
+      "targetProduct": { "@id": "https://trustnodelogic.com/projects.html#deathclock" },
+      "author": { "@id": "https://trustnodelogic.com/#person" }
+    },
+    {
+      "@type": "SoftwareSourceCode",
+      "@id": "https://trustnodelogic.com/projects.html#visionmain-src",
+      "name": "Trust Node Logic Suite & Web Platform (VISIONMAIN)",
+      "codeRepository": "https://github.com/Loserdub/VISIONMAIN",
+      "programmingLanguage": ["JavaScript", "HTML5", "CSS", "Python"],
+      "author": { "@id": "https://trustnodelogic.com/#person" },
+      "publisher": { "@id": "https://trustnodelogic.com/#organization" }
+    },
+    {
       "@type": "WebSite",
       "@id": "https://trustnodelogic.com/#website",
       "url": "https://trustnodelogic.com",
-      "name": "Trust Node Logic | Pioneer of Hybrid AI Music Production",
-      "description": "Official hub of Justin Ray (JRAY / loserdub), pioneer of the Hybrid AI Music Production methodology, creative technologist, and founder of r/hybridproduction.",
+      "name": "Trust Node Logic · Hybrid Production Research & Audio Studio",
+      "description": "Official hub of Justin Ray (JRAY / loserdub), author of the Hybrid Production Standard (HPS-1.0), creative technologist, and founder of r/hybridproduction.",
       "author": {
         "@id": "https://trustnodelogic.com/#person"
       },
@@ -359,7 +711,8 @@
       "inLanguage": "en-US"
     }
   ]
-}</script>
+}
+</script>
 
 <!-- Favicon -->
 <link href="./favicon.png" rel="icon" type="image/png"/>
