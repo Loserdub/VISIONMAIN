@@ -15,7 +15,13 @@
   "mainEntityOfPage": {
     "@id": "https://trustnodelogic.com/about.html#webpage"
   },
-  "image": "https://trustnodelogic.com/bio-avatar.jpg",
+  "image": {
+    "@type": "ImageObject",
+    "@id": "https://trustnodelogic.com/#person-image",
+    "url": "https://trustnodelogic.com/bio-avatar.jpg",
+    "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+    "caption": "Justin Ray (JRAY / loserdub)"
+  },
   "email": "mailto:trustnodelogic@gmail.com",
   "jobTitle": [
     "Author of HPS-1.0",

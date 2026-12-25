@@ -89,9 +89,14 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/songstructure.html#webpage"
       },
-      "isPartOf": {
-        "@id": "https://trustnodelogic.com/#website"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://trustnodelogic.com/#website"
+        },
+        {
+          "@id": "https://trustnodelogic.com/oct2026aireport.html#article"
+        }
+      ],
       "author": {
         "@id": "https://trustnodelogic.com/#person"
       },
@@ -99,9 +104,47 @@
         "@id": "https://trustnodelogic.com/#organization"
       },
       "datePublished": "2026-08-06",
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-24",
       "image": "https://trustnodelogic.com/assets/images/songstructure-card-og.webp",
-      "inLanguage": "en-US"
+      "inLanguage": "en-US",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Audio Engineering",
+          "url": "https://en.wikipedia.org/wiki/Audio_engineering",
+          "sameAs": "https://www.wikidata.org/wiki/Q654390"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Music Industry",
+          "url": "https://en.wikipedia.org/wiki/Music_industry",
+          "sameAs": "https://www.wikidata.org/wiki/Q230711"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://trustnodelogic.com/lastnewgenre.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/what-is-hybrid.html#article"
+        }
+      ],
+      "wordCount": 2175,
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "main p:first-of-type"
+        ]
+      },
+      "articleSection": "Music Industry Economics & Culture",
+      "keywords": [
+        "three-minute pop song bars",
+        "120 BPM song structure",
+        "streaming skip-rate arrangement",
+        "modern pop hook compression",
+        "royalty payout compression"
+      ]
     },
     {
       "@type": "Person",
@@ -120,7 +163,13 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/about.html#webpage"
       },
-      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#person-image",
+        "url": "https://trustnodelogic.com/bio-avatar.jpg",
+        "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+        "caption": "Justin Ray (JRAY / loserdub)"
+      },
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
         "Author of HPS-1.0",
@@ -297,7 +346,15 @@
         "TNL"
       ],
       "url": "https://trustnodelogic.com/",
-      "logo": "https://trustnodelogic.com/favicon.png",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
       "foundingDate": "2024-08-24",
       "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
@@ -343,7 +400,7 @@
     {
       "@type": "WebSite",
       "@id": "https://trustnodelogic.com/#website",
-      "url": "https://trustnodelogic.com",
+      "url": "https://trustnodelogic.com/",
       "name": "Trust Node Logic | Pioneer of Hybrid AI Music Production",
       "description": "Official hub of Justin Ray (JRAY / loserdub), pioneer of the Hybrid AI Music Production methodology, creative technologist, and founder of r/hybridproduction.",
       "author": {
@@ -353,6 +410,39 @@
         "@id": "https://trustnodelogic.com/#organization"
       },
       "inLanguage": "en-US"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://trustnodelogic.com/songstructure.html#faq",
+      "isPartOf": {
+        "@id": "https://trustnodelogic.com/songstructure.html#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How many bars is a three-minute pop song at 120 BPM in 4/4?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "At 120 beats per minute in 4/4 time, each bar lasts 2 seconds, so a 3-minute (180-second) track contains exactly 90 bars."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How did streaming algorithms change modern song structure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Skip-rate penalties inside the first 30 seconds compressed intros, brought choruses forward, shortened bridges, and favored tightly looping 4-bar hooks."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does structural compression affect all music genres equally?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Short-form pop and hip-hop compressed aggressively, while ambient, jazz, progressive rock, and club extended mixes still preserve longer developmental arcs."
+          }
+        }
+      ]
     }
   ]
 }
@@ -793,6 +883,13 @@
   }
 
 </style>
+<meta property="og:image:alt" content="How Many Bars is a 3-Minute Pop Song? · Trust Node Logic">
+<meta name="twitter:site" content="@TheInnerVision">
+<meta name="twitter:creator" content="@TheInnerVision">
+<meta property="article:published_time" content="2026-08-06">
+<meta property="article:modified_time" content="2026-12-24">
+<meta property="article:author" content="https://trustnodelogic.com/about.html">
+<meta property="article:section" content="Music Industry Economics &amp; Culture">
 </head>
 <body>
 <div class="progress" id="progress"></div>
@@ -1151,6 +1248,22 @@
 </div>
 </div>
 </section>
+
+  <section data-tnl-faq-parity="true" aria-label="Frequently Asked Questions" style="max-width:860px;margin:32px auto;padding:20px 18px 8px;border-top:1px solid rgba(255,255,255,0.12);">
+    <h2 style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#FF9F1C;margin:0 0 14px;">[ TECHNICAL FAQ ]</h2>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">How many bars is a three-minute pop song at 120 BPM in 4/4?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">At 120 beats per minute in 4/4 time, each bar lasts 2 seconds, so a 3-minute (180-second) track contains exactly 90 bars.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">How did streaming algorithms change modern song structure?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Skip-rate penalties inside the first 30 seconds compressed intros, brought choruses forward, shortened bridges, and favored tightly looping 4-bar hooks.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">Does structural compression affect all music genres equally?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">No. Short-form pop and hip-hop compressed aggressively, while ambient, jazz, progressive rock, and club extended mixes still preserve longer developmental arcs.</div>
+    </details>
+  </section>
 </main>
 
 <!-- Rigid Terminal Footer -->

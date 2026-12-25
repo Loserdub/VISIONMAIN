@@ -64,7 +64,13 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/about.html#webpage"
       },
-      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#person-image",
+        "url": "https://trustnodelogic.com/bio-avatar.jpg",
+        "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+        "caption": "Justin Ray (JRAY / loserdub)"
+      },
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
         "Author of HPS-1.0",
@@ -241,7 +247,15 @@
         "TNL"
       ],
       "url": "https://trustnodelogic.com/",
-      "logo": "https://trustnodelogic.com/favicon.png",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
       "foundingDate": "2024-08-24",
       "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
@@ -287,7 +301,7 @@
     {
       "@type": "WebSite",
       "@id": "https://trustnodelogic.com/#website",
-      "url": "https://trustnodelogic.com",
+      "url": "https://trustnodelogic.com/",
       "name": "Trust Node Logic",
       "description": "Independent music technology lab for documenting how recordings are made, with the HPS Attestation Engine, browser audio tools, and research field notes.",
       "potentialAction": {
@@ -318,7 +332,7 @@
       },
       "mainEntityOfPage": "https://trustnodelogic.com/",
       "datePublished": "2026-02-12",
-      "dateModified": "2026-12-16",
+      "dateModified": "2026-12-24",
       "author": {
         "@id": "https://trustnodelogic.com/#person"
       },
@@ -340,93 +354,72 @@
         },
         {
           "@id": "https://www.reddit.com/r/hybridproduction/#organization"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Hybrid Production Standard (HPS-1.0)",
+          "url": "https://trustnodelogic.com/hybridproductionstandard.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Music Provenance & C2PA",
+          "url": "https://en.wikipedia.org/wiki/C2PA",
+          "sameAs": "https://www.wikidata.org/wiki/Q105622176"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Hybrid AI Music Production",
+          "url": "https://trustnodelogic.com/what-is-hybrid.html"
         }
       ],
       "inLanguage": "en-US",
       "hasPart": [
         {
-          "@type": "WebPage",
-          "name": "Music",
-          "url": "https://trustnodelogic.com/music.html",
-          "image": "https://trustnodelogic.com/assets/images/tnl-default-og.webp"
+          "@id": "https://trustnodelogic.com/hybridproductionstandard.html#standard"
         },
         {
-          "@type": "WebPage",
-          "name": "Projects",
-          "url": "https://trustnodelogic.com/projects.html",
-          "image": "https://trustnodelogic.com/assets/images/tnl-default-og.webp"
+          "@id": "https://trustnodelogic.com/what-is-hybrid.html#article"
         },
         {
-          "@type": "ProfilePage",
-          "name": "About",
-          "url": "https://trustnodelogic.com/about.html",
-          "image": "https://trustnodelogic.com/assets/images/tnl-default-og.webp"
+          "@id": "https://trustnodelogic.com/projects.html#webpage"
         },
         {
-          "@type": "WebPage",
-          "name": "What Is Hybrid Production",
-          "url": "https://trustnodelogic.com/what-is-hybrid.html",
-          "image": "https://trustnodelogic.com/assets/images/tnl-default-og.webp"
+          "@id": "https://trustnodelogic.com/pillar-medoid.html#article"
         },
         {
-          "@type": "WebPage",
-          "name": "Services",
-          "url": "https://trustnodelogic.com/services.html",
-          "image": "https://trustnodelogic.com/assets/images/tnl-default-og.webp"
+          "@id": "https://trustnodelogic.com/oct2026aireport.html#article"
         },
         {
-          "@type": "WebPage",
-          "name": "Contact",
-          "url": "https://trustnodelogic.com/contact.html",
-          "image": "https://trustnodelogic.com/assets/images/tnl-default-og.webp"
+          "@id": "https://trustnodelogic.com/music.html#webpage"
         },
         {
-          "@type": "WebPage",
-          "name": "Hybrid Production Standard (HPS-1.0)",
-          "url": "https://trustnodelogic.com/hybridproductionstandard.html",
-          "image": "https://trustnodelogic.com/assets/images/tnl-default-og.webp"
-        },
-        {
-          "@type": "WebPage",
-          "name": "MIXR Studio",
-          "url": "https://trustnodelogic.com/mixrstudio.html",
-          "image": "https://trustnodelogic.com/assets/images/tnl-default-og.webp"
-        },
-        {
-          "@type": "WebPage",
-          "name": "AI Visibility Signal Checker (Artist Finder)",
-          "url": "https://trustnodelogic.com/artistfinder.html",
-          "image": "https://trustnodelogic.com/assets/images/tnl-default-og.webp"
-        },
-        {
-          "@type": "WebPage",
-          "name": "Field Notes",
-          "url": "https://trustnodelogic.com/field-notes.html",
-          "image": "https://trustnodelogic.com/assets/images/tnl-default-og.webp"
-        },
-        {
-          "@type": "WebPage",
-          "name": "HPS Attestation Engine",
-          "url": "https://trustnodelogic.com/hps-engine.html",
-          "image": "https://trustnodelogic.com/assets/images/tnl-default-og.webp"
-        },
-        {
-          "@type": "WebPage",
-          "name": "VOID 1.5 Web Sampler",
-          "url": "https://trustnodelogic.com/void.html",
-          "image": "https://trustnodelogic.com/assets/images/tnl-default-og.webp"
-        },
-        {
-          "@type": "WebPage",
-          "name": "The Trust Signal Chain (2026)",
-          "url": "https://trustnodelogic.com/hp2026.html",
-          "image": "https://trustnodelogic.com/assets/images/tnl-default-og.webp"
+          "@id": "https://trustnodelogic.com/field-notes.html#webpage"
         }
       ],
       "breadcrumb": {
         "@id": "https://trustnodelogic.com/#breadcrumb"
       },
-      "image": "https://trustnodelogic.com/assets/images/tnl-default-og.webp"
+      "image": "https://trustnodelogic.com/assets/images/tnl-default-og.webp",
+      "mentions": [
+        {
+          "@id": "https://trustnodelogic.com/hybridproductionstandard.html#standard"
+        },
+        {
+          "@id": "https://trustnodelogic.com/what-is-hybrid.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/projects.html#webpage"
+        },
+        {
+          "@id": "https://trustnodelogic.com/pillar-medoid.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/oct2026aireport.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/music.html#webpage"
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -479,6 +472,8 @@
  <link rel="prefetch" href="./field-notes.html">
  <link rel="prefetch" href="./music.html">
  <link rel="prefetch" href="./projects.html">
+<meta property="og:image:alt" content="Music Provenance &amp; Hybrid AI Attestation | Trust Node Logic">
+<meta name="twitter:site" content="@TheInnerVision">
 </head>
 <body class="bg-[#0B0C0E] text-[#EAEAEA] antialiased overflow-x-hidden dot-matrix-bg selection:bg-[#FF9F1C] selection:text-black font-sans min-h-screen flex flex-col">
  
@@ -816,7 +811,7 @@
        <span class="lab-triad-label">[ HPS-1.0 IMPLEMENTATION &amp; DISCOVERY ]</span>
        <nav class="lab-triad-links" aria-label="Implementation resources">
          <a href="https://github.com/Loserdub/HPS-1.0-Hybrid-Production-Standard" target="_blank" rel="noopener noreferrer">HPS-1.0 Spec on GitHub ↗</a>
-         <a href="https://trustnodelogic.web.app" target="_blank" rel="noopener noreferrer">DAW Attestation Web App ↗</a>
+         <a href="https://hps.trustnodelogic.com/" target="_blank" rel="noopener noreferrer">DAW Attestation Web App ↗</a>
          <a href="https://trustnodelogic.com/contact.html">Discuss HPS Implementation →</a>
        </nav>
      </div>

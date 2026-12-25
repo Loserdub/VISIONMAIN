@@ -64,6 +64,23 @@
         },
         {
           "@id": "https://trustnodelogic.com/artists.html#disarray"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Electronic Music Production",
+          "url": "https://en.wikipedia.org/wiki/Electronic_music",
+          "sameAs": "https://www.wikidata.org/wiki/Q9778"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Hybrid AI Music Production",
+          "url": "https://trustnodelogic.com/what-is-hybrid.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Audio Engineering",
+          "url": "https://en.wikipedia.org/wiki/Audio_engineering",
+          "sameAs": "https://www.wikidata.org/wiki/Q654390"
         }
       ],
       "mainEntity": {
@@ -76,7 +93,7 @@
       "image": "https://trustnodelogic.com/assets/images/music-card-og.webp",
       "headline": "Music Catalog · loserdub & VISION · Trust Node Logic",
       "datePublished": "2026-05-23",
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-24",
       "author": {
         "@id": "https://trustnodelogic.com/#person"
       },
@@ -84,10 +101,32 @@
         "@id": "https://trustnodelogic.com/#organization"
       },
       "mainEntityOfPage": "https://trustnodelogic.com/music.html",
-      "hasPart": {
-        "@id": "https://trustnodelogic.com/music.html#soundcloud-playlist"
-      },
-      "relatedLink": "https://trustnodelogic.com/artists.html"
+      "hasPart": [
+        {
+          "@id": "https://trustnodelogic.com/loserdub.html#webpage"
+        },
+        {
+          "@id": "https://trustnodelogic.com/artists.html#webpage"
+        },
+        {
+          "@id": "https://trustnodelogic.com/about.html#webpage"
+        },
+        {
+          "@id": "https://trustnodelogic.com/contact.html#webpage"
+        }
+      ],
+      "relatedLink": "https://trustnodelogic.com/artists.html",
+      "mentions": [
+        {
+          "@id": "https://trustnodelogic.com/loserdub.html#webpage"
+        },
+        {
+          "@id": "https://trustnodelogic.com/artists.html#webpage"
+        },
+        {
+          "@id": "https://trustnodelogic.com/what-is-hybrid.html#article"
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -262,7 +301,13 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/about.html#webpage"
       },
-      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#person-image",
+        "url": "https://trustnodelogic.com/bio-avatar.jpg",
+        "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+        "caption": "Justin Ray (JRAY / loserdub)"
+      },
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
         "Author of HPS-1.0",
@@ -439,7 +484,15 @@
         "TNL"
       ],
       "url": "https://trustnodelogic.com/",
-      "logo": "https://trustnodelogic.com/favicon.png",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
       "foundingDate": "2024-08-24",
       "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
@@ -474,7 +527,7 @@
     {
       "@type": "WebSite",
       "@id": "https://trustnodelogic.com/#website",
-      "url": "https://trustnodelogic.com",
+      "url": "https://trustnodelogic.com/",
       "name": "Trust Node Logic",
       "description": "Independent music, audio engineering and hybrid production research.",
       "author": {
@@ -501,6 +554,8 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
 <link href="/llms.txt" rel="alternate" title="AI LLM Knowledge Graph Manifest" type="text/plain"/>
 <link rel="stylesheet" href="./assets/record-label.css?v=f8846d22">
+<meta name="twitter:site" content="@TheInnerVision">
+<meta name="twitter:creator" content="@TheInnerVision">
 </head>
 <body class="bg-[#0B0C0E] text-[#EAEAEA] antialiased overflow-x-hidden record-site selection:bg-[#FF9F1C] selection:text-black font-sans min-h-screen flex flex-col">
  
@@ -582,7 +637,7 @@
       <div class="listening-room">
         <iframe src="https://w.soundcloud.com/player/?url=https%3A%2F%2Fapi.soundcloud.com%2Fusers%2F52177360&amp;color=%23ff9f1c&amp;auto_play=false&amp;hide_related=true&amp;show_comments=false&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=false&amp;visual=false" title="Choose a track from VISION and loserdub on SoundCloud" width="800" height="390" allow="autoplay"></iframe>
         <a class="album-pick" href="./loserdub.html#superposition" aria-label="Explore Superposition by loserdub, ten tracks">
-          <img src="./assets/images/records/superposition.webp" width="500" height="500" fetchpriority="high" alt="">
+          <img src="./assets/images/records/superposition.webp" width="500" height="500" fetchpriority="high" alt="loserdub Superposition album cover artwork">
           <div class="pick-caption"><span class="catalog-label">Album pick · loserdub</span><strong>Superposition</strong><span class="catalog-action">Explore the 10 tracks →</span></div>
         </a>
       </div>
@@ -595,7 +650,7 @@
 
     <div class="project-spread">
       <a class="vision-card" id="vision" href="https://open.spotify.com/artist/6GGZwLOLxVxYGOcMry3NDi" aria-label="Listen to VISION, the hybrid testing ground, on Spotify">
-        <img src="./assets/images/records/vision.webp" width="320" height="320" loading="lazy" decoding="async" alt="">
+        <img src="./assets/images/records/vision.webp" width="320" height="320" loading="lazy" decoding="async" alt="VISION hybrid music project cover artwork">
         <div class="vision-copy">
           <h2 class="project-name">VISION</h2>
           <p>My hybrid production testing ground. Hear VISION alongside le vide and Flawed Future on “FRACTALS.”</p>
@@ -605,9 +660,9 @@
       <section class="roster-card" id="other-artists" data-artist-deck aria-labelledby="roster-title">
         <a class="roster-entry" id="artists-directory" href="./artists.html" aria-label="Browse the other artists">
           <div class="sleeves" aria-hidden="true">
-            <img id="levide" src="./assets/images/records/le-vide.webp" alt="" width="300" height="300" loading="lazy" decoding="async" data-depth="0" data-artist="le vide">
-            <img id="flawedfuture" src="./assets/images/records/flawed-future.webp" alt="" width="320" height="320" loading="lazy" decoding="async" data-depth="1" data-artist="Flawed Future">
-            <img id="disarray" src="./assets/images/records/disarray.webp" alt="" width="320" height="320" loading="lazy" decoding="async" data-depth="2" data-artist="disarray">
+            <img id="levide" src="./assets/images/records/le-vide.webp" alt="le vide music project cover artwork" width="300" height="300" loading="lazy" decoding="async" data-depth="0" data-artist="le vide">
+            <img id="flawedfuture" src="./assets/images/records/flawed-future.webp" alt="Flawed Future music project cover artwork" width="320" height="320" loading="lazy" decoding="async" data-depth="1" data-artist="Flawed Future">
+            <img id="disarray" src="./assets/images/records/disarray.webp" alt="disarray music project cover artwork" width="320" height="320" loading="lazy" decoding="async" data-depth="2" data-artist="disarray">
           </div>
           <div class="roster-copy">
             <h2 class="project-name" id="roster-title">Other artists</h2>

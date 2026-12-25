@@ -4,7 +4,15 @@
   "name": "Trust Node Logic",
   "alternateName": ["JRAY & Trust Node Logic", "TNL"],
   "url": "https://trustnodelogic.com/",
-  "logo": "https://trustnodelogic.com/favicon.png",
+  "logo": {
+    "@type": "ImageObject",
+    "@id": "https://trustnodelogic.com/#logo",
+    "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+    "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+    "width": 512,
+    "height": 512,
+    "caption": "Trust Node Logic"
+  },
   "foundingDate": "2024-08-24",
   "email": "mailto:trustnodelogic@gmail.com",
   "founder": {

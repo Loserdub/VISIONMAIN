@@ -5,10 +5,14 @@ Sitemap: https://trustnodelogic.com/sitemap.xml
 
 User-agent: Googlebot
 Allow: /
+Allow: /assets/
+Allow: /style.css
 Disallow: /void/
 
 User-agent: Bingbot
 Allow: /
+Allow: /assets/
+Allow: /style.css
 Disallow: /void/
 
 User-agent: OAI-SearchBot
@@ -65,5 +69,7 @@ Disallow: /void/
 
 User-agent: *
 Allow: /
+Allow: /assets/
+Allow: /style.css
 Disallow: /void/
 

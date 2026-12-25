@@ -54,22 +54,70 @@
       "headline": "Human Contribution Meets Trust Node Logic: A Technical Guide to Verifying Hybrid Production",
       "description": "Explore how Trust Node Logic verifies human contribution in AI-hybrid music production using node types, Merkle attestation chains, and C2PA manifests.",
       "datePublished": "2026-08-30",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-24",
       "inLanguage": "en-US",
-      "wordCount": 1150,
+      "wordCount": 1742,
       "author": {
         "@id": "https://trustnodelogic.com/#person"
       },
       "publisher": {
         "@id": "https://trustnodelogic.com/#organization"
       },
-      "isPartOf": {
-        "@id": "https://trustnodelogic.com/#website"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://trustnodelogic.com/#website"
+        },
+        {
+          "@id": "https://trustnodelogic.com/hybridproductionstandard.html#standard"
+        }
+      ],
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/humanbridge.html#webpage"
       },
-      "image": "https://trustnodelogic.com/assets/images/tnl-default-og.webp"
+      "image": "https://trustnodelogic.com/assets/images/tnl-default-og.webp",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Music Provenance & C2PA",
+          "url": "https://en.wikipedia.org/wiki/C2PA",
+          "sameAs": "https://www.wikidata.org/wiki/Q105622176"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Hybrid Production Standard (HPS-1.0)",
+          "url": "https://trustnodelogic.com/hybridproductionstandard.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Generative Artificial Intelligence",
+          "url": "https://en.wikipedia.org/wiki/Generative_artificial_intelligence",
+          "sameAs": "https://www.wikidata.org/wiki/Q116972040"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://trustnodelogic.com/c2pa-music-provenance.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/hps5axes.html#article"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "main p:first-of-type"
+        ]
+      },
+      "articleSection": "Music Provenance & HPS-1.0",
+      "keywords": [
+        "human contribution verification",
+        "Merkle attestation tree",
+        "Trust Node Logic",
+        "C2PA audio manifest",
+        "hybrid music provenance",
+        "HPS-1.0"
+      ]
     },
     {
       "@type": "WebPage",
@@ -131,7 +179,13 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/about.html#webpage"
       },
-      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#person-image",
+        "url": "https://trustnodelogic.com/bio-avatar.jpg",
+        "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+        "caption": "Justin Ray (JRAY / loserdub)"
+      },
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
         "Author of HPS-1.0",
@@ -308,7 +362,15 @@
         "TNL"
       ],
       "url": "https://trustnodelogic.com/",
-      "logo": "https://trustnodelogic.com/favicon.png",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
       "foundingDate": "2024-08-24",
       "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
@@ -343,7 +405,7 @@
     {
       "@type": "WebSite",
       "@id": "https://trustnodelogic.com/#website",
-      "url": "https://trustnodelogic.com",
+      "url": "https://trustnodelogic.com/",
       "name": "Trust Node Logic",
       "alternateName": "JRAY Audio & AI Music Research",
       "description": "Justin Ray (JRAY / loserdub) · Author of HPS-1.0, founder of Trust Node Logic, creator of MIXR Studio.",
@@ -354,6 +416,39 @@
         "@id": "https://trustnodelogic.com/#person"
       },
       "inLanguage": "en-US"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://trustnodelogic.com/humanbridge.html#faq",
+      "isPartOf": {
+        "@id": "https://trustnodelogic.com/humanbridge.html#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What does a Trust Node verify in hybrid music production?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Trust Node verifies structured claims about specific production stages by linking human actions, audio stems, and session evidence into auditable node records."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do Merkle attestation chains strengthen provenance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Merkle trees hash individual stem and edit events into a single cryptographic root, making post-export tampering immediately detectable without revealing every underlying file."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do provenance manifests survive music distribution?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pairing embedded container metadata with external hashed manifests, DDEX ERN 4.3 XML, and raw PCM audio seals keeps provenance traceable even when distributors transcode files."
+          }
+        }
+      ]
     }
   ]
 }
@@ -728,6 +823,9 @@
   footer.site-footer a { color: var(--ink-dim); text-decoration: none; }
   footer.site-footer a:hover { color: var(--orange); }
 </style>
+<meta property="og:image:alt" content="Human Contribution Verification · Trust Node Logic">
+<meta name="twitter:site" content="@TheInnerVision">
+<meta property="article:modified_time" content="2026-12-24">
 </head>
 <body>
 
@@ -1074,7 +1172,7 @@
       <a itemprop="url" href="hybridproductionstandard.html#axis-01-origination" style="padding: 0.6rem 1.1rem; border: 1px solid currentColor; text-decoration: none; font-weight: 600; color: #FF9F1C;">
         EXPLORE HPS-1.0 5-AXIS AUTHORSHIP SPEC →
       </a>
-      <a href="https://trustnodelogic.web.app" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; opacity: 0.85; color: #EAEAEA;">
+      <a href="https://hps.trustnodelogic.com/" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; opacity: 0.85; color: #EAEAEA;">
         Scan Native DAW Project in Attestation Engine ↗
       </a>
     </div>
@@ -1114,6 +1212,31 @@
     </a>
   </div>
 
+
+  
+  <section data-tnl-faq-parity="true" aria-label="Frequently Asked Questions" style="max-width:860px;margin:32px auto;padding:20px 18px 8px;border-top:1px solid rgba(255,255,255,0.12);">
+    <h2 style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#FF9F1C;margin:0 0 14px;">[ TECHNICAL FAQ ]</h2>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">What does a Trust Node verify in hybrid music production?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">A Trust Node verifies structured claims about specific production stages by linking human actions, audio stems, and session evidence into auditable node records.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">How do Merkle attestation chains strengthen provenance?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Merkle trees hash individual stem and edit events into a single cryptographic root, making post-export tampering immediately detectable without revealing every underlying file.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">How do provenance manifests survive music distribution?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Pairing embedded container metadata with external hashed manifests, DDEX ERN 4.3 XML, and raw PCM audio seals keeps provenance traceable even when distributors transcode files.</div>
+    </details>
+  </section>
+<nav data-tnl-medoid-links="true" aria-label="Connected Medoid Nodes" style="max-width:960px;margin:28px auto;padding:16px 18px;border-top:1px solid rgba(255,255,255,0.12);">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#9CA3AF;margin-bottom:10px;">[ CONNECTED MEDOID NODES · PROVENANCE & HPS-1.0 ]</div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a href="./hps-engine.html" style="display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid rgba(255,255,255,0.14);background:#121417;color:#EAEAEA;text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;"><span style="color:#FF9F1C;" aria-hidden="true">&#8594;</span> HPS Attestation Engine (DAW Provenance)</a>
+      <a href="./hps5axes.html" style="display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid rgba(255,255,255,0.14);background:#121417;color:#EAEAEA;text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;"><span style="color:#FF9F1C;" aria-hidden="true">&#8594;</span> 5 HPS-1.0 Scoring Axes for Forensics</a>
+      <a href="./c2pa-music-provenance.html" style="display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid rgba(255,255,255,0.14);background:#121417;color:#EAEAEA;text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;"><span style="color:#FF9F1C;" aria-hidden="true">&#8594;</span> C2PA Music Provenance Guide</a>
+    </div>
+  </nav>
 </main>
 
 <!-- Rigid Terminal Footer -->

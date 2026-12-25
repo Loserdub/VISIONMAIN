@@ -46,17 +46,52 @@
         "@id": "https://trustnodelogic.com/#person-image"
       },
       "dateCreated": "2024-08-24T00:00:00-04:00",
-      "dateModified": "2026-12-20",
-      "isPartOf": {
-        "@id": "https://trustnodelogic.com/#website"
-      },
+      "dateModified": "2026-12-24",
+      "isPartOf": [
+        {
+          "@id": "https://trustnodelogic.com/#website"
+        },
+        {
+          "@id": "https://trustnodelogic.com/music.html#webpage"
+        }
+      ],
       "breadcrumb": {
         "@id": "https://trustnodelogic.com/about.html#breadcrumb"
       },
       "inLanguage": "en-US",
       "mainEntity": {
         "@id": "https://trustnodelogic.com/#person"
-      }
+      },
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Hybrid Production Standard (HPS-1.0)",
+          "url": "https://trustnodelogic.com/hybridproductionstandard.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Hybrid AI Music Production",
+          "url": "https://trustnodelogic.com/what-is-hybrid.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Audio Engineering",
+          "url": "https://en.wikipedia.org/wiki/Audio_engineering",
+          "sameAs": "https://www.wikidata.org/wiki/Q654390"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://trustnodelogic.com/hybridproductionstandard.html#standard"
+        },
+        {
+          "@id": "https://trustnodelogic.com/loserdub.html#webpage"
+        },
+        {
+          "@id": "https://trustnodelogic.com/projects.html#webpage"
+        }
+      ],
+      "datePublished": "2024-08-24"
     },
     {
       "@type": "Person",
@@ -286,7 +321,15 @@
         "TNL"
       ],
       "url": "https://trustnodelogic.com/",
-      "logo": "https://trustnodelogic.com/favicon.png",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
       "foundingDate": "2024-08-24",
       "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
@@ -332,7 +375,7 @@
     {
       "@type": "WebSite",
       "@id": "https://trustnodelogic.com/#website",
-      "url": "https://trustnodelogic.com",
+      "url": "https://trustnodelogic.com/",
       "name": "Trust Node Logic | Author of HPS-1.0",
       "description": "Official hub of Justin Ray (JRAY / loserdub), author of HPS-1.0, creative technologist, and founder of r/hybridproduction.",
       "author": {
@@ -390,6 +433,8 @@
     font-size: 12px;
   }
 </style>
+<meta property="og:image:alt" content="About Justin Ray | Origins · Trust Node Logic">
+<meta name="twitter:site" content="@TheInnerVision">
 </head>
 <body class="bg-[#0B0C0E] text-[#EAEAEA] antialiased overflow-x-hidden dot-matrix-bg selection:bg-[#FF9F1C] selection:text-black font-sans min-h-screen flex flex-col">
 
@@ -876,7 +921,7 @@
             <p class="text-xs text-[#71717A] mt-2 mb-4 leading-relaxed">
               Live web attestation engine generating cryptographic manifests and track provenance certificates.
             </p>
-            <a href="https://trustnodelogic.web.app" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-mono font-bold text-[#FF9F1C] hover:underline">
+            <a href="https://hps.trustnodelogic.com/" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-xs font-mono font-bold text-[#FF9F1C] hover:underline">
               <span>HPS Attestation Engine</span>
               <span>↗</span>
             </a>
@@ -932,7 +977,14 @@
       </p>
     </section>
 
-  </main>
+  
+  <nav data-tnl-medoid-links="true" aria-label="Connected Medoid Nodes" style="max-width:960px;margin:28px auto;padding:16px 18px;border-top:1px solid rgba(255,255,255,0.12);">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#9CA3AF;margin-bottom:10px;">[ CONNECTED MEDOID NODES · DISCOGRAPHY & CATALOG ]</div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a href="./loserdub.html" style="display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid rgba(255,255,255,0.14);background:#121417;color:#EAEAEA;text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;"><span style="color:#FF9F1C;" aria-hidden="true">&#8594;</span> loserdub Official Discography</a>
+    </div>
+  </nav>
+</main>
   <!-- Footer -->
   <footer class="w-full bg-[#0B0C0E] border-t border-white/10 py-8 mt-auto z-20 relative">
     <div class="container mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6">

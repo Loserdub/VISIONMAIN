@@ -99,8 +99,8 @@ def audit_repo():
                 file_issues.append("Missing <title> tag")
             else:
                 title_str = title_tag.string.strip()
-                if len(title_str) > 75:
-                    file_issues.append(f"Title length is {len(title_str)} (> 75 chars): '{title_str}'")
+                if len(title_str) > 60:
+                    file_issues.append(f"Title length is {len(title_str)} (> 60 chars): '{title_str}'")
                 if '—' in title_str:
                     file_issues.append(f"Title contains em-dash: '{title_str}'")
                     
@@ -245,6 +245,133 @@ def audit_repo():
                     
         if file_issues:
             findings[fpath] = file_issues
+
+    # 7. Site-wide SEO / Rich Results / Medoid Graph / Zero-Dead-Space Regression Gate
+    defined_ids = set()
+    page_refs = {}
+    body_inlinks = {p: set() for p in main_pages}
+    body_outlinks = {p: set() for p in main_pages}
+
+    def collect_ids(obj):
+        if isinstance(obj, dict):
+            if '@id' in obj and len(obj) > 1:
+                defined_ids.add(obj['@id'])
+            for v in obj.values():
+                collect_ids(v)
+        elif isinstance(obj, list):
+            for item in obj:
+                collect_ids(item)
+
+    def collect_refs(obj, refs):
+        if isinstance(obj, dict):
+            if set(obj.keys()) == {'@id'} and isinstance(obj['@id'], str):
+                refs.add(obj['@id'])
+            for v in obj.values():
+                collect_refs(v, refs)
+        elif isinstance(obj, list):
+            for item in obj:
+                collect_refs(item, refs)
+
+    for fpath in sorted(main_pages):
+        with open(fpath, 'r', encoding='utf-8', errors='ignore') as f:
+            raw_content = f.read()
+        soup = BeautifulSoup(raw_content, 'html.parser')
+        main_el = soup.find('main') or soup.body
+        body_norm = re.sub(r'[^a-z0-9 ]', '', main_el.get_text(' ', strip=True).lower()) if main_el else ''
+
+        # Collect body internal link topology & visible legacy URL hygiene
+        if main_el:
+            for a_tag in main_el.find_all('a', href=True):
+                href = a_tag['href'].strip()
+                if 'trustnodelogic.web.app' in href:
+                    findings.setdefault(fpath, []).append(f"Non-canonical visible link to trustnodelogic.web.app (use https://hps.trustnodelogic.com/)")
+                if href.startswith('https://trustnodelogic.com/'):
+                    t = href.replace('https://trustnodelogic.com/', '').split('#')[0].split('?')[0] or 'index.html'
+                elif href.startswith(('http://', 'https://', 'mailto:', 'tel:', 'javascript:', '#')):
+                    continue
+                else:
+                    t = href.lstrip('./').lstrip('/').split('#')[0].split('?')[0] or 'index.html'
+                if t in body_inlinks and t != fpath:
+                    body_outlinks[fpath].add(t)
+                    body_inlinks[t].add(fpath)
+
+        # Expert meta, Discover, OG, Twitter, alt, and breadcrumb checks
+        rb = soup.find('meta', attrs={'name': 'robots'})
+        if not rb or 'max-image-preview:large' not in rb.get('content', ''):
+            findings.setdefault(fpath, []).append("Missing max-image-preview:large in robots meta")
+        for prop in ('og:image:width', 'og:image:height', 'og:image:alt'):
+            if not soup.find('meta', attrs={'property': prop}):
+                findings.setdefault(fpath, []).append(f"Missing meta property='{prop}'")
+        if not soup.find('meta', attrs={'name': 'twitter:creator'}):
+            findings.setdefault(fpath, []).append("Missing meta name='twitter:creator'")
+        for im in soup.find_all('img'):
+            if not im.get('alt', '').strip():
+                findings.setdefault(fpath, []).append(f"Empty alt attribute on img src='{im.get('src', '')}'")
+        if fpath != 'index.html' and not soup.find(attrs={'aria-label': re.compile('breadcrumb', re.I)}):
+            findings.setdefault(fpath, []).append("Missing visible DOM breadcrumb (aria-label='Breadcrumb')")
+
+        # JSON-LD recursive @id collection + rich results + Medoid checks
+        refs = set()
+        page_has_medoid = False
+        page_has_article = False
+        page_has_faq = False
+        for sc in soup.find_all('script', type='application/ld+json'):
+            try:
+                ld = json.loads(sc.string or '{}')
+            except Exception:
+                continue
+            collect_ids(ld)
+            collect_refs(ld, refs)
+            for node in ld.get('@graph', []):
+                if not isinstance(node, dict):
+                    continue
+                t = node.get('@type')
+                types = t if isinstance(t, list) else ([t] if t else [])
+                if 'WebSite' in types and node.get('url') != 'https://trustnodelogic.com/':
+                    findings.setdefault(fpath, []).append(f"WebSite.url must be 'https://trustnodelogic.com/', found '{node.get('url')}'")
+                if 'isPartOf' in node and 'about' in node:
+                    page_has_medoid = True
+                if 'aggregateRating' in node:
+                    txt_all = main_el.get_text(' ', strip=True).lower() if main_el else ''
+                    if not re.search(r'review|rating', txt_all):
+                        findings.setdefault(fpath, []).append(f"Unverifiable aggregateRating on {node.get('@id', '')} (no visible rating/review in DOM)")
+                if any(x in types for x in ('SoftwareApplication', 'WebApplication')):
+                    for req in ('offers', 'applicationCategory', 'operatingSystem'):
+                        if req not in node:
+                            findings.setdefault(fpath, []).append(f"SW({node.get('name', '')}) missing '{req}'")
+                if 'FAQPage' in types:
+                    page_has_faq = True
+                    missing_q = []
+                    for q in node.get('mainEntity', []):
+                        qn = re.sub(r'[^a-z0-9 ]', '', (q.get('name') or '').lower())
+                        if qn and qn[:30] not in body_norm:
+                            missing_q.append(q.get('name', '')[:40])
+                    if missing_q:
+                        findings.setdefault(fpath, []).append(f"FAQPage Q&As not visible in DOM: {missing_q}")
+                if any(x in types for x in ('TechArticle', 'Article')):
+                    page_has_article = True
+                    for req in ('isPartOf', 'about', 'datePublished', 'dateModified', 'speakable', 'articleSection', 'keywords'):
+                        if not node.get(req):
+                            findings.setdefault(fpath, []).append(f"{node.get('@type')} missing '{req}'")
+        if page_has_article:
+            if not page_has_faq:
+                findings.setdefault(fpath, []).append("Article missing FAQPage schema & visible FAQ")
+            if not soup.find('meta', attrs={'property': 'article:published_time'}):
+                findings.setdefault(fpath, []).append("Article missing meta property='article:published_time'")
+        if not page_has_medoid:
+            findings.setdefault(fpath, []).append("Missing Medoid anchor (node with both isPartOf and about)")
+        page_refs[fpath] = refs
+
+    for fpath, refs in page_refs.items():
+        for r in sorted(refs):
+            if r.startswith('https://trustnodelogic.com/') and r not in defined_ids:
+                findings.setdefault(fpath, []).append(f"Dangling JSON-LD @id ref: {r}")
+
+    for fpath in sorted(main_pages):
+        if len(body_inlinks[fpath]) < 3:
+            findings.setdefault(fpath, []).append(f"Low body inlinks: {len(body_inlinks[fpath])} (< 3)")
+        if len(body_outlinks[fpath]) < 3:
+            findings.setdefault(fpath, []).append(f"Low body outlinks: {len(body_outlinks[fpath])} (< 3)")
 
     with open('audit_out.json', 'w', encoding='utf-8') as out_f:
         json.dump(findings, out_f, indent=2)

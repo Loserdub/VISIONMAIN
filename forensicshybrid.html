@@ -62,21 +62,26 @@
       "name": "Trust Node Logic",
       "description": "Audio intelligence, DAW provenance standards, and hybrid AI music production research.",
       "publisher": {
-        "@id": "https://trustnodelogic.com/#person"
+        "@id": "https://trustnodelogic.com/#organization"
       }
     },
     {
       "@type": "TechArticle",
       "@id": "https://trustnodelogic.com/forensicshybrid.html#article",
-      "isPartOf": {
-        "@id": "https://trustnodelogic.com/#website"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://trustnodelogic.com/#website"
+        },
+        {
+          "@id": "https://trustnodelogic.com/hybridproductionstandard.html#standard"
+        }
+      ],
       "headline": "Forensic AI Detection in Hybrid DAW Projects: Project-Aware, On-Device Verification",
       "description": "On-device forensic AI audio detection parses DAW project files and master WAVs to catch hybrid AI music. Technical research report by Justin Ray.",
       "inLanguage": "en-US",
       "mainEntityOfPage": "https://trustnodelogic.com/forensicshybrid.html",
       "datePublished": "2026-10-29T00:00:00-04:00",
-      "dateModified": "2026-10-29T00:00:00-04:00",
+      "dateModified": "2026-12-24",
       "image": [
         "https://trustnodelogic.com/assets/images/forensicshybrid-card-og.webp",
         "https://trustnodelogic.com/assets/images/local-forensic-pipeline-architecture.png",
@@ -88,9 +93,7 @@
         "@id": "https://trustnodelogic.com/#person"
       },
       "publisher": {
-        "@type": "Organization",
-        "name": "Trust Node Logic",
-        "url": "https://trustnodelogic.com"
+        "@id": "https://trustnodelogic.com/#organization"
       },
       "about": [
         {
@@ -108,10 +111,43 @@
         {
           "@type": "Thing",
           "name": "Hybrid Music Production"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Music Provenance & C2PA",
+          "url": "https://en.wikipedia.org/wiki/C2PA",
+          "sameAs": "https://www.wikidata.org/wiki/Q105622176"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Digital Audio Workstation",
+          "url": "https://en.wikipedia.org/wiki/Digital_audio_workstation",
+          "sameAs": "https://www.wikidata.org/wiki/Q11425"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Hybrid Production Standard (HPS-1.0)",
+          "url": "https://trustnodelogic.com/hybridproductionstandard.html"
         }
       ],
       "articleSection": "Field Notes",
-      "proficiencyLevel": "Expert"
+      "proficiencyLevel": "Expert",
+      "mentions": [
+        {
+          "@id": "https://trustnodelogic.com/hps-engine.html#softwareapplication"
+        },
+        {
+          "@id": "https://trustnodelogic.com/fingerprint.html#article"
+        }
+      ],
+      "wordCount": 3933,
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "main p:first-of-type"
+        ]
+      }
     },
     {
       "@type": "BreadcrumbList",
@@ -154,7 +190,13 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/about.html#webpage"
       },
-      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#person-image",
+        "url": "https://trustnodelogic.com/bio-avatar.jpg",
+        "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+        "caption": "Justin Ray (JRAY / loserdub)"
+      },
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
         "Author of HPS-1.0",
@@ -358,6 +400,55 @@
             "text": "The AI energy ratio, denoted α ∈ [0, 1], is a continuous regression estimate of the proportion of a mix total acoustic energy contributed by synthetic stems. CNN regressors reach a mean absolute error of 0.076 and R² of 0.85 on held-out hybrid mixtures."
           }
         }
+      ]
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://trustnodelogic.com/#organization",
+      "name": "Trust Node Logic",
+      "alternateName": [
+        "JRAY & Trust Node Logic",
+        "TNL"
+      ],
+      "url": "https://trustnodelogic.com/",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
+      "foundingDate": "2024-08-24",
+      "email": "mailto:trustnodelogic@gmail.com",
+      "founder": {
+        "@id": "https://trustnodelogic.com/#person"
+      },
+      "slogan": "The Frontier of Hybrid AI Music Production & Creative Technology",
+      "publishingPrinciples": "https://trustnodelogic.com/hybridproductionstandard.html",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Technical Advisory & Studio Engineering",
+        "email": "trustnodelogic@gmail.com",
+        "url": "https://trustnodelogic.com/contact.html"
+      },
+      "knowsAbout": [
+        "Hybrid Production Standard (HPS-1.0)",
+        "AI Music Provenance",
+        "Audio Engineering & Forensics",
+        "Generative Audio Workflows",
+        "Knowledge Graph Architecture",
+        "DDEX ERN 4.3 & C2PA Verification"
+      ],
+      "sameAs": [
+        "https://github.com/Loserdub/HPS-1.0-Hybrid-Production-Standard",
+        "https://github.com/Loserdub/VISIONMAIN",
+        "https://hps.trustnodelogic.com/",
+        "https://trustnodelogic.web.app",
+        "https://www.reddit.com/r/hybridproduction/",
+        "https://www.youtube.com/@loserdub",
+        "https://github.com/Loserdub"
       ]
     }
   ]
@@ -835,6 +926,8 @@
   .refs a { color: var(--accent-cyan); word-break: break-all; }
   .refs a:hover { color: var(--accent-amber); }
 </style>
+<meta property="og:image:alt" content="Forensic AI Detection in Hybrid DAWs · Trust Node Logic">
+<meta name="twitter:site" content="@TheInnerVision">
 </head>
 <body>
 
@@ -1441,7 +1534,7 @@
       <a class="btn-secondary" href="https://github.com/Loserdub/HPS-1.0-Hybrid-Production-Standard" target="_blank" rel="noopener noreferrer">
         <span>Inspect HPS-1.0 Specification (GitHub) ↗</span>
       </a>
-      <a class="btn-secondary" href="https://trustnodelogic.web.app" target="_blank" rel="noopener noreferrer">
+      <a class="btn-secondary" href="https://hps.trustnodelogic.com/" target="_blank" rel="noopener noreferrer">
         <span>Web App Mirror ↗</span>
       </a>
       <a class="btn-secondary" href="./contact.html">

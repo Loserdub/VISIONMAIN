@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Independent Artist Economics 2026: Splits &amp; Meta Ads · Trust Node Logic</title>
+<title>Independent Artist Economics 2026: Splits & Ads · TNL</title>
 <meta name="description" content="Independent artists audit splits, rethink Meta ads, and reject 360 deals. Justin Ray models 2026 unit economics, streaming thresholds, and master equity.">
 <meta name="author" content="Justin Ray">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -20,7 +20,7 @@
 <!-- OpenGraph & Twitter Cards -->
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Trust Node Logic">
-<meta property="og:title" content="Independent Artist Economics 2026: Splits &amp; Meta Ads · Trust Node Logic">
+<meta property="og:title" content="Independent Artist Economics 2026: Splits & Ads · TNL">
 <meta property="og:description" content="Independent artists audit splits, rethink Meta ads, and reject 360 deals. Justin Ray models 2026 unit economics, streaming thresholds, and master equity.">
 <meta property="og:url" content="https://trustnodelogic.com/independentecon2027.html">
 <meta property="og:image" content="https://trustnodelogic.com/assets/images/independantecon2027-card-og.webp">
@@ -33,7 +33,7 @@
 <meta property="article:modified_time" content="2026-11-23T08:00:00-05:00">
 
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Independent Artist Economics 2026: Splits &amp; Meta Ads · Trust Node Logic">
+<meta name="twitter:title" content="Independent Artist Economics 2026: Splits & Ads · TNL">
 <meta name="twitter:description" content="Independent artists audit splits, rethink Meta ads, and reject 360 deals. Justin Ray models 2026 unit economics, streaming thresholds, and master equity.">
 <meta name="twitter:image" content="https://trustnodelogic.com/assets/images/independantecon2027-card-og.webp">
 <meta name="twitter:image:alt" content="Independent Artist Economics 2026: Production Stems, Vinyl Provenance, and Direct-to-Fan Unit Economics">
@@ -71,7 +71,15 @@
         "TNL"
       ],
       "url": "https://trustnodelogic.com/",
-      "logo": "https://trustnodelogic.com/favicon.png",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
       "foundingDate": "2024-08-24",
       "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
@@ -120,7 +128,13 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/about.html#webpage"
       },
-      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#person-image",
+        "url": "https://trustnodelogic.com/bio-avatar.jpg",
+        "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+        "caption": "Justin Ray (JRAY / loserdub)"
+      },
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
         "Author of HPS-1.0",
@@ -315,9 +329,14 @@
     {
       "@type": "TechArticle",
       "@id": "https://trustnodelogic.com/independentecon2027.html#article",
-      "isPartOf": {
-        "@id": "https://trustnodelogic.com/#website"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://trustnodelogic.com/#website"
+        },
+        {
+          "@id": "https://trustnodelogic.com/oct2026aireport.html#article"
+        }
+      ],
       "mainEntityOfPage": "https://trustnodelogic.com/independentecon2027.html",
       "headline": "Independent Artist Economics 2026: Why Splits, Meta Ads and Label Deals Changed",
       "description": "Independent artists audit splits, rethink Meta ads, and reject 360 deals. Justin Ray models 2026 unit economics, streaming thresholds, and master equity.",
@@ -333,7 +352,7 @@
         "@id": "https://trustnodelogic.com/#organization"
       },
       "datePublished": "2026-11-22T09:00:00-05:00",
-      "dateModified": "2026-11-23T08:00:00-05:00",
+      "dateModified": "2026-12-24",
       "inLanguage": "en-US",
       "articleSection": "Field Notes",
       "keywords": [
@@ -374,6 +393,18 @@
           "@type": "Thing",
           "name": "Digital audio workstation",
           "sameAs": "https://en.wikipedia.org/wiki/Digital_audio_workstation"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Music Industry",
+          "url": "https://en.wikipedia.org/wiki/Music_industry",
+          "sameAs": "https://www.wikidata.org/wiki/Q230711"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Music Copyright",
+          "url": "https://en.wikipedia.org/wiki/Copyright",
+          "sameAs": "https://www.wikidata.org/wiki/Q1297822"
         }
       ],
       "mentions": [
@@ -396,6 +427,56 @@
           "@type": "Organization",
           "name": "Spotify",
           "sameAs": "https://en.wikipedia.org/wiki/Spotify"
+        },
+        {
+          "@id": "https://trustnodelogic.com/oct2026aireport.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/saturation.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/hybridproductionstandard.html#standard"
+        }
+      ],
+      "wordCount": 2951,
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "main p:first-of-type"
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://trustnodelogic.com/independentecon2027.html#faq",
+      "isPartOf": {
+        "@id": "https://trustnodelogic.com/independentecon2027.html#article"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why should independent artists audit mechanical splits before April 2027?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Unclaimed mechanical royalties accumulate in black-box pools; auditing and registering exact songwriter and publisher splits ensures funds route to rights holders before redistribution deadlines."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do Meta ads sent directly to streaming links lose money?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Cold ad clicks rarely generate enough per-stream payout to recoup cost-per-click, making owned fan stores, mailing lists, and high-margin offers far stronger ROAS targets."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do 360 deals compare to 80/20 label services for retained equity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Traditional 360 recoupment exchanges broad revenue rights for upfront capital, whereas 80/20 label services preserve master ownership and higher long-term cash flow once an artist builds traction."
+          }
         }
       ]
     }
@@ -1160,6 +1241,9 @@
     color: var(--accent-amber);
   }
 </style>
+<meta name="twitter:site" content="@TheInnerVision">
+<meta property="article:author" content="https://trustnodelogic.com/about.html">
+<meta property="article:section" content="Field Notes">
 </head>
 <body>
 
@@ -1533,7 +1617,7 @@
     <p><strong>The Independent Operating Rule:</strong> Register and verify every songwriter share across The MLC and SoundExchange before the April 2027 statutory redistribution. Direct paid Meta advertising capital strictly to owned-fan acquisition channels or recordings demonstrating a validated 3%+ save rate. Execute only short-term, capped licensing arrangements where capital deployment and leverage are documented in writing.</p>
   </div>
 
-  <p>Provenance and chain of custody are paramount in this new economic environment. As generative audio tools proliferate and rights databases enforce strict verification, maintaining clean, verifiable documentation mirrors the core attestation logic of the <a href="https://trustnodelogic.com/hybridproductionstandard.html">Hybrid Production Standard (HPS-1.0)</a>. Creators protecting master catalog equity can inspect the open <a href="https://github.com/Loserdub/HPS-1.0-Hybrid-Production-Standard">HPS-1.0 specification repository on GitHub</a>, audit production assets directly via the <a href="https://trustnodelogic.web.app">interactive DAW attestation web app</a>, or <a href="https://trustnodelogic.com/contact.html">contact Trust Node Logic to discuss HPS implementation</a> for enterprise catalogs.</p>
+  <p>Provenance and chain of custody are paramount in this new economic environment. As generative audio tools proliferate and rights databases enforce strict verification, maintaining clean, verifiable documentation mirrors the core attestation logic of the <a href="https://trustnodelogic.com/hybridproductionstandard.html">Hybrid Production Standard (HPS-1.0)</a>. Creators protecting master catalog equity can inspect the open <a href="https://github.com/Loserdub/HPS-1.0-Hybrid-Production-Standard">HPS-1.0 specification repository on GitHub</a>, audit production assets directly via the <a href="https://hps.trustnodelogic.com/">interactive DAW attestation web app</a>, or <a href="https://trustnodelogic.com/contact.html">contact Trust Node Logic to discuss HPS implementation</a> for enterprise catalogs.</p>
 
   <!-- Section 07: FAQ -->
   <h2 id="faq"><span class="sec-num">// 07.</span> Frequently Asked Questions</h2>
@@ -1611,7 +1695,7 @@
           <tr>
             <td><strong>Audio Chain of Custody</strong></td>
             <td>is attested via</td>
-            <td><a href="https://trustnodelogic.web.app">HPS-1.0 DAW Attestation Engine</a></td>
+            <td><a href="https://hps.trustnodelogic.com/">HPS-1.0 DAW Attestation Engine</a></td>
           </tr>
           <tr>
             <td><strong>Hybrid Production Standard (HPS-1.0)</strong></td>
@@ -1696,6 +1780,22 @@
   </section>
 
 </article>
+
+  <section data-tnl-faq-parity="true" aria-label="Frequently Asked Questions" style="max-width:860px;margin:32px auto;padding:20px 18px 8px;border-top:1px solid rgba(255,255,255,0.12);">
+    <h2 style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#FF9F1C;margin:0 0 14px;">[ TECHNICAL FAQ ]</h2>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">Why should independent artists audit mechanical splits before April 2027?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Unclaimed mechanical royalties accumulate in black-box pools; auditing and registering exact songwriter and publisher splits ensures funds route to rights holders before redistribution deadlines.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">Why do Meta ads sent directly to streaming links lose money?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Cold ad clicks rarely generate enough per-stream payout to recoup cost-per-click, making owned fan stores, mailing lists, and high-margin offers far stronger ROAS targets.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">How do 360 deals compare to 80/20 label services for retained equity?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Traditional 360 recoupment exchanges broad revenue rights for upfront capital, whereas 80/20 label services preserve master ownership and higher long-term cash flow once an artist builds traction.</div>
+    </details>
+  </section>
 </main>
 
 <!-- Rigid Terminal Footer -->

@@ -5,7 +5,7 @@
      crossorigin="anonymous"></script>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>What is Hybrid AI Music? The Production & Provenance Standard</title>
+<title>What Is Hybrid AI Music? Production & Provenance Guide</title>
 <meta name="description" content="Technical standard and guide to hybrid AI music production, combining generative audio models with manual DAW arrangement and provenance verification.">
 <meta name="author" content="Justin Ray">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
@@ -17,7 +17,7 @@
 
 <!-- OpenGraph & Twitter Cards -->
 <meta property="og:type" content="article">
-<meta property="og:title" content="What is Hybrid AI Music? The Production & Provenance Standard">
+<meta property="og:title" content="What Is Hybrid AI Music? Production & Provenance Guide">
 <meta property="og:description" content="Technical standard and guide to hybrid AI music production, combining generative audio models with manual DAW arrangement and provenance verification.">
 <meta property="og:url" content="https://trustnodelogic.com/what-is-hybrid.html">
 <meta property="og:site_name" content="Trust Node Logic">
@@ -25,7 +25,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="What is Hybrid AI Music? The Production & Provenance Standard">
+<meta name="twitter:title" content="What Is Hybrid AI Music? Production & Provenance Guide">
 <meta name="twitter:description" content="Technical standard and guide to hybrid AI music production, combining generative audio models with manual DAW arrangement and provenance verification.">
 <meta name="twitter:image" content="https://trustnodelogic.com/assets/images/tnl-default-og.webp">
 <link rel="icon" type="image/png" href="./favicon.png">
@@ -38,7 +38,7 @@
     {
       "@type": "WebSite",
       "@id": "https://trustnodelogic.com/#website",
-      "url": "https://trustnodelogic.com",
+      "url": "https://trustnodelogic.com/",
       "name": "Trust Node Logic | Hybrid AI Music Production Research Hub",
       "description": "Official hub of Justin Ray (JRAY / loserdub), author of the Hybrid Production Standard (HPS-1.0), creative technologist, and founder of r/hybridproduction.",
       "author": {
@@ -58,7 +58,15 @@
         "TNL"
       ],
       "url": "https://trustnodelogic.com/",
-      "logo": "https://trustnodelogic.com/favicon.png",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
       "foundingDate": "2024-08-24",
       "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
@@ -94,7 +102,7 @@
       "@type": "WebPage",
       "@id": "https://trustnodelogic.com/what-is-hybrid.html#webpage",
       "url": "https://trustnodelogic.com/what-is-hybrid.html",
-      "name": "What is Hybrid AI Music? The Production & Provenance Standard",
+      "name": "What Is Hybrid AI Music? Production & Provenance Guide",
       "description": "Technical standard and guide to hybrid AI music production, combining generative audio models with manual DAW arrangement and provenance verification.",
       "isPartOf": {
         "@id": "https://trustnodelogic.com/#website"
@@ -142,7 +150,13 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/about.html#webpage"
       },
-      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#person-image",
+        "url": "https://trustnodelogic.com/bio-avatar.jpg",
+        "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+        "caption": "Justin Ray (JRAY / loserdub)"
+      },
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
         "Author of HPS-1.0",
@@ -312,7 +326,7 @@
     },
     {
       "@type": "TechArticle",
-      "@id": "https://trustnodelogic.com/whatishybrid#article",
+      "@id": "https://trustnodelogic.com/what-is-hybrid.html#article",
       "headline": "What is Hybrid AI Music? The Complete Production & Provenance Framework",
       "alternativeHeadline": "The Production & Provenance Standard",
       "description": "Technical standard and guide to hybrid AI music production, combining generative audio models with manual DAW arrangement and provenance verification.",
@@ -321,7 +335,7 @@
       "image": "https://trustnodelogic.com/assets/images/tnl-default-og.webp",
       "inLanguage": "en-US",
       "datePublished": "2024-03-15",
-      "dateModified": "2026-11-25",
+      "dateModified": "2026-12-24",
       "isPartOf": {
         "@id": "https://trustnodelogic.com/#website"
       },
@@ -334,11 +348,11 @@
       "about": [
         {
           "@type": "DefinedTerm",
-          "@id": "https://trustnodelogic.com/whatishybrid#term-hybrid-ai-music",
+          "@id": "https://trustnodelogic.com/what-is-hybrid.html#term-hybrid-ai-music",
           "name": "Hybrid AI Music",
           "termCode": "HPS-HAM",
           "description": "The production discipline combining human artistic direction (DAW arrangement, live performance, acoustic tracking, and manual synthesis) with generative neural audio models (diffusion, autoregressive, or latent stem generation).",
-          "inDefinedTermSet": "https://trustnodelogic.com/whatishybrid#terms"
+          "inDefinedTermSet": "https://trustnodelogic.com/what-is-hybrid.html#terms"
         },
         {
           "@type": "Thing",
@@ -363,39 +377,119 @@
           "name": "C2PA",
           "url": "https://en.wikipedia.org/wiki/C2PA",
           "sameAs": "https://www.wikidata.org/wiki/Q105622176"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Hybrid AI Music Production",
+          "url": "https://trustnodelogic.com/what-is-hybrid.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Generative Artificial Intelligence",
+          "url": "https://en.wikipedia.org/wiki/Generative_artificial_intelligence",
+          "sameAs": "https://www.wikidata.org/wiki/Q116972040"
         }
       ],
       "proficiencyLevel": "Expert",
-      "dependencies": "Digital Audio Workstation, Neural Audio Checkpoint, C2PA Content Credentials"
+      "dependencies": "Digital Audio Workstation, Neural Audio Checkpoint, C2PA Content Credentials",
+      "mentions": [
+        {
+          "@id": "https://trustnodelogic.com/hybridproductionstandard.html#standard"
+        },
+        {
+          "@id": "https://trustnodelogic.com/projects.html#webpage"
+        },
+        {
+          "@id": "https://trustnodelogic.com/hps-engine.html#softwareapplication"
+        }
+      ],
+      "wordCount": 3525,
+      "hasPart": [
+        {
+          "@id": "https://trustnodelogic.com/suno6.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/sunov6.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/Suno101.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/sunonewtos.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/promptingthemachine.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/neuralvocals.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/agentichybridproduction.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/liquidears.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/may2026tools.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/staccatoreview.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/trainingday.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/machinehumanhybrid.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/futureofhybrid.html#article"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "main p:first-of-type"
+        ]
+      },
+      "articleSection": "Hybrid AI Music Production",
+      "keywords": [
+        "hybrid AI music production",
+        "what is hybrid AI music",
+        "DAW retracking AI stems",
+        "C2PA music provenance",
+        "HPS-1.0 standard",
+        "USCO human authorship"
+      ]
     },
     {
       "@type": "DefinedTermSet",
-      "@id": "https://trustnodelogic.com/whatishybrid#terms",
+      "@id": "https://trustnodelogic.com/what-is-hybrid.html#terms",
       "name": "Hybrid AI Music Terminology & Taxonomy",
       "description": "Canonical terminology and technical definitions governing the Hybrid Production Standard (HPS-1.0) and hybrid audio workflows.",
       "hasDefinedTerm": [
         {
           "@type": "DefinedTerm",
-          "@id": "https://trustnodelogic.com/whatishybrid#term-hybrid-ai-music",
+          "@id": "https://trustnodelogic.com/what-is-hybrid.html#term-hybrid-ai-music",
           "name": "Hybrid AI Music",
           "termCode": "HPS-HAM",
           "description": "The production discipline combining human artistic direction (DAW arrangement, live performance, acoustic tracking, and manual synthesis) with generative neural audio models (diffusion, autoregressive, or latent stem generation). Neural audio serves as raw compositional seed material subjected to manual retracking, structural editing, and human-directed mastering.",
           "url": "https://trustnodelogic.com/what-is-hybrid.html#definition",
-          "inDefinedTermSet": "https://trustnodelogic.com/whatishybrid#terms"
+          "inDefinedTermSet": "https://trustnodelogic.com/what-is-hybrid.html#terms"
         },
         {
           "@type": "DefinedTerm",
-          "@id": "https://trustnodelogic.com/whatishybrid#term-spectral-splitting",
+          "@id": "https://trustnodelogic.com/what-is-hybrid.html#term-spectral-splitting",
           "name": "Spectral Splitting",
           "description": "Precision frequency separation of generative audio noise profiles from tonal content prior to DAW mixing.",
-          "inDefinedTermSet": "https://trustnodelogic.com/whatishybrid#terms"
+          "inDefinedTermSet": "https://trustnodelogic.com/what-is-hybrid.html#terms"
         },
         {
           "@type": "DefinedTerm",
-          "@id": "https://trustnodelogic.com/whatishybrid#term-slerp",
+          "@id": "https://trustnodelogic.com/what-is-hybrid.html#term-slerp",
           "name": "SLERP Audio Merging",
           "description": "Spherical Linear Interpolation applied to audio neural latents for smooth, continuous generative transitions.",
-          "inDefinedTermSet": "https://trustnodelogic.com/whatishybrid#terms"
+          "inDefinedTermSet": "https://trustnodelogic.com/what-is-hybrid.html#terms"
         }
       ]
     },
@@ -551,6 +645,13 @@
     text-transform: uppercase;
   }
 </style>
+<meta property="og:image:alt" content="What Is Hybrid AI Music? Production &amp; Provenance Guide">
+<meta name="twitter:site" content="@TheInnerVision">
+<meta name="twitter:creator" content="@TheInnerVision">
+<meta property="article:published_time" content="2024-03-15">
+<meta property="article:modified_time" content="2026-12-24">
+<meta property="article:author" content="https://trustnodelogic.com/about.html">
+<meta property="article:section" content="Hybrid AI Music Production">
 </head>
 <body class="bg-[#0B0C0E] text-[#EAEAEA] antialiased overflow-x-hidden dot-matrix-bg selection:bg-[#FF9F1C] selection:text-black font-sans min-h-screen flex flex-col">
  
@@ -653,7 +754,7 @@
       <span class="text-white/20">&middot;</span>
       <span>Standard: <a href="https://trustnodelogic.com/hybridproductionstandard.html" class="text-[#FF9F1C] hover:underline">HPS-1.0</a></span>
       <span class="text-white/20">&middot;</span>
-      <span>DAW Verification: <a href="https://hps.trustnodelogic.com/" target="_blank" rel="noopener noreferrer" class="text-[#00F0FF] hover:underline">Attestation Engine</a> (<a href="./hps-engine.html" class="text-[#A1A1AA] hover:text-white hover:underline">Guide</a> · <a href="https://trustnodelogic.web.app" target="_blank" rel="noopener noreferrer" class="text-[#A1A1AA] hover:text-white hover:underline">Web App</a>)</span>
+      <span>DAW Verification: <a href="https://hps.trustnodelogic.com/" target="_blank" rel="noopener noreferrer" class="text-[#00F0FF] hover:underline">Attestation Engine</a> (<a href="./hps-engine.html" class="text-[#A1A1AA] hover:text-white hover:underline">Guide</a> · <a href="https://hps.trustnodelogic.com/" target="_blank" rel="noopener noreferrer" class="text-[#A1A1AA] hover:text-white hover:underline">Web App</a>)</span>
       <span class="text-white/20">&middot;</span>
       <span>Spec: <a href="https://github.com/Loserdub/HPS-1.0-Hybrid-Production-Standard" target="_blank" rel="noopener noreferrer" class="text-[#A1A1AA] hover:text-white hover:underline">GitHub</a></span>
       <span class="text-white/20">&middot;</span>
@@ -1428,7 +1529,26 @@
   </div>
   </article>
   </section>
-  </main>
+  
+  <section data-tnl-faq-parity="true" aria-label="Frequently Asked Questions" style="max-width:860px;margin:32px auto;padding:20px 18px 8px;border-top:1px solid rgba(255,255,255,0.12);">
+    <h2 style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#FF9F1C;margin:0 0 14px;">[ TECHNICAL FAQ ]</h2>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">Can hybrid AI music be copyrighted under US law?</summary>
+      <div style="padding:0 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);padding-top:10px;">Yes. While the U.S. Copyright Office (USCO) denies registration to purely autonomous, machine-generated audio lacking human authorship, hybrid AI music is legally registrable for human-authored elements. Producers who arrange multi-tracks, compose original lyrics and melodies, track live instruments or vocals, and execute manual DSP sound design can register their work under Class SR and Class PA by disclaiming the raw neural seed audio on their application.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">How does hybrid AI music differ from text-to-music generation?</summary>
+      <div style="padding:0 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);padding-top:10px;">Text-to-music generation is an automated process where an algorithm outputs a finished, monolithic stereo file from a text prompt with zero timeline control or human performance. In contrast, hybrid AI music treats neural audio merely as raw compositional seed material. Audio engineers import, deconstruct, and spectrally isolate stems inside a DAW, layering live instruments, re-tracking drums, comping human vocals, executing macro arrangement, and embedding C2PA provenance credentials.</div>
+    </details>
+  </section>
+
+  <nav data-tnl-medoid-links="true" aria-label="Connected Medoid Nodes" style="max-width:960px;margin:28px auto;padding:16px 18px;border-top:1px solid rgba(255,255,255,0.12);">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#9CA3AF;margin-bottom:10px;">[ CONNECTED MEDOID NODES · CATALOG & PRACTICE ]</div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a href="./loserdub.html" style="display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid rgba(255,255,255,0.14);background:#121417;color:#EAEAEA;text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;"><span style="color:#FF9F1C;" aria-hidden="true">&#8594;</span> loserdub Official Discography</a>
+    </div>
+  </nav>
+</main>
 
   <!-- Footer -->
   <footer class="w-full bg-[#0B0C0E] border-t border-white/10 py-8 mt-auto z-20 relative">

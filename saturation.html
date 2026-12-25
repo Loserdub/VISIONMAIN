@@ -88,9 +88,14 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/saturation.html#webpage"
       },
-      "isPartOf": {
-        "@id": "https://trustnodelogic.com/#website"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://trustnodelogic.com/#website"
+        },
+        {
+          "@id": "https://trustnodelogic.com/oct2026aireport.html#article"
+        }
+      ],
       "author": {
         "@id": "https://trustnodelogic.com/#person"
       },
@@ -98,11 +103,41 @@
         "@id": "https://trustnodelogic.com/#organization"
       },
       "datePublished": "2026-08-08",
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-24",
       "image": "https://trustnodelogic.com/assets/images/saturation-card-og.webp",
       "articleSection": "Field Notes",
       "keywords": "music streaming statistics, Billboard charts, Luminate data, AI generated music, artist streaming income, music industry 2026",
-      "inLanguage": "en-US"
+      "inLanguage": "en-US",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Music Industry",
+          "url": "https://en.wikipedia.org/wiki/Music_industry",
+          "sameAs": "https://www.wikidata.org/wiki/Q230711"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Generative Artificial Intelligence",
+          "url": "https://en.wikipedia.org/wiki/Generative_artificial_intelligence",
+          "sameAs": "https://www.wikidata.org/wiki/Q116972040"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://trustnodelogic.com/oct2026aireport.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/independentecon2027.html#article"
+        }
+      ],
+      "wordCount": 3430,
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "main p:first-of-type"
+        ]
+      }
     },
     {
       "@type": "Person",
@@ -121,7 +156,13 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/about.html#webpage"
       },
-      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#person-image",
+        "url": "https://trustnodelogic.com/bio-avatar.jpg",
+        "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+        "caption": "Justin Ray (JRAY / loserdub)"
+      },
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
         "Author of HPS-1.0",
@@ -298,7 +339,15 @@
         "TNL"
       ],
       "url": "https://trustnodelogic.com/",
-      "logo": "https://trustnodelogic.com/favicon.png",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
       "foundingDate": "2024-08-24",
       "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
@@ -333,7 +382,7 @@
     {
       "@type": "WebSite",
       "@id": "https://trustnodelogic.com/#website",
-      "url": "https://trustnodelogic.com",
+      "url": "https://trustnodelogic.com/",
       "name": "Trust Node Logic",
       "alternateName": "JRAY Audio & AI Music Research",
       "description": "Justin Ray (JRAY / loserdub) · Pioneer of Hybrid AI Music Production, author of HPS-1.0, creator of MIXR Studio.",
@@ -344,6 +393,39 @@
         "@id": "https://trustnodelogic.com/#person"
       },
       "inLanguage": "en-US"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://trustnodelogic.com/saturation.html#faq",
+      "isPartOf": {
+        "@id": "https://trustnodelogic.com/saturation.html#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the Denominator Problem in music streaming economics?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Pro-rata royalty pools divide fixed revenue by total eligible streams; as daily uploads exceed 100,000 tracks, individual payouts dilute unless an artist captures loyal repeat attention."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why do catalog tracks still dominate total streaming volume?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Familiar songs benefit from lower skip rates, playlist momentum, and passive listener retention, accounting for the majority of aggregate platform playback."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can independent artists escape pure volume competition?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Focus on verified provenance, distinct sonic identity, direct-to-fan monetization, and high-retention catalog building rather than racing mass unverified upload volume."
+          }
+        }
+      ]
     }
   ]
 }
@@ -654,6 +736,8 @@
  .bio{flex-direction:column;}
  }
 </style>
+<meta name="twitter:site" content="@TheInnerVision">
+<meta property="article:modified_time" content="2026-12-24">
 </head>
 <body>
 
@@ -1121,6 +1205,31 @@
  </div>
  </section>
 
+
+  
+  
+  <p style="max-width:860px;margin:20px auto 0;padding:0 18px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#A1A1AA;letter-spacing:0.06em;">Authored by <a href="./about.html" style="color:#EAEAEA;text-decoration:none;border-bottom:1px solid #FF9F1C;">Justin Ray</a> · Author of HPS-1.0 · Trust Node Logic</p>
+<section data-tnl-faq-parity="true" aria-label="Frequently Asked Questions" style="max-width:860px;margin:32px auto;padding:20px 18px 8px;border-top:1px solid rgba(255,255,255,0.12);">
+    <h2 style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#FF9F1C;margin:0 0 14px;">[ TECHNICAL FAQ ]</h2>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">What is the Denominator Problem in music streaming economics?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Pro-rata royalty pools divide fixed revenue by total eligible streams; as daily uploads exceed 100,000 tracks, individual payouts dilute unless an artist captures loyal repeat attention.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">Why do catalog tracks still dominate total streaming volume?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Familiar songs benefit from lower skip rates, playlist momentum, and passive listener retention, accounting for the majority of aggregate platform playback.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">How can independent artists escape pure volume competition?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Focus on verified provenance, distinct sonic identity, direct-to-fan monetization, and high-retention catalog building rather than racing mass unverified upload volume.</div>
+    </details>
+  </section>
+<nav data-tnl-medoid-links="true" aria-label="Connected Medoid Nodes" style="max-width:960px;margin:28px auto;padding:16px 18px;border-top:1px solid rgba(255,255,255,0.12);">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#9CA3AF;margin-bottom:10px;">[ CONNECTED MEDOID NODES · MUSIC ECONOMICS ]</div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a href="./independentecon2027.html" style="display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid rgba(255,255,255,0.14);background:#121417;color:#EAEAEA;text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;"><span style="color:#FF9F1C;" aria-hidden="true">&#8594;</span> Independent Artist Economics 2026: Splits & Ads</a>
+    </div>
+  </nav>
 </main>
 
 <!-- Rigid Terminal Footer -->

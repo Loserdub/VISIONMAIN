@@ -87,9 +87,14 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/trainingday.html#webpage"
       },
-      "isPartOf": {
-        "@id": "https://trustnodelogic.com/#website"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://trustnodelogic.com/#website"
+        },
+        {
+          "@id": "https://trustnodelogic.com/what-is-hybrid.html#article"
+        }
+      ],
       "author": {
         "@id": "https://trustnodelogic.com/#person"
       },
@@ -97,9 +102,52 @@
         "@id": "https://trustnodelogic.com/#organization"
       },
       "datePublished": "2026-05-06",
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-24",
       "image": "https://trustnodelogic.com/assets/images/tnl-default-og.webp",
-      "inLanguage": "en-US"
+      "inLanguage": "en-US",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Generative Artificial Intelligence",
+          "url": "https://en.wikipedia.org/wiki/Generative_artificial_intelligence",
+          "sameAs": "https://www.wikidata.org/wiki/Q116972040"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Music Copyright",
+          "url": "https://en.wikipedia.org/wiki/Copyright",
+          "sameAs": "https://www.wikidata.org/wiki/Q1297822"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Hybrid AI Music Production",
+          "url": "https://trustnodelogic.com/what-is-hybrid.html"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://trustnodelogic.com/sunonewtos.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/hybridproductionstandard.html#standard"
+        }
+      ],
+      "wordCount": 1271,
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "main p:first-of-type"
+        ]
+      },
+      "articleSection": "Hybrid AI Music Production",
+      "keywords": [
+        "uploading music to AI platforms",
+        "AI training dataset rights",
+        "loop vs full song upload",
+        "Suno Udio IP rights",
+        "artist training data"
+      ]
     },
     {
       "@type": "Person",
@@ -118,7 +166,13 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/about.html#webpage"
       },
-      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#person-image",
+        "url": "https://trustnodelogic.com/bio-avatar.jpg",
+        "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+        "caption": "Justin Ray (JRAY / loserdub)"
+      },
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
         "Author of HPS-1.0",
@@ -295,7 +349,15 @@
         "TNL"
       ],
       "url": "https://trustnodelogic.com/",
-      "logo": "https://trustnodelogic.com/favicon.png",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
       "foundingDate": "2024-08-24",
       "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
@@ -341,7 +403,7 @@
     {
       "@type": "WebSite",
       "@id": "https://trustnodelogic.com/#website",
-      "url": "https://trustnodelogic.com",
+      "url": "https://trustnodelogic.com/",
       "name": "Trust Node Logic | Pioneer of Hybrid AI Music Production",
       "description": "Official hub of Justin Ray (JRAY / loserdub), pioneer of the Hybrid AI Music Production methodology, creative technologist, and founder of r/hybridproduction.",
       "author": {
@@ -351,6 +413,39 @@
         "@id": "https://trustnodelogic.com/#organization"
       },
       "inLanguage": "en-US"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://trustnodelogic.com/trainingday.html#faq",
+      "isPartOf": {
+        "@id": "https://trustnodelogic.com/trainingday.html#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the main difference between uploading a loop vs. a full song to AI platforms?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Uploading a short isolated loop limits exposed musical IP and arrangement data, whereas uploading a full master exposes complete melodies, vocal identity, structure, and commercial value."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why should artists inspect Terms of Service before uploading stems?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Platform terms define whether uploaded audio receives broad licenses for processing, storage, derivative generation, or model improvement, which directly affects future rights."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What practical precautions protect unreleased recordings?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use anonymized scratch ideas instead of flagship masters, keep original DAW stems and hashes documented locally, and avoid uploading client-owned material without written permission."
+          }
+        }
+      ]
     }
   ]
 }
@@ -853,7 +948,14 @@
 </style>
 <link href="/sitemap.xml" rel="sitemap" type="application/xml"/>
 <link href="/llms.txt" rel="alternate" title="AI LLM Knowledge Graph Manifest" type="text/plain"/>
-</link></head>
+</link><meta property="og:image:alt" content="Uploading Music to AI: IP Realities · Trust Node Logic">
+<meta name="twitter:site" content="@TheInnerVision">
+<meta name="twitter:creator" content="@TheInnerVision">
+<meta property="article:published_time" content="2026-05-06">
+<meta property="article:modified_time" content="2026-12-24">
+<meta property="article:author" content="https://trustnodelogic.com/about.html">
+<meta property="article:section" content="Hybrid AI Music Production">
+</head>
 <body>
 <!-- Brutalist Sticky Header -->
   <header class="sticky top-0 left-0 right-0 z-50 bg-[#0B0C0E]/95 backdrop-blur-md border-b border-white/10 py-3.5">
@@ -1086,6 +1188,24 @@
  </p>
 </div>
 </section>
+
+  
+  <p style="max-width:860px;margin:20px auto 0;padding:0 18px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#A1A1AA;letter-spacing:0.06em;">Authored by <a href="./about.html" style="color:#EAEAEA;text-decoration:none;border-bottom:1px solid #FF9F1C;">Justin Ray</a> · Author of HPS-1.0 · Trust Node Logic</p>
+<section data-tnl-faq-parity="true" aria-label="Frequently Asked Questions" style="max-width:860px;margin:32px auto;padding:20px 18px 8px;border-top:1px solid rgba(255,255,255,0.12);">
+    <h2 style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#FF9F1C;margin:0 0 14px;">[ TECHNICAL FAQ ]</h2>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">What is the main difference between uploading a loop vs. a full song to AI platforms?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Uploading a short isolated loop limits exposed musical IP and arrangement data, whereas uploading a full master exposes complete melodies, vocal identity, structure, and commercial value.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">Why should artists inspect Terms of Service before uploading stems?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Platform terms define whether uploaded audio receives broad licenses for processing, storage, derivative generation, or model improvement, which directly affects future rights.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">What practical precautions protect unreleased recordings?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Use anonymized scratch ideas instead of flagship masters, keep original DAW stems and hashes documented locally, and avoid uploading client-owned material without written permission.</div>
+    </details>
+  </section>
 </main>
 
 <!-- Rigid Terminal Footer -->

@@ -91,7 +91,8 @@
       "offers": {
         "@type": "Offer",
         "price": "0",
-        "priceCurrency": "USD"
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
       },
       "author": {
         "@id": "https://trustnodelogic.com/#person"
@@ -99,56 +100,56 @@
       "publisher": {
         "@id": "https://trustnodelogic.com/#organization"
       },
-      "isPartOf": {
-        "@id": "https://trustnodelogic.com/#website"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://trustnodelogic.com/#website"
+        },
+        {
+          "@id": "https://trustnodelogic.com/projects.html#webpage"
+        }
+      ],
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/mixrstudio.html#webpage"
       },
       "image": "https://trustnodelogic.com/assets/images/hp2026-card.png",
       "sameAs": "https://github.com/Loserdub/VISIONMAIN",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "ratingCount": "42",
-        "reviewCount": "42",
-        "bestRating": "5",
-        "worstRating": "1"
-      },
-      "review": [
+      "screenshot": "https://trustnodelogic.com/assets/images/projects/mixr.webp",
+      "isAccessibleForFree": true,
+      "browserRequirements": "Requires modern browser with Web Audio API",
+      "datePublished": "2025-11-15",
+      "dateModified": "2026-12-24",
+      "about": [
         {
-          "@type": "Review",
-          "name": "Essential workflow tool for hybrid audio producers",
-          "reviewBody": "MIXR Studio solves the hardest part of hybrid production: slicing, arranging, and seamlessly stitching AI audio generations directly in the browser with zero latency and full WAV export.",
-          "datePublished": "2026-07-20",
-          "author": {
-            "@type": "Person",
-            "name": "Marcus Vance"
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
+          "@type": "DefinedTerm",
+          "name": "Web Audio API",
+          "url": "https://en.wikipedia.org/wiki/Web_Audio_API",
+          "sameAs": "https://www.wikidata.org/wiki/Q7978553"
         },
         {
-          "@type": "Review",
-          "name": "Incredible browser-native performance",
-          "reviewBody": "The transient detection, drag-and-drop master timeline, and spectral splitting workflow make rearranging stems effortless without launching a heavyweight desktop DAW.",
-          "datePublished": "2026-08-02",
-          "author": {
-            "@type": "Person",
-            "name": "Elena Rostova"
-          },
-          "reviewRating": {
-            "@type": "Rating",
-            "ratingValue": "5",
-            "bestRating": "5",
-            "worstRating": "1"
-          }
+          "@type": "DefinedTerm",
+          "name": "Audio Engineering",
+          "url": "https://en.wikipedia.org/wiki/Audio_engineering",
+          "sameAs": "https://www.wikidata.org/wiki/Q654390"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Digital Signal Processing",
+          "url": "https://en.wikipedia.org/wiki/Digital_signal_processing",
+          "sameAs": "https://www.wikidata.org/wiki/Q173294"
         }
-      ]
+      ],
+      "mentions": [
+        {
+          "@id": "https://trustnodelogic.com/void.html#webapp"
+        },
+        {
+          "@id": "https://trustnodelogic.com/hps-engine.html#softwareapplication"
+        },
+        {
+          "@id": "https://trustnodelogic.com/what-is-hybrid.html#article"
+        }
+      ],
+      "inLanguage": "en-US"
     },
     {
       "@type": "Person",
@@ -167,7 +168,13 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/about.html#webpage"
       },
-      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#person-image",
+        "url": "https://trustnodelogic.com/bio-avatar.jpg",
+        "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+        "caption": "Justin Ray (JRAY / loserdub)"
+      },
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
         "Author of HPS-1.0",
@@ -344,7 +351,15 @@
         "TNL"
       ],
       "url": "https://trustnodelogic.com/",
-      "logo": "https://trustnodelogic.com/favicon.png",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
       "foundingDate": "2024-08-24",
       "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
@@ -390,7 +405,7 @@
     {
       "@type": "WebSite",
       "@id": "https://trustnodelogic.com/#website",
-      "url": "https://trustnodelogic.com",
+      "url": "https://trustnodelogic.com/",
       "name": "Trust Node Logic | Pioneer of Hybrid AI Music Production",
       "description": "Official hub of Justin Ray (JRAY / loserdub), pioneer of the Hybrid AI Music Production methodology, creative technologist, and founder of r/hybridproduction.",
       "author": {
@@ -2257,6 +2272,9 @@
 </style>
 <link href="/sitemap.xml" rel="sitemap" type="application/xml"/>
 <link href="/llms.txt" rel="alternate" title="AI LLM Knowledge Graph Manifest" type="text/plain"/>
+<meta property="og:image:alt" content="MIXR Studio: Free Web Audio Segment Mixer · Trust Node Logic">
+<meta name="twitter:site" content="@TheInnerVision">
+<meta name="twitter:creator" content="@TheInnerVision">
 </head>
 <body>
 <div class="app">
@@ -2269,7 +2287,7 @@
 <a class="nav-link" href="./field-notes.html">field notes</a>
 <a class="nav-link" href="./projects.html">projects</a>
 <a class="nav-link" href="./about.html">about</a>
-<a class="nav-link" href="https://trustnodelogic.web.app" target="_blank" rel="noopener">HPS Engine ↗</a>
+<a class="nav-link" href="https://hps.trustnodelogic.com/" target="_blank" rel="noopener">HPS Engine ↗</a>
 <button class="nav-link" onclick="openIntroModal()" style="background:var(--accent-dim); color:var(--accent); border:1px solid var(--accent-border); padding:2px 8px; border-radius:4px; font-family:var(--font-mono); font-size:10px; cursor:pointer;" title="Quick Start Guide">? guide</button>
 </nav>
 <div class="header-sub" id="session-bpm-display">ai song segment mixer v1.2</div>
@@ -2427,6 +2445,16 @@
 <div class="suggestions-row" id="suggestions-row"></div>
 </div>
 </div>
+
+  <nav data-tnl-medoid-links="true" aria-label="Connected Medoid Nodes" style="max-width:960px;margin:28px auto;padding:16px 18px;border-top:1px solid rgba(255,255,255,0.12);">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#9CA3AF;margin-bottom:10px;">[ CONNECTED MEDOID NODES · BROWSER DSP LAB ]</div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a href="./projects.html" style="display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid rgba(255,255,255,0.14);background:#121417;color:#EAEAEA;text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;"><span style="color:#FF9F1C;" aria-hidden="true">&#8594;</span> All 11 Browser Audio Tools & DSP Lab</a>
+      <a href="./hps-engine.html" style="display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid rgba(255,255,255,0.14);background:#121417;color:#EAEAEA;text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;"><span style="color:#FF9F1C;" aria-hidden="true">&#8594;</span> HPS Attestation Engine (DAW Provenance)</a>
+      <a href="./void.html" style="display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid rgba(255,255,255,0.14);background:#121417;color:#EAEAEA;text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;"><span style="color:#FF9F1C;" aria-hidden="true">&#8594;</span> VOID 1.5 Web Sampler & Slicer</a>
+      <a href="./what-is-hybrid.html" style="display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid rgba(255,255,255,0.14);background:#121417;color:#EAEAEA;text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;"><span style="color:#FF9F1C;" aria-hidden="true">&#8594;</span> What Is Hybrid AI Music Production?</a>
+    </div>
+  </nav>
 </main>
 <footer>
 <div class="hint-text">click seg to preview/select · drag seg → master · drag clip edges or cut handles to trim · space play ·

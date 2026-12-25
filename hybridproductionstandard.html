@@ -98,9 +98,82 @@
         "@id": "https://trustnodelogic.com/#organization"
       },
       "datePublished": "2026-07-28",
-      "dateModified": "2026-10-23",
+      "dateModified": "2026-12-24",
       "image": "https://trustnodelogic.com/assets/images/hypro.webp",
-      "inLanguage": "en-US"
+      "inLanguage": "en-US",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Hybrid Production Standard (HPS-1.0)",
+          "url": "https://trustnodelogic.com/hybridproductionstandard.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Music Provenance & C2PA",
+          "url": "https://en.wikipedia.org/wiki/C2PA",
+          "sameAs": "https://www.wikidata.org/wiki/Q105622176"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Music Copyright",
+          "url": "https://en.wikipedia.org/wiki/Copyright",
+          "sameAs": "https://www.wikidata.org/wiki/Q1297822"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://trustnodelogic.com/hps-engine.html#softwareapplication"
+        },
+        {
+          "@id": "https://trustnodelogic.com/what-is-hybrid.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/pillar-medoid.html#article"
+        }
+      ],
+      "wordCount": 3948,
+      "hasPart": [
+        {
+          "@id": "https://trustnodelogic.com/hps-engine.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/hps5axes.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/whyhpsdoc.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/c2pa-music-provenance.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/fingerprint.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/forensicshybrid.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/humanbridge.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/hp2026.html#article"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "main p:first-of-type"
+        ]
+      },
+      "articleSection": "Music Provenance & HPS-1.0",
+      "keywords": [
+        "Hybrid Production Standard",
+        "HPS-1.0 specification",
+        "five-axis music attestation",
+        "DDEX ERN 4.3",
+        "EU AI Act Article 50",
+        "music provenance standard"
+      ]
     },
     {
       "@type": "CreativeWork",
@@ -128,7 +201,13 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/about.html#webpage"
       },
-      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#person-image",
+        "url": "https://trustnodelogic.com/bio-avatar.jpg",
+        "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+        "caption": "Justin Ray (JRAY / loserdub)"
+      },
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
         "Author of HPS-1.0",
@@ -305,7 +384,15 @@
         "TNL"
       ],
       "url": "https://trustnodelogic.com/",
-      "logo": "https://trustnodelogic.com/favicon.png",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
       "foundingDate": "2024-08-24",
       "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
@@ -351,7 +438,7 @@
     {
       "@type": "WebSite",
       "@id": "https://trustnodelogic.com/#website",
-      "url": "https://trustnodelogic.com",
+      "url": "https://trustnodelogic.com/",
       "name": "Trust Node Logic | Author of HPS-1.0",
       "description": "Official hub of Justin Ray (JRAY / loserdub), author of HPS-1.0, creative technologist, and founder of r/hybridproduction.",
       "author": {
@@ -378,6 +465,39 @@
       "creator": {
         "@id": "https://trustnodelogic.com/#person"
       }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://trustnodelogic.com/hybridproductionstandard.html#faq",
+      "isPartOf": {
+        "@id": "https://trustnodelogic.com/hybridproductionstandard.html#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Who is the Hybrid Production Standard (HPS-1.0) built for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HPS-1.0 serves independent producers, recording engineers, record labels, distributors, and collecting societies needing consistent disclosure across human, hybrid, and AI-assisted releases."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the five scoring axes of HPS-1.0?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "HPS-1.0 scores Origination (O), Performance (P), Curation (C), Sound Source (S), and Post-Production (M) as Human (H), Hybrid (H+A), or Autonomous Synthetic (A)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does HPS-1.0 support EU AI Act Article 50 and DDEX ERN 4.3?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Five-axis scores resolve deterministically into provenance tiers (Tier H, X1-X4, Tier A) that export directly as DDEX ERN 4.3 XML, JSON sidecars, PDF evidence reports, and C2PA-ready assertions."
+          }
+        }
+      ]
     }
   ]
 }
@@ -2919,6 +3039,12 @@
   font-weight: 700;
  }
 </style>
+<meta name="twitter:site" content="@TheInnerVision">
+<meta name="twitter:creator" content="@TheInnerVision">
+<meta property="article:published_time" content="2026-07-28">
+<meta property="article:modified_time" content="2026-12-24">
+<meta property="article:author" content="https://trustnodelogic.com/about.html">
+<meta property="article:section" content="Music Provenance &amp; HPS-1.0">
 </head>
 <body>
 
@@ -3247,7 +3373,7 @@
  </div>
  <div class="chapter-interstitial-rule"></div>
  <div class="chapter-executive-takeaway">
-  <strong>Executive Takeaway:</strong> The Hybrid Production Standard (HPS-1.0) by Justin Ray establishes a cryptographic provenance bridge between record labels, DDEX ERN 4.3 distributor feeds, and streaming DSPs, defending master catalog equity under US Copyright Office (USCO) human authorship guidelines.
+  <strong>Executive Takeaway:</strong> The Hybrid Production Standard (HPS-1.0) establishes a cryptographic provenance bridge between record labels, DDEX ERN 4.3 distributor feeds, and streaming DSPs, defending master catalog equity under US Copyright Office (USCO) human authorship guidelines.
  </div>
 </div>
 <div class="kicker">Three Essential Stakeholders</div>
@@ -4070,7 +4196,7 @@
     </div>
     <div class="flex flex-wrap gap-3">
       <a class="px-4 py-2 bg-white text-black font-bold font-mono text-xs uppercase tracking-wider hover:bg-[#FF9F1C] transition-colors" href="https://hps.trustnodelogic.com/" target="_blank" rel="noopener noreferrer">Launch DAW Engine ↗</a>
-      <a class="px-4 py-2 border border-white/20 text-[#EAEAEA] font-mono text-xs uppercase tracking-wider hover:border-[#FF9F1C] hover:text-[#FF9F1C] transition-colors" href="https://trustnodelogic.web.app" target="_blank" rel="noopener noreferrer">Web App Mirror ↗</a>
+      <a class="px-4 py-2 border border-white/20 text-[#EAEAEA] font-mono text-xs uppercase tracking-wider hover:border-[#FF9F1C] hover:text-[#FF9F1C] transition-colors" href="https://hps.trustnodelogic.com/" target="_blank" rel="noopener noreferrer">Web App Mirror ↗</a>
       <a class="px-4 py-2 border border-white/20 text-[#EAEAEA] font-mono text-xs uppercase tracking-wider hover:border-[#FF9F1C] hover:text-[#FF9F1C] transition-colors" href="/">TrustNodeLogic.com (Home)</a>
     </div>
   </div>
@@ -4081,6 +4207,22 @@
     <p class="m-0 leading-relaxed text-[#A1A1AA]">2026-10-23 · Generative engine extraction pass: tightened self-contained definition within first 60 words of lede, structured all H2 headings with immediate direct answers, added standalone 5-query Q&amp;A section, and appended verified primary sources directory (EU AI Act, USCO, C2PA, DDEX).<br><br>2026-10-22 · Corrected EU AI Act transparency non-compliance penalties to Article 99(4)(g) thresholds (&euro;15M / 3% turnover), updated enforcement tense to reflect August 2, 2026 application date, added European Commission 10 June 2026 Code of Practice and 20 July 2026 Article 50 guidelines documentation, relabeled verification endpoint specification, and harmonized author metadata with repository policy.</p>
   </div>
 </section>
+
+  <section data-tnl-faq-parity="true" aria-label="Frequently Asked Questions" style="max-width:860px;margin:32px auto;padding:20px 18px 8px;border-top:1px solid rgba(255,255,255,0.12);">
+    <h2 style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#FF9F1C;margin:0 0 14px;">[ TECHNICAL FAQ ]</h2>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">Who is the Hybrid Production Standard (HPS-1.0) built for?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">HPS-1.0 serves independent producers, recording engineers, record labels, distributors, and collecting societies needing consistent disclosure across human, hybrid, and AI-assisted releases.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">What are the five scoring axes of HPS-1.0?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">HPS-1.0 scores Origination (O), Performance (P), Curation (C), Sound Source (S), and Post-Production (M) as Human (H), Hybrid (H+A), or Autonomous Synthetic (A).</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">How does HPS-1.0 support EU AI Act Article 50 and DDEX ERN 4.3?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Five-axis scores resolve deterministically into provenance tiers (Tier H, X1-X4, Tier A) that export directly as DDEX ERN 4.3 XML, JSON sidecars, PDF evidence reports, and C2PA-ready assertions.</div>
+    </details>
+  </section>
 </main>
 
 <!-- Rigid Terminal Footer -->

@@ -108,7 +108,8 @@
       "offers": {
         "@type": "Offer",
         "price": "0",
-        "priceCurrency": "USD"
+        "priceCurrency": "USD",
+        "availability": "https://schema.org/InStock"
       },
       "author": {
         "@id": "https://trustnodelogic.com/#person"
@@ -119,9 +120,14 @@
       "publisher": {
         "@id": "https://trustnodelogic.com/#organization"
       },
-      "isPartOf": {
-        "@id": "https://trustnodelogic.com/#website"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://trustnodelogic.com/#website"
+        },
+        {
+          "@id": "https://trustnodelogic.com/projects.html#webpage"
+        }
+      ],
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/artistfinder.html#webpage"
       },
@@ -137,17 +143,44 @@
         "Live AI answer engine simulator",
         "Exportable markdown audit reports"
       ],
-      "browserRequirements": "Requires JavaScript. Compatible with all modern browsers.",
+      "browserRequirements": "Requires modern web browser with JavaScript enabled",
       "softwareVersion": "2.0",
       "inLanguage": "en-US",
-      "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "4.9",
-        "ratingCount": "48",
-        "reviewCount": "48",
-        "bestRating": "5",
-        "worstRating": "1"
-      }
+      "screenshot": "https://trustnodelogic.com/assets/images/projects/artist-finder.webp",
+      "isAccessibleForFree": true,
+      "datePublished": "2026-06-01",
+      "dateModified": "2026-12-24",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Search Engine Optimization & GEO",
+          "url": "https://en.wikipedia.org/wiki/Search_engine_optimization",
+          "sameAs": "https://www.wikidata.org/wiki/Q180711"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Knowledge Graph",
+          "url": "https://en.wikipedia.org/wiki/Knowledge_graph",
+          "sameAs": "https://www.wikidata.org/wiki/Q33002955"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Music Industry",
+          "url": "https://en.wikipedia.org/wiki/Music_industry",
+          "sameAs": "https://www.wikidata.org/wiki/Q230711"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://trustnodelogic.com/pillar-medoid.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/centroidgeo.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/source-medoid.html#article"
+        }
+      ]
     },
     {
       "@type": "Person",
@@ -166,7 +199,13 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/about.html#webpage"
       },
-      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#person-image",
+        "url": "https://trustnodelogic.com/bio-avatar.jpg",
+        "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+        "caption": "Justin Ray (JRAY / loserdub)"
+      },
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
         "Author of HPS-1.0",
@@ -343,7 +382,15 @@
         "TNL"
       ],
       "url": "https://trustnodelogic.com/",
-      "logo": "https://trustnodelogic.com/favicon.png",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
       "foundingDate": "2024-08-24",
       "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
@@ -389,7 +436,7 @@
     {
       "@type": "WebSite",
       "@id": "https://trustnodelogic.com/#website",
-      "url": "https://trustnodelogic.com",
+      "url": "https://trustnodelogic.com/",
       "name": "Trust Node Logic | Pioneer of Hybrid AI Music Production",
       "description": "Official hub of Justin Ray (JRAY / loserdub), pioneer of the Hybrid AI Music Production methodology, creative technologist, and founder of r/hybridproduction.",
       "author": {
@@ -1435,6 +1482,8 @@
   .breadcrumb [aria-current="page"] { color: var(--text-muted, #9ca3af); }
   .breadcrumb span[aria-hidden] { color: var(--line, #1e2233); font-size: 13px; }
 </style>
+<meta property="og:image:alt" content="Free AI Music Visibility Checker · Discoverability by JRAY">
+<meta name="twitter:site" content="@TheInnerVision">
 </head>
 <body>
 
@@ -1469,7 +1518,7 @@
   <!-- ============ HERO / INTRO ============ -->
   <section class="hero" id="hero">
     <div class="wrap">
-      <p class="eyebrow">AI Discoverability Audit &middot; Trust Node Logic Field Tool</p>
+      <p class="eyebrow">Free AI Music Visibility Checker &amp; GEO Audit &middot; Trust Node Logic Field Tool</p>
       <h1>Your fans are asking AI who to listen to. Are you on the list?</h1>
       <p class="lede">ChatGPT, Perplexity, and Google AI Overviews are quietly becoming the new radio. People describe a sound, a vibe, a genre, and the AI names artists. The artists it names are not always the best, or even the most popular. They are simply the ones the machine can actually find. This 12-question scan tells you exactly where you stand, and what to fix.</p>
 
@@ -1706,6 +1755,15 @@
     </div>
   </section>
 
+
+  <nav data-tnl-medoid-links="true" aria-label="Connected Medoid Nodes" style="max-width:960px;margin:28px auto;padding:16px 18px;border-top:1px solid rgba(255,255,255,0.12);">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#9CA3AF;margin-bottom:10px;">[ CONNECTED MEDOID NODES · GEO & MEDOIDS ]</div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a href="./pillar-medoid.html" style="display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid rgba(255,255,255,0.14);background:#121417;color:#EAEAEA;text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;"><span style="color:#FF9F1C;" aria-hidden="true">&#8594;</span> What Is a Pillar Medoid?</a>
+      <a href="./source-medoid.html" style="display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid rgba(255,255,255,0.14);background:#121417;color:#EAEAEA;text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;"><span style="color:#FF9F1C;" aria-hidden="true">&#8594;</span> Source Medoids & Knowledge Graphs</a>
+      <a href="./projects.html" style="display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid rgba(255,255,255,0.14);background:#121417;color:#EAEAEA;text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;"><span style="color:#FF9F1C;" aria-hidden="true">&#8594;</span> All 11 Browser Audio Tools & DSP Lab</a>
+    </div>
+  </nav>
 </main>
 
 <footer>

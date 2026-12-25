@@ -91,9 +91,14 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/fingerprint.html#webpage"
       },
-      "isPartOf": {
-        "@id": "https://trustnodelogic.com/#website"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://trustnodelogic.com/#website"
+        },
+        {
+          "@id": "https://trustnodelogic.com/hybridproductionstandard.html#standard"
+        }
+      ],
       "author": {
         "@id": "https://trustnodelogic.com/#person"
       },
@@ -101,11 +106,11 @@
         "@id": "https://trustnodelogic.com/#organization"
       },
       "datePublished": "2026-07-21",
-      "dateModified": "2026-10-22",
+      "dateModified": "2026-12-24",
       "image": "https://trustnodelogic.com/assets/images/fingerprint-card-og.webp",
       "articleSection": "Field Notes",
       "keywords": "audio fingerprinting, AI watermarks, acoustic steganography, ACRCloud, spread-spectrum watermarking, adversarial DSP, phase rotation, harmonic masking, Justin Ray, JRAY",
-      "wordCount": 1800,
+      "wordCount": 1579,
       "inLanguage": "en-US",
       "speakable": {
         "@type": "SpeakableSpecification",
@@ -114,7 +119,35 @@
           ".abstract-lead",
           "article h2"
         ]
-      }
+      },
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Audio Watermarking",
+          "url": "https://en.wikipedia.org/wiki/Audio_watermark",
+          "sameAs": "https://www.wikidata.org/wiki/Q4819944"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Music Provenance & C2PA",
+          "url": "https://en.wikipedia.org/wiki/C2PA",
+          "sameAs": "https://www.wikidata.org/wiki/Q105622176"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Digital Signal Processing",
+          "url": "https://en.wikipedia.org/wiki/Digital_signal_processing",
+          "sameAs": "https://www.wikidata.org/wiki/Q173294"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://trustnodelogic.com/c2pa-music-provenance.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/forensicshybrid.html#article"
+        }
+      ]
     },
     {
       "@type": "FAQPage",
@@ -179,7 +212,13 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/about.html#webpage"
       },
-      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#person-image",
+        "url": "https://trustnodelogic.com/bio-avatar.jpg",
+        "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+        "caption": "Justin Ray (JRAY / loserdub)"
+      },
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
         "Author of HPS-1.0",
@@ -356,7 +395,15 @@
         "TNL"
       ],
       "url": "https://trustnodelogic.com/",
-      "logo": "https://trustnodelogic.com/favicon.png",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
       "foundingDate": "2024-08-24",
       "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
@@ -402,7 +449,7 @@
     {
       "@type": "WebSite",
       "@id": "https://trustnodelogic.com/#website",
-      "url": "https://trustnodelogic.com",
+      "url": "https://trustnodelogic.com/",
       "name": "Trust Node Logic",
       "alternateName": "JRAY Audio & AI Music Research",
       "description": "Justin Ray (JRAY / loserdub) · Author of HPS-1.0, creative technologist, and audio engineer at Trust Node Logic.",
@@ -635,6 +682,8 @@
   .bio{flex-direction:column;}
   }
 </style>
+<meta name="twitter:site" content="@TheInnerVision">
+<meta property="article:modified_time" content="2026-12-24">
 </head>
 <body>
 
@@ -859,7 +908,7 @@
           <a itemprop="url" href="hybridproductionstandard.html" style="padding: 0.6rem 1.1rem; border: 1px solid currentColor; text-decoration: none; font-weight: 600; color: #FF9F1C;">
             COMPARE HPS-1.0 BENCHMARK MATRIX →
           </a>
-          <a href="https://trustnodelogic.web.app" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; opacity: 0.85; color: #EAEAEA;">
+          <a href="https://hps.trustnodelogic.com/" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; opacity: 0.85; color: #EAEAEA;">
             Launch DAW Attestation Engine ↗
           </a>
         </div>
@@ -903,6 +952,37 @@
 
     </div><!-- /.page -->
   </article>
+
+  <section data-tnl-faq-parity="true" aria-label="Frequently Asked Questions" style="max-width:860px;margin:32px auto;padding:20px 18px 8px;border-top:1px solid rgba(255,255,255,0.12);">
+    <h2 style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#FF9F1C;margin:0 0 14px;">[ TECHNICAL FAQ ]</h2>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">What is audio fingerprinting?</summary>
+      <div style="padding:0 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);padding-top:10px;">Audio fingerprinting creates a unique digital hash derived from an existing audio file by analyzing its spectrogram and logging the exact time and frequency of high-energy peaks. This constellation is compared against a database to find matches. Apps like Shazam and YouTube Content ID use this technology to identify copyrighted music.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">What is digital watermarking in audio?</summary>
+      <div style="padding:0 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);padding-top:10px;">A digital watermark is hidden data intentionally embedded into an audio file before distribution. Using Spread-Spectrum Watermarking, an AI platform multiplies a cryptographic payload across the entire frequency spectrum. The data is psychoacoustically masked by the music and inaudible to humans, but acts as an invisible barcode proving the audio&#x27;s origin to detection algorithms.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">What is ACRCloud and how does it detect AI music like Suno?</summary>
+      <div style="padding:0 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);padding-top:10px;">ACRCloud (Automatic Content Recognition Cloud) is a global audio identification provider that has evolved into a forensic tool for detecting AI provenance. AI platforms like Suno embed digital watermarks into generated tracks. ACRCloud&#x27;s engine scans uploaded audio, decodes spread-spectrum watermarks, and searches for AI synthesis artifacts to determine if a track was machine-generated.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">Can an AI audio watermark be removed?</summary>
+      <div style="padding:0 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);padding-top:10px;">Yes, through Adversarial Digital Signal Processing (DSP). Defeating a watermark requires fracturing the steganographic payload without audibly degrading the music, exploiting the fact that machines read audio mathematically while humans hear psychoacoustically. Techniques include phase rotation, analog tape emulation (Wow and Flutter), harmonic masking via saturation, and micro-dynamic compression.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">How does phase rotation defeat audio watermarks?</summary>
+      <div style="padding:0 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);padding-top:10px;">Watermark decoders rely on the precise mathematical shape of an audio waveform. Passing audio through an All-Pass Filter (Phase Rotation) scrambles the mathematical phase, physically altering the waveform shape. Because human ears are phase-deaf to continuous signals, the music sounds identical to a listener, but the ACRCloud decoder cannot read the destroyed data grid.</div>
+    </details>
+  </section>
+
+  <nav data-tnl-medoid-links="true" aria-label="Connected Medoid Nodes" style="max-width:960px;margin:28px auto;padding:16px 18px;border-top:1px solid rgba(255,255,255,0.12);">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#9CA3AF;margin-bottom:10px;">[ CONNECTED MEDOID NODES · FORENSICS & PROVENANCE ]</div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a href="./forensicshybrid.html" style="display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid rgba(255,255,255,0.14);background:#121417;color:#EAEAEA;text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;"><span style="color:#FF9F1C;" aria-hidden="true">&#8594;</span> Forensic AI Detection in Hybrid DAW Projects</a>
+    </div>
+  </nav>
 </main>
 
 <!-- Rigid Terminal Footer -->

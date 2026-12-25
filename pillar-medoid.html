@@ -59,7 +59,13 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/about.html#webpage"
       },
-      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#person-image",
+        "url": "https://trustnodelogic.com/bio-avatar.jpg",
+        "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+        "caption": "Justin Ray (JRAY / loserdub)"
+      },
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
         "Author of HPS-1.0",
@@ -236,7 +242,15 @@
         "TNL"
       ],
       "url": "https://trustnodelogic.com/",
-      "logo": "https://trustnodelogic.com/favicon.png",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
       "foundingDate": "2024-08-24",
       "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
@@ -368,7 +382,7 @@
         "@id": "https://trustnodelogic.com/#organization"
       },
       "datePublished": "2026-12-16T00:00:00-05:00",
-      "dateModified": "2026-12-20T09:21:00-05:00",
+      "dateModified": "2026-12-24",
       "proficiencyLevel": "Expert",
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/pillar-medoid.html#webpage"
@@ -386,6 +400,22 @@
           "@type": "DefinedTerm",
           "name": "Hybrid Production Standard (HPS-1.0)",
           "url": "https://trustnodelogic.com/hybridproductionstandard.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Pillar Medoid",
+          "url": "https://trustnodelogic.com/pillar-medoid.html#pillar-medoid"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Knowledge Graph",
+          "url": "https://en.wikipedia.org/wiki/Knowledge_graph",
+          "sameAs": "https://www.wikidata.org/wiki/Q33002955"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Latent Space",
+          "sameAs": "https://www.wikidata.org/wiki/Q59777702"
         }
       ],
       "mentions": [
@@ -422,6 +452,12 @@
           "@type": "Thing",
           "name": "Generative engine optimization",
           "alternateName": "GEO"
+        },
+        {
+          "@id": "https://trustnodelogic.com/source-medoid.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/centroidgeo.html#article"
         }
       ],
       "keywords": [
@@ -464,6 +500,64 @@
           "@type": "CreativeWork",
           "name": "Aggarwal et al. (2024). GEO: Generative Engine Optimization",
           "url": "https://arxiv.org/abs/2311.09735"
+        }
+      ],
+      "isPartOf": {
+        "@id": "https://trustnodelogic.com/#website"
+      },
+      "wordCount": 1259,
+      "hasPart": [
+        {
+          "@id": "https://trustnodelogic.com/source-medoid.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/centroidgeo.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/markov-chains.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/services.html#webpage"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "main p:first-of-type"
+        ]
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://trustnodelogic.com/pillar-medoid.html#faq",
+      "isPartOf": {
+        "@id": "https://trustnodelogic.com/pillar-medoid.html#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is the difference between a medoid and a centroid?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A centroid is a mathematical average point that may not correspond to any real item, while a medoid is an actual member inside the cluster with the minimum average distance to all others."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What makes a medoid a Pillar Medoid in Creative Technology?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A Pillar Medoid is both mathematically central to its topic cluster and clear enough to serve as an understandable editorial prototype for human readers and AI retrieval systems."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do Pillar Medoids apply to AI music provenance?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Anchored documents like HPS-1.0 serve as concrete reference points that pull related articles on C2PA, copyright, and DAW verification into one coherent semantic neighborhood."
+          }
         }
       ]
     }
@@ -595,6 +689,7 @@ li{margin-bottom:14px}li::marker{color:var(--a)}ol{padding-left:24px}.sources{fo
 @media(max-width:970px){header .bar>nav{display:none}details{display:block}summary{cursor:pointer}details nav{position:absolute;right:0;left:0;padding:25px;background:#121417;border-bottom:1px solid #444;flex-direction:column}nav{gap:14px}.by,.tag{font-size:10px}body{font-size:17px}}
 </style></head><body id="top">
 <header><div class="bar"><a class="logo" href="https://trustnodelogic.com/"> <span>▪</span> TRUSTNODELOGIC</a><nav><a href="https://trustnodelogic.com/">Home</a><a href="https://trustnodelogic.com/field-notes.html">Field Notes</a><a href="https://trustnodelogic.com/music.html">Music</a><a href="https://trustnodelogic.com/projects.html">Projects</a><a href="https://trustnodelogic.com/about.html">About</a><a href="https://trustnodelogic.com/what-is-hybrid.html">What is Hybrid</a><a href="https://trustnodelogic.com/services.html">Services</a><a href="https://trustnodelogic.com/contact.html">Contact</a></nav><details><summary>Menu</summary><nav><a href="https://trustnodelogic.com/">Home</a><a href="https://trustnodelogic.com/field-notes.html">Field Notes</a><a href="https://trustnodelogic.com/music.html">Music</a><a href="https://trustnodelogic.com/projects.html">Projects</a><a href="https://trustnodelogic.com/about.html">About</a><a href="https://trustnodelogic.com/what-is-hybrid.html">What is Hybrid</a><a href="https://trustnodelogic.com/services.html">Services</a><a href="https://trustnodelogic.com/contact.html">Contact</a></nav></details></div></header>
+<div role="navigation" aria-label="Breadcrumb" style="max-width:760px;margin:14px auto 0;padding:0 24px;display:flex;align-items:center;justify-content:flex-start;gap:8px;position:static;background:transparent;border:none;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.08em;text-transform:uppercase;color:#9CA3AF;"><a href="/" style="color:#9CA3AF;text-decoration:none;flex:0 0 auto;margin:0;padding:0;">Home</a><span aria-hidden="true">/</span><a href="./field-notes.html" style="color:#9CA3AF;text-decoration:none;flex:0 0 auto;margin:0;padding:0;">Field Notes</a><span aria-hidden="true">/</span><span aria-current="page" style="color:#EAEAEA;">Pillar Medoid</span></div>
 <main><article>
 <div class="intro">
 <div class="tag"><a href="https://trustnodelogic.com/field-notes.html">Field Notes</a> &nbsp; // &nbsp; Creative Technology</div>
@@ -651,14 +746,30 @@ li{margin-bottom:14px}li::marker{color:var(--a)}ol{padding-left:24px}.sources{fo
 <div class="triad-links">
 <a href="https://hps.trustnodelogic.com/" target="_blank" rel="noopener noreferrer">Open HPS Attestation Engine ↗</a>
 <a href="https://github.com/Loserdub/HPS-1.0-Hybrid-Production-Standard" target="_blank" rel="noopener noreferrer">HPS-1.0 Spec on GitHub ↗</a>
-<a href="https://trustnodelogic.web.app" target="_blank" rel="noopener noreferrer">DAW Attestation Web App ↗</a>
+<a href="https://hps.trustnodelogic.com/" target="_blank" rel="noopener noreferrer">DAW Attestation Web App ↗</a>
 <a href="https://trustnodelogic.com/source-medoid.html">Source Medoids: Dual-Cluster Synthesis →</a>
 <a href="https://trustnodelogic.com/centroidgeo.html">Centroid Tracking for GEO →</a>
 <a href="https://trustnodelogic.com/contact.html">Discuss HPS Implementation →</a>
 </div>
 </aside>
 <aside class="bio"><a href="https://trustnodelogic.com/about.html">Justin Ray</a> (JRAY) is a creative technologist, audio engineer, and founder of Trust Node Logic, where he authored the <a href="https://trustnodelogic.com/hybridproductionstandard.html">Hybrid Production Standard (HPS-1.0)</a>. His Pillar Medoid methodology anchors cluster clarity inside <a href="https://trustnodelogic.com/source-medoid.html">Source Medoid</a> cross-domain synthesis and <a href="https://trustnodelogic.com/centroidgeo.html">Centroid GEO</a> Knowledge Graph engineering.</aside>
-<a class="tag" href="https://trustnodelogic.com/field-notes.html">← All Field Notes</a></div></article></main>
+<a class="tag" href="https://trustnodelogic.com/field-notes.html">← All Field Notes</a></div></article>
+  <section data-tnl-faq-parity="true" aria-label="Frequently Asked Questions" style="max-width:860px;margin:32px auto;padding:20px 18px 8px;border-top:1px solid rgba(255,255,255,0.12);">
+    <h2 style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#FF9F1C;margin:0 0 14px;">[ TECHNICAL FAQ ]</h2>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">What is the difference between a medoid and a centroid?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">A centroid is a mathematical average point that may not correspond to any real item, while a medoid is an actual member inside the cluster with the minimum average distance to all others.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">What makes a medoid a Pillar Medoid in Creative Technology?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">A Pillar Medoid is both mathematically central to its topic cluster and clear enough to serve as an understandable editorial prototype for human readers and AI retrieval systems.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">How do Pillar Medoids apply to AI music provenance?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Anchored documents like HPS-1.0 serve as concrete reference points that pull related articles on C2PA, copyright, and DAW verification into one coherent semantic neighborhood.</div>
+    </details>
+  </section>
+</main>
 
 <footer><div class="bar">© 2026 Justin Ray (JRAY). All rights reserved.<nav><a href="https://trustnodelogic.com/">Home</a><a href="https://trustnodelogic.com/field-notes.html">Field Notes</a><a href="https://trustnodelogic.com/music.html">Music</a><a href="https://trustnodelogic.com/projects.html">Projects</a><a href="https://trustnodelogic.com/about.html">About</a><a href="https://trustnodelogic.com/what-is-hybrid.html">What is Hybrid</a><a href="https://trustnodelogic.com/services.html">Services</a><a href="https://trustnodelogic.com/contact.html">Contact</a></nav><a href="#top">↑ Top</a></div></footer>
 <script>

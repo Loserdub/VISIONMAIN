@@ -110,9 +110,14 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/hps5axes.html#webpage"
       },
-      "isPartOf": {
-        "@id": "https://trustnodelogic.com/#website"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://trustnodelogic.com/#website"
+        },
+        {
+          "@id": "https://trustnodelogic.com/hybridproductionstandard.html#standard"
+        }
+      ],
       "author": {
         "@id": "https://trustnodelogic.com/#person"
       },
@@ -120,7 +125,7 @@
         "@id": "https://trustnodelogic.com/#organization"
       },
       "datePublished": "2026-10-21",
-      "dateModified": "2026-10-21",
+      "dateModified": "2026-12-24",
       "image": "https://trustnodelogic.com/assets/images/hps-card-og.webp",
       "inLanguage": "en-US",
       "keywords": [
@@ -152,6 +157,23 @@
         {
           "@type": "DefinedTerm",
           "name": "AI Music Forensics"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Hybrid Production Standard (HPS-1.0)",
+          "url": "https://trustnodelogic.com/hybridproductionstandard.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Music Provenance & C2PA",
+          "url": "https://en.wikipedia.org/wiki/C2PA",
+          "sameAs": "https://www.wikidata.org/wiki/Q105622176"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Music Copyright",
+          "url": "https://en.wikipedia.org/wiki/Copyright",
+          "sameAs": "https://www.wikidata.org/wiki/Q1297822"
         }
       ],
       "mentions": [
@@ -168,6 +190,12 @@
           "@type": "Legislation",
           "name": "Regulation (EU) 2024/1689, Article 50",
           "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
+        },
+        {
+          "@id": "https://trustnodelogic.com/hps-engine.html#softwareapplication"
+        },
+        {
+          "@id": "https://trustnodelogic.com/whyhpsdoc.html#article"
         }
       ],
       "citation": [
@@ -220,7 +248,16 @@
           "name": "Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 50",
           "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj"
         }
-      ]
+      ],
+      "wordCount": 3007,
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "main p:first-of-type"
+        ]
+      },
+      "articleSection": "Music Provenance & HPS-1.0"
     },
     {
       "@type": "DefinedTermSet",
@@ -328,7 +365,13 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/about.html#webpage"
       },
-      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#person-image",
+        "url": "https://trustnodelogic.com/bio-avatar.jpg",
+        "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+        "caption": "Justin Ray (JRAY / loserdub)"
+      },
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
         "Author of HPS-1.0",
@@ -505,7 +548,15 @@
         "TNL"
       ],
       "url": "https://trustnodelogic.com/",
-      "logo": "https://trustnodelogic.com/favicon.png",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
       "foundingDate": "2024-08-24",
       "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
@@ -540,7 +591,7 @@
     {
       "@type": "WebSite",
       "@id": "https://trustnodelogic.com/#website",
-      "url": "https://trustnodelogic.com",
+      "url": "https://trustnodelogic.com/",
       "name": "Trust Node Logic",
       "alternateName": "JRAY Audio & AI Music Research",
       "description": "Justin Ray (JRAY / loserdub) · Author of HPS-1.0, creator of MIXR Studio, and founder of Trust Node Logic.",
@@ -1078,6 +1129,8 @@
     * { transition: none !important; scroll-behavior: auto; }
   }
 </style>
+<meta property="og:image:alt" content="5 HPS-1.0 Scoring Axes for Song Forensics · Trust Node Logic">
+<meta name="twitter:site" content="@TheInnerVision">
 </head>
 <body>
 
@@ -1557,7 +1610,7 @@
     <li id="ref-4">U.S. Copyright Office. <em>Copyright and Artificial Intelligence, Part 2: Copyrightability</em> (January 2025). <a href="https://www.copyright.gov/ai/" rel="noopener">copyright.gov/ai</a></li>
     <li id="ref-5">Copyright Alliance. <em>Summary of the USCO Copyright and AI Report; Part 2: Copyrightability.</em> <a href="https://copyrightalliance.org/ai-report-part-2-copyrightability/" rel="noopener">copyrightalliance.org</a></li>
     <li id="ref-6">Hogan Lovells. <em>US Copyright Office issues report on copyrightability of AI-assisted and generated works.</em> <a href="https://www.hoganlovells.com/en/publications/us-copyright-office-issues-report-on-copyrightability-of-ai-assisted-and-generated-works" rel="noopener">hoganlovells.com</a></li>
-    <li id="ref-7">Trust Node Logic. <em>HPS-1.0 DAW Attestation Engine.</em> <a href="https://trustnodelogic.web.app" rel="noopener">HPS Attestation Engine</a></li>
+    <li id="ref-7">Trust Node Logic. <em>HPS-1.0 DAW Attestation Engine.</em> <a href="https://hps.trustnodelogic.com/" rel="noopener">HPS Attestation Engine</a></li>
     <li id="ref-8">Cooley. <em>EU AI Act: Transparency Obligations Take Effect 2 August 2026</em> (August 2026). <a href="https://www.cooley.com/news/insight/2026/2026-08-03-eu-ai-act-transparency-obligations-take-effect-2-august-2026" rel="noopener">cooley.com</a></li>
     <li id="ref-9">European Union. <em>Regulation (EU) 2024/1689 (Artificial Intelligence Act), Article 50.</em> <a href="https://eur-lex.europa.eu/eli/reg/2024/1689/oj" rel="noopener">eur-lex.europa.eu</a></li>
   </ol>
@@ -1622,7 +1675,7 @@
       <a class="btn-secondary" href="./hps-engine.html">
         <span>HPS Engine Architecture Guide →</span>
       </a>
-      <a class="btn-secondary" href="https://trustnodelogic.web.app" target="_blank" rel="noopener noreferrer">
+      <a class="btn-secondary" href="https://hps.trustnodelogic.com/" target="_blank" rel="noopener noreferrer">
         <span>Scan Project in Attestation Engine ↗</span>
       </a>
     </div>
@@ -1647,6 +1700,33 @@
   </div>
 
 </article>
+
+  <section data-tnl-faq-parity="true" aria-label="Frequently Asked Questions" style="max-width:860px;margin:32px auto;padding:20px 18px 8px;border-top:1px solid rgba(255,255,255,0.12);">
+    <h2 style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#FF9F1C;margin:0 0 14px;">[ TECHNICAL FAQ ]</h2>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">Who authored the Hybrid Production Standard?</summary>
+      <div style="padding:0 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);padding-top:10px;">Justin Ray (JRAY / loserdub) authored HPS-1.0 and maintains the specification and attestation tooling through Trust Node Logic.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">Does AI mastering make a song AI-generated under HPS-1.0?</summary>
+      <div style="padding:0 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);padding-top:10px;">No. Post-Production receives its own isolated score. Assistive or algorithmic mastering alters only Axis 5. A track whose composition, tracking, arrangement, and acoustic sources are human qualifies as Tier X1 (Human-Led Hybrid), preserving human authorship claims.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">Which HPS-1.0 axes matter most for copyright registration?</summary>
+      <div style="padding:0 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);padding-top:10px;">Origination and Performance carry the primary legal weight under U.S. Copyright Office guidelines. Protectable human authorship requires sufficient human creative control over expression, melody, lyrics, and execution rather than unguided prompt generation.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">How does HPS-1.0 bind scoring claims to audio files?</summary>
+      <div style="padding:0 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);padding-top:10px;">HPS-1.0 computes a SHA-256 cryptographic hash over decoded raw PCM audio essence, ignoring container tags, and signs the manifest with an Ed25519 keypair for tamper-evident provenance across DDEX ERN 4.3 and C2PA metadata.</div>
+    </details>
+  </section>
+
+  <nav data-tnl-medoid-links="true" aria-label="Connected Medoid Nodes" style="max-width:960px;margin:28px auto;padding:16px 18px;border-top:1px solid rgba(255,255,255,0.12);">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#9CA3AF;margin-bottom:10px;">[ CONNECTED MEDOID NODES · FORENSICS & PROVENANCE ]</div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a href="./forensicshybrid.html" style="display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid rgba(255,255,255,0.14);background:#121417;color:#EAEAEA;text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;"><span style="color:#FF9F1C;" aria-hidden="true">&#8594;</span> Forensic AI Detection in Hybrid DAW Projects</a>
+    </div>
+  </nav>
 </main>
 
 <!-- Rigid Terminal Footer -->

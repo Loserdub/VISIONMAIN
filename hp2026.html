@@ -558,9 +558,14 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/hp2026.html#webpage"
       },
-      "isPartOf": {
-        "@id": "https://trustnodelogic.com/#website"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://trustnodelogic.com/#website"
+        },
+        {
+          "@id": "https://trustnodelogic.com/hybridproductionstandard.html#standard"
+        }
+      ],
       "author": {
         "@id": "https://trustnodelogic.com/#person"
       },
@@ -568,9 +573,54 @@
         "@id": "https://trustnodelogic.com/#organization"
       },
       "datePublished": "2026-08-09",
-      "dateModified": "2026-10-22",
+      "dateModified": "2026-12-24",
       "image": "https://trustnodelogic.com/assets/images/hp2026-card-og.webp",
-      "inLanguage": "en-US"
+      "inLanguage": "en-US",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Music Provenance & C2PA",
+          "url": "https://en.wikipedia.org/wiki/C2PA",
+          "sameAs": "https://www.wikidata.org/wiki/Q105622176"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Music Copyright",
+          "url": "https://en.wikipedia.org/wiki/Copyright",
+          "sameAs": "https://www.wikidata.org/wiki/Q1297822"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Music Industry",
+          "url": "https://en.wikipedia.org/wiki/Music_industry",
+          "sameAs": "https://www.wikidata.org/wiki/Q230711"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://trustnodelogic.com/oct2026aireport.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/hybridproductionstandard.html#standard"
+        }
+      ],
+      "wordCount": 2169,
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "main p:first-of-type"
+        ]
+      },
+      "articleSection": "Music Provenance & HPS-1.0",
+      "keywords": [
+        "AI music industry 2026",
+        "trust signal chain",
+        "DDEX AI disclosure",
+        "EU AI Act music",
+        "hybrid production provenance",
+        "HPS-1.0"
+      ]
     },
     {
       "@type": "Person",
@@ -589,7 +639,13 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/about.html#webpage"
       },
-      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#person-image",
+        "url": "https://trustnodelogic.com/bio-avatar.jpg",
+        "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+        "caption": "Justin Ray (JRAY / loserdub)"
+      },
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
         "Author of HPS-1.0",
@@ -766,7 +822,15 @@
         "TNL"
       ],
       "url": "https://trustnodelogic.com/",
-      "logo": "https://trustnodelogic.com/favicon.png",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
       "foundingDate": "2024-08-24",
       "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
@@ -812,7 +876,7 @@
     {
       "@type": "WebSite",
       "@id": "https://trustnodelogic.com/#website",
-      "url": "https://trustnodelogic.com",
+      "url": "https://trustnodelogic.com/",
       "name": "Trust Node Logic | Author of HPS-1.0",
       "description": "Official hub of Justin Ray (JRAY / loserdub), author of HPS-1.0, creative technologist, and founder of r/hybridproduction.",
       "author": {
@@ -822,10 +886,48 @@
         "@id": "https://trustnodelogic.com/#organization"
       },
       "inLanguage": "en-US"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://trustnodelogic.com/hp2026.html#faq",
+      "isPartOf": {
+        "@id": "https://trustnodelogic.com/hp2026.html#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Why did binary human-or-AI labels break down in 2026?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Courts, the EU AI Act, and DDEX frameworks increasingly evaluate degree and role of AI use across composition, performance, and post-production rather than a single yes-or-no checkbox."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the trust signal chain in music distribution?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It links verified DAW session evidence, cryptographic essence hashes, structured DDEX disclosures, and platform verification signals from studio export through royalty settlement."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can independent artists prove process without exposing raw sessions publicly?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Using client-side tools like the HPS Attestation Engine, artists hash raw PCM and DAW metadata locally and share signed evidence reports while keeping private project files on their device."
+          }
+        }
+      ]
     }
   ]
 }
 </script>
+<meta property="og:image:alt" content="The Trust Signal Chain (2026) · Trust Node Logic">
+<meta name="twitter:site" content="@TheInnerVision">
+<meta name="twitter:creator" content="@TheInnerVision">
+<meta property="article:modified_time" content="2026-12-24">
+<meta property="article:author" content="https://trustnodelogic.com/about.html">
 </head>
 <body>
 <div aria-hidden="true" class="bg-texture"></div>
@@ -1142,7 +1244,7 @@
 <p>Hybrid production started as a description of how records actually get made: some human, some machine, mixed on purpose. In 2026, a Munich court, the EU AI Act, the DDEX standard, three streaming platforms, and the Recording Academy converged on the same structure without coordinating with each other. Not was it AI. How much, disclosed how, and provable how. That's not a compromise position anymore. That's the compliance requirement, the eligibility rule, and the thing still standing after the novelty spikes fade.</p>
 <p class="pull-quote">The future of this industry was never going to be human versus machine. It was always going to be who can show their work.</p>
 <div class="cta-row">
-<a class="btn-cta" href="https://trustnodelogic.web.app" rel="noopener" target="_blank">EXPLORE THE DAW ATTESTATION ENGINE →</a>
+<a class="btn-cta" href="https://hps.trustnodelogic.com/" rel="noopener" target="_blank">EXPLORE THE DAW ATTESTATION ENGINE →</a>
 <a class="link-quiet" href="https://github.com/Loserdub/HPS-1.0-Hybrid-Production-Standard" rel="noopener" target="_blank">View the HPS-1.0 spec on GitHub</a>
 </div>
 </section>
@@ -1161,7 +1263,7 @@
     <a itemprop="url" href="hybridproductionstandard.html" style="padding: 0.6rem 1.1rem; border: 1px solid currentColor; text-decoration: none; font-weight: 600; color: #FF9F1C;">
       VIEW HPS-1.0 EU AI ACT COMPLIANCE MATRIX →
     </a>
-    <a href="https://trustnodelogic.web.app" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; opacity: 0.85; color: #EAEAEA;">
+    <a href="https://hps.trustnodelogic.com/" target="_blank" rel="noopener noreferrer" style="text-decoration: underline; opacity: 0.85; color: #EAEAEA;">
       HPS Attestation Engine ↗
     </a>
   </div>
@@ -1239,6 +1341,22 @@
  </section>
 
 </article>
+
+  <section data-tnl-faq-parity="true" aria-label="Frequently Asked Questions" style="max-width:860px;margin:32px auto;padding:20px 18px 8px;border-top:1px solid rgba(255,255,255,0.12);">
+    <h2 style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#FF9F1C;margin:0 0 14px;">[ TECHNICAL FAQ ]</h2>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">Why did binary human-or-AI labels break down in 2026?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Courts, the EU AI Act, and DDEX frameworks increasingly evaluate degree and role of AI use across composition, performance, and post-production rather than a single yes-or-no checkbox.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">What is the trust signal chain in music distribution?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">It links verified DAW session evidence, cryptographic essence hashes, structured DDEX disclosures, and platform verification signals from studio export through royalty settlement.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">How can independent artists prove process without exposing raw sessions publicly?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Using client-side tools like the HPS Attestation Engine, artists hash raw PCM and DAW metadata locally and share signed evidence reports while keeping private project files on their device.</div>
+    </details>
+  </section>
 </main>
 <!-- Rigid Terminal Footer -->
 <footer class="w-full bg-[#0B0C0E] border-t border-white/10 py-8 mt-auto z-20 relative">

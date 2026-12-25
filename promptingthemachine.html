@@ -88,9 +88,14 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/promptingthemachine.html#webpage"
       },
-      "isPartOf": {
-        "@id": "https://trustnodelogic.com/#website"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://trustnodelogic.com/#website"
+        },
+        {
+          "@id": "https://trustnodelogic.com/what-is-hybrid.html#article"
+        }
+      ],
       "author": {
         "@id": "https://trustnodelogic.com/#person"
       },
@@ -98,9 +103,51 @@
         "@id": "https://trustnodelogic.com/#organization"
       },
       "datePublished": "2026-07-26",
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-24",
       "image": "https://trustnodelogic.com/assets/images/machine-promptcard-og.webp",
-      "inLanguage": "en-US"
+      "inLanguage": "en-US",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Hybrid AI Music Production",
+          "url": "https://trustnodelogic.com/what-is-hybrid.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Generative Artificial Intelligence",
+          "url": "https://en.wikipedia.org/wiki/Generative_artificial_intelligence",
+          "sameAs": "https://www.wikidata.org/wiki/Q116972040"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Latent Space",
+          "sameAs": "https://www.wikidata.org/wiki/Q59777702"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://trustnodelogic.com/suno6.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/markov-chains.html#article"
+        }
+      ],
+      "wordCount": 2421,
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "main p:first-of-type"
+        ]
+      },
+      "articleSection": "Hybrid AI Music Production",
+      "keywords": [
+        "how AI music hears prompts",
+        "diffusion music models",
+        "Suno prompt engineering",
+        "Udio style sliders",
+        "audio latent tokenization"
+      ]
     },
     {
       "@type": "Person",
@@ -119,7 +166,13 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/about.html#webpage"
       },
-      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#person-image",
+        "url": "https://trustnodelogic.com/bio-avatar.jpg",
+        "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+        "caption": "Justin Ray (JRAY / loserdub)"
+      },
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
         "Author of HPS-1.0",
@@ -296,7 +349,15 @@
         "TNL"
       ],
       "url": "https://trustnodelogic.com/",
-      "logo": "https://trustnodelogic.com/favicon.png",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
       "foundingDate": "2024-08-24",
       "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
@@ -342,7 +403,7 @@
     {
       "@type": "WebSite",
       "@id": "https://trustnodelogic.com/#website",
-      "url": "https://trustnodelogic.com",
+      "url": "https://trustnodelogic.com/",
       "name": "Trust Node Logic | Pioneer of Hybrid AI Music Production",
       "description": "Official hub of Justin Ray (JRAY / loserdub), pioneer of the Hybrid AI Music Production methodology, creative technologist, and founder of r/hybridproduction.",
       "author": {
@@ -352,6 +413,39 @@
         "@id": "https://trustnodelogic.com/#organization"
       },
       "inLanguage": "en-US"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://trustnodelogic.com/promptingthemachine.html#faq",
+      "isPartOf": {
+        "@id": "https://trustnodelogic.com/promptingthemachine.html#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do diffusion-based AI music models interpret text prompts?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tokenized text conditions iterative denoising steps in acoustic latent space, sculpting spectral texture and arrangement patterns from noise rather than retrieving stored songs."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What do creative sliders like variety or style influence actually control?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "They shift classifier-free guidance strength and sampling diversity, trading strict adherence to prompt tags against exploratory timbral and structural variation."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why should prompting be treated as an iterative studio session?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Treating outputs as raw material for inspection, stem edits, and DAW refinement produces far stronger musical coherence than relying on single-shot lottery generations."
+          }
+        }
+      ]
     }
   ]
 }
@@ -861,6 +955,13 @@
  footer.site-footer nav a{font-size:12.5px; color:var(--text-dim);}
  footer.site-footer nav a:hover{color:var(--blue);}
 </style>
+<meta property="og:image:alt" content="Prompting the Machine: How AI Hears · Trust Node Logic">
+<meta name="twitter:site" content="@TheInnerVision">
+<meta name="twitter:creator" content="@TheInnerVision">
+<meta property="article:published_time" content="2026-07-26">
+<meta property="article:modified_time" content="2026-12-24">
+<meta property="article:author" content="https://trustnodelogic.com/about.html">
+<meta property="article:section" content="Hybrid AI Music Production">
 </head>
 <body>
 <!-- Brutalist Sticky Header -->
@@ -1211,6 +1312,22 @@
 </nav>
 </div>
 </footer>
+
+  <section data-tnl-faq-parity="true" aria-label="Frequently Asked Questions" style="max-width:860px;margin:32px auto;padding:20px 18px 8px;border-top:1px solid rgba(255,255,255,0.12);">
+    <h2 style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#FF9F1C;margin:0 0 14px;">[ TECHNICAL FAQ ]</h2>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">How do diffusion-based AI music models interpret text prompts?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Tokenized text conditions iterative denoising steps in acoustic latent space, sculpting spectral texture and arrangement patterns from noise rather than retrieving stored songs.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">What do creative sliders like variety or style influence actually control?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">They shift classifier-free guidance strength and sampling diversity, trading strict adherence to prompt tags against exploratory timbral and structural variation.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">Why should prompting be treated as an iterative studio session?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Treating outputs as raw material for inspection, stem edits, and DAW refinement produces far stronger musical coherence than relying on single-shot lottery generations.</div>
+    </details>
+  </section>
 </main>
 <script>
  // Prompt anatomy widget

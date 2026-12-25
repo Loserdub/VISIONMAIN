@@ -95,9 +95,14 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/Suno101.html#webpage"
       },
-      "isPartOf": {
-        "@id": "https://trustnodelogic.com/#website"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://trustnodelogic.com/#website"
+        },
+        {
+          "@id": "https://trustnodelogic.com/what-is-hybrid.html#article"
+        }
+      ],
       "author": {
         "@id": "https://trustnodelogic.com/#person"
       },
@@ -105,9 +110,53 @@
         "@id": "https://trustnodelogic.com/#organization"
       },
       "datePublished": "2026-07-21",
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-24",
       "image": "https://trustnodelogic.com/assets/images/tnl-default-og.webp",
-      "inLanguage": "en-US"
+      "inLanguage": "en-US",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Hybrid AI Music Production",
+          "url": "https://trustnodelogic.com/what-is-hybrid.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Generative Artificial Intelligence",
+          "url": "https://en.wikipedia.org/wiki/Generative_artificial_intelligence",
+          "sameAs": "https://www.wikidata.org/wiki/Q116972040"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Digital Audio Workstation",
+          "url": "https://en.wikipedia.org/wiki/Digital_audio_workstation",
+          "sameAs": "https://www.wikidata.org/wiki/Q11425"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://trustnodelogic.com/suno6.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/promptingthemachine.html#article"
+        }
+      ],
+      "wordCount": 1050,
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "main p:first-of-type"
+        ]
+      },
+      "articleSection": "Hybrid AI Music Production",
+      "keywords": [
+        "Suno AI prompting",
+        "structural meta-tags",
+        "generative AI music workflow",
+        "hybrid DAW post-production",
+        "AI music prompt formula",
+        "stem separation"
+      ]
     },
     {
       "@type": "Person",
@@ -126,7 +175,13 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/about.html#webpage"
       },
-      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#person-image",
+        "url": "https://trustnodelogic.com/bio-avatar.jpg",
+        "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+        "caption": "Justin Ray (JRAY / loserdub)"
+      },
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
         "Author of HPS-1.0",
@@ -303,7 +358,15 @@
         "TNL"
       ],
       "url": "https://trustnodelogic.com/",
-      "logo": "https://trustnodelogic.com/favicon.png",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
       "foundingDate": "2024-08-24",
       "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
@@ -349,7 +412,7 @@
     {
       "@type": "WebSite",
       "@id": "https://trustnodelogic.com/#website",
-      "url": "https://trustnodelogic.com",
+      "url": "https://trustnodelogic.com/",
       "name": "Trust Node Logic | Pioneer of Hybrid AI Music Production",
       "description": "Official hub of Justin Ray (JRAY / loserdub), pioneer of the Hybrid AI Music Production methodology, creative technologist, and founder of r/hybridproduction.",
       "author": {
@@ -359,6 +422,39 @@
         "@id": "https://trustnodelogic.com/#organization"
       },
       "inLanguage": "en-US"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://trustnodelogic.com/Suno101.html#faq",
+      "isPartOf": {
+        "@id": "https://trustnodelogic.com/Suno101.html#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "How do structural meta-tags control Suno AI arrangements?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Bracketed meta-tags such as verse, pre-chorus, chorus, bridge, and instrumental break guide the generator toward clear song sections instead of unstructured looping output."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why does prompt architecture matter more than long adjectives?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Concise, ordered prompt formulas separate genre anchors, instrumentation, tempo, and vocal character so the model prioritizes core sonic traits without conflicting token weights."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How should producers finish Suno generations inside a DAW?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Treat raw generations as starting stems: separate vocals and instruments, clean high-frequency artifacts, tighten timing and dynamics in a traditional DAW, and document the workflow."
+          }
+        }
+      ]
     }
   ]
 }
@@ -489,6 +585,13 @@
       text-transform: uppercase;
     }
   </style>
+<meta property="og:image:alt" content="Suno 101: Mastering Generation · Trust Node Logic">
+<meta name="twitter:site" content="@TheInnerVision">
+<meta name="twitter:creator" content="@TheInnerVision">
+<meta property="article:published_time" content="2026-07-21">
+<meta property="article:modified_time" content="2026-12-24">
+<meta property="article:author" content="https://trustnodelogic.com/about.html">
+<meta property="article:section" content="Hybrid AI Music Production">
 </head>
 <body class="bg-[#0B0C0E] text-[#EAEAEA] antialiased selection:bg-[#FF9F1C] selection:text-black font-sans min-h-screen flex flex-col">
 
@@ -806,7 +909,7 @@ I'm burning down the house to find the flame!
           <a href="./what-is-hybrid.html" class="text-[#A1A1AA] underline hover:text-[#FF9F1C] transition-colors">
             What Is Hybrid Production? →
           </a>
-          <a href="https://trustnodelogic.web.app" target="_blank" rel="noopener noreferrer" class="text-[#A1A1AA] underline hover:text-[#FF9F1C] transition-colors">
+          <a href="https://hps.trustnodelogic.com/" target="_blank" rel="noopener noreferrer" class="text-[#A1A1AA] underline hover:text-[#FF9F1C] transition-colors">
             Web App Mirror ↗
           </a>
         </div>
@@ -866,7 +969,23 @@ I'm burning down the house to find the flame!
       </section>
 
     </div>
-  </main>
+  
+  <section data-tnl-faq-parity="true" aria-label="Frequently Asked Questions" style="max-width:860px;margin:32px auto;padding:20px 18px 8px;border-top:1px solid rgba(255,255,255,0.12);">
+    <h2 style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#FF9F1C;margin:0 0 14px;">[ TECHNICAL FAQ ]</h2>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">How do structural meta-tags control Suno AI arrangements?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Bracketed meta-tags such as verse, pre-chorus, chorus, bridge, and instrumental break guide the generator toward clear song sections instead of unstructured looping output.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">Why does prompt architecture matter more than long adjectives?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Concise, ordered prompt formulas separate genre anchors, instrumentation, tempo, and vocal character so the model prioritizes core sonic traits without conflicting token weights.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">How should producers finish Suno generations inside a DAW?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Treat raw generations as starting stems: separate vocals and instruments, clean high-frequency artifacts, tighten timing and dynamics in a traditional DAW, and document the workflow.</div>
+    </details>
+  </section>
+</main>
 
   <!-- Rigid Terminal Footer -->
   <footer class="w-full bg-[#0B0C0E] border-t border-white/10 py-8 mt-auto z-20 relative">

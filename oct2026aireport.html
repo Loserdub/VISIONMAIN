@@ -110,7 +110,7 @@
         "@id": "https://trustnodelogic.com/#organization"
       },
       "datePublished": "2026-10-19",
-      "dateModified": "2026-10-19",
+      "dateModified": "2026-12-24",
       "image": "https://trustnodelogic.com/assets/images/oct2026rpt.webp",
       "inLanguage": "en-US",
       "keywords": [
@@ -135,8 +135,63 @@
         "EU AI Act Article 50",
         "Streaming fraud",
         "Hybrid AI Music Production",
-        "HPS-1.0"
-      ]
+        "HPS-1.0",
+        {
+          "@type": "DefinedTerm",
+          "name": "Music Industry",
+          "url": "https://en.wikipedia.org/wiki/Music_industry",
+          "sameAs": "https://www.wikidata.org/wiki/Q230711"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Music Copyright",
+          "url": "https://en.wikipedia.org/wiki/Copyright",
+          "sameAs": "https://www.wikidata.org/wiki/Q1297822"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Generative Artificial Intelligence",
+          "url": "https://en.wikipedia.org/wiki/Generative_artificial_intelligence",
+          "sameAs": "https://www.wikidata.org/wiki/Q116972040"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://trustnodelogic.com/independentecon2027.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/saturation.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/hybridproductionstandard.html#standard"
+        }
+      ],
+      "wordCount": 1879,
+      "hasPart": [
+        {
+          "@id": "https://trustnodelogic.com/independentecon2027.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/musicindustryforecast.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/saturation.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/songstructure.html#article"
+        },
+        {
+          "@id": "https://trustnodelogic.com/lastnewgenre.html#article"
+        }
+      ],
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "main p:first-of-type"
+        ]
+      },
+      "articleSection": "Music Industry Economics & Culture"
     },
     {
       "@type": "FAQPage",
@@ -185,7 +240,13 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/about.html#webpage"
       },
-      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#person-image",
+        "url": "https://trustnodelogic.com/bio-avatar.jpg",
+        "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+        "caption": "Justin Ray (JRAY / loserdub)"
+      },
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
         "Author of HPS-1.0",
@@ -362,7 +423,15 @@
         "TNL"
       ],
       "url": "https://trustnodelogic.com/",
-      "logo": "https://trustnodelogic.com/favicon.png",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
       "foundingDate": "2024-08-24",
       "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
@@ -397,7 +466,7 @@
     {
       "@type": "WebSite",
       "@id": "https://trustnodelogic.com/#website",
-      "url": "https://trustnodelogic.com",
+      "url": "https://trustnodelogic.com/",
       "name": "Trust Node Logic",
       "alternateName": "JRAY Audio & AI Music Research",
       "description": "Justin Ray (JRAY / loserdub) · Pioneer of Hybrid AI Music Production, author of HPS-1.0, creator of MIXR Studio.",
@@ -760,6 +829,11 @@
     * { transition: none !important; scroll-behavior: auto; }
   }
 </style>
+<meta name="twitter:site" content="@TheInnerVision">
+<meta property="article:published_time" content="2026-10-19">
+<meta property="article:modified_time" content="2026-12-24">
+<meta property="article:author" content="https://trustnodelogic.com/about.html">
+<meta property="article:section" content="Music Industry Economics &amp; Culture">
 </head>
 <body>
 
@@ -1023,7 +1097,7 @@
         <tr>
           <td>Verifiable Human &amp; Hybrid Metadata</td>
           <td>Spotify, YouTube Music, and Apple Music prioritize releases with complete creative disclosure.</td>
-          <td>Embed DDEX AI Credits and maintain cryptographically signed DAW sessions via <a href="./c2pa-music-provenance.html">C2PA music provenance</a> and <a href="https://trustnodelogic.web.app">HPS-1.0 attestation</a>.</td>
+          <td>Embed DDEX AI Credits and maintain cryptographically signed DAW sessions via <a href="./c2pa-music-provenance.html">C2PA music provenance</a> and <a href="https://hps.trustnodelogic.com/">HPS-1.0 attestation</a>.</td>
         </tr>
         <tr>
           <td>Informed Rights Management</td>
@@ -1151,6 +1225,25 @@
   </section>
 
 </article>
+
+  <section data-tnl-faq-parity="true" aria-label="Frequently Asked Questions" style="max-width:860px;margin:32px auto;padding:20px 18px 8px;border-top:1px solid rgba(255,255,255,0.12);">
+    <h2 style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#FF9F1C;margin:0 0 14px;">[ TECHNICAL FAQ ]</h2>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">Is AI music taking over streaming listening?</summary>
+      <div style="padding:0 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);padding-top:10px;">No. Fully AI tracks account for 1 to 3% of streams on Deezer, and Deezer found up to 85% of those streams were fraudulent in 2025.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">Which labels license AI music generators?</summary>
+      <div style="padding:0 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);padding-top:10px;">Warner licenses Suno and Udio, Universal licenses Udio, and BMG and Believe license Suno. Universal and Sony are still suing Suno.</div>
+    </details>
+  </section>
+
+  <nav data-tnl-medoid-links="true" aria-label="Connected Medoid Nodes" style="max-width:960px;margin:28px auto;padding:16px 18px;border-top:1px solid rgba(255,255,255,0.12);">
+    <div style="font-family:'JetBrains Mono',monospace;font-size:10px;letter-spacing:0.16em;text-transform:uppercase;color:#9CA3AF;margin-bottom:10px;">[ CONNECTED MEDOID NODES · MUSIC ECONOMICS ]</div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;">
+      <a href="./independentecon2027.html" style="display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border:1px solid rgba(255,255,255,0.14);background:#121417;color:#EAEAEA;text-decoration:none;font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.06em;"><span style="color:#FF9F1C;" aria-hidden="true">&#8594;</span> Independent Artist Economics 2026: Splits & Ads</a>
+    </div>
+  </nav>
 </main>
 
 <!-- Rigid Terminal Footer -->

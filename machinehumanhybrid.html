@@ -87,9 +87,14 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/machinehumanhybrid.html#webpage"
       },
-      "isPartOf": {
-        "@id": "https://trustnodelogic.com/#website"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://trustnodelogic.com/#website"
+        },
+        {
+          "@id": "https://trustnodelogic.com/what-is-hybrid.html#article"
+        }
+      ],
       "author": {
         "@id": "https://trustnodelogic.com/#person"
       },
@@ -97,9 +102,52 @@
         "@id": "https://trustnodelogic.com/#organization"
       },
       "datePublished": "2026-05-06",
-      "dateModified": "2026-10-17",
+      "dateModified": "2026-12-24",
       "image": "https://trustnodelogic.com/assets/images/tnl-default-og.webp",
-      "inLanguage": "en-US"
+      "inLanguage": "en-US",
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Hybrid AI Music Production",
+          "url": "https://trustnodelogic.com/what-is-hybrid.html"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Audio Engineering",
+          "url": "https://en.wikipedia.org/wiki/Audio_engineering",
+          "sameAs": "https://www.wikidata.org/wiki/Q654390"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Generative Artificial Intelligence",
+          "url": "https://en.wikipedia.org/wiki/Generative_artificial_intelligence",
+          "sameAs": "https://www.wikidata.org/wiki/Q116972040"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://trustnodelogic.com/hybridproductionstandard.html#standard"
+        },
+        {
+          "@id": "https://trustnodelogic.com/futureofhybrid.html#article"
+        }
+      ],
+      "wordCount": 1802,
+      "speakable": {
+        "@type": "SpeakableSpecification",
+        "cssSelector": [
+          "h1",
+          "main p:first-of-type"
+        ]
+      },
+      "articleSection": "Hybrid AI Music Production",
+      "keywords": [
+        "AI music copyright authorship",
+        "human-in-the-loop music production",
+        "prompt vs authorship",
+        "DAW round-trip workflow",
+        "USCO AI copyright"
+      ]
     },
     {
       "@type": "Person",
@@ -118,7 +166,13 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/about.html#webpage"
       },
-      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#person-image",
+        "url": "https://trustnodelogic.com/bio-avatar.jpg",
+        "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+        "caption": "Justin Ray (JRAY / loserdub)"
+      },
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
         "Author of HPS-1.0",
@@ -295,7 +349,15 @@
         "TNL"
       ],
       "url": "https://trustnodelogic.com/",
-      "logo": "https://trustnodelogic.com/favicon.png",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
       "foundingDate": "2024-08-24",
       "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
@@ -341,7 +403,7 @@
     {
       "@type": "WebSite",
       "@id": "https://trustnodelogic.com/#website",
-      "url": "https://trustnodelogic.com",
+      "url": "https://trustnodelogic.com/",
       "name": "Trust Node Logic | Pioneer of Hybrid AI Music Production",
       "description": "Official hub of Justin Ray (JRAY / loserdub), pioneer of the Hybrid AI Music Production methodology, creative technologist, and founder of r/hybridproduction.",
       "author": {
@@ -351,6 +413,39 @@
         "@id": "https://trustnodelogic.com/#organization"
       },
       "inLanguage": "en-US"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://trustnodelogic.com/machinehumanhybrid.html#faq",
+      "isPartOf": {
+        "@id": "https://trustnodelogic.com/machinehumanhybrid.html#webpage"
+      },
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is writing a text prompt enough to establish human copyright authorship?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Current copyright guidance treats text prompts alone like brief instructions rather than expressive authorship over the resulting waveform or melody."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is basic post-processing alone insufficient for full authorship claims?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Light EQ, normalization, or format conversion changes signal polish without adding original creative selection, arrangement, or expressive performance."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the round-trip hybrid production workflow?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The producer originates core motifs or arrangements, uses AI selectively for exploration or textures, retracks or rebuilds parts inside a DAW, and maintains creative control from start to finish."
+          }
+        }
+      ]
     }
   ]
 }
@@ -1042,7 +1137,14 @@
 </style>
 <link href="/sitemap.xml" rel="sitemap" type="application/xml"/>
 <link href="/llms.txt" rel="alternate" title="AI LLM Knowledge Graph Manifest" type="text/plain"/>
-</link></head>
+</link><meta property="og:image:alt" content="Machine vs. Human: Authorship in AI · Trust Node Logic">
+<meta name="twitter:site" content="@TheInnerVision">
+<meta name="twitter:creator" content="@TheInnerVision">
+<meta property="article:published_time" content="2026-05-06">
+<meta property="article:modified_time" content="2026-12-24">
+<meta property="article:author" content="https://trustnodelogic.com/about.html">
+<meta property="article:section" content="Hybrid AI Music Production">
+</head>
 <body>
 <!-- Brutalist Sticky Header -->
   <header class="sticky top-0 left-0 right-0 z-50 bg-[#0B0C0E]/95 backdrop-blur-md border-b border-white/10 py-3.5">
@@ -1395,6 +1497,24 @@
         <a class="text-[#A1A1AA] hover:text-white" href="/">TRUST NODE LOGIC</a>
       </div>
     </div>
+  </section>
+
+  
+  <p style="max-width:860px;margin:20px auto 0;padding:0 18px;font-family:'JetBrains Mono',monospace;font-size:11px;color:#A1A1AA;letter-spacing:0.06em;">Authored by <a href="./about.html" style="color:#EAEAEA;text-decoration:none;border-bottom:1px solid #FF9F1C;">Justin Ray</a> · Author of HPS-1.0 · Trust Node Logic</p>
+<section data-tnl-faq-parity="true" aria-label="Frequently Asked Questions" style="max-width:860px;margin:32px auto;padding:20px 18px 8px;border-top:1px solid rgba(255,255,255,0.12);">
+    <h2 style="font-family:'JetBrains Mono',monospace;font-size:11px;letter-spacing:0.16em;text-transform:uppercase;color:#FF9F1C;margin:0 0 14px;">[ TECHNICAL FAQ ]</h2>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">Is writing a text prompt enough to establish human copyright authorship?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">No. Current copyright guidance treats text prompts alone like brief instructions rather than expressive authorship over the resulting waveform or melody.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">Why is basic post-processing alone insufficient for full authorship claims?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">Light EQ, normalization, or format conversion changes signal polish without adding original creative selection, arrangement, or expressive performance.</div>
+    </details>
+    <details style="border:1px solid rgba(255,255,255,0.12);background:#121417;margin-bottom:8px;">
+      <summary style="cursor:pointer;padding:12px 14px;font-family:'JetBrains Mono',monospace;font-size:12px;font-weight:600;color:#EAEAEA;list-style:none;">What is the round-trip hybrid production workflow?</summary>
+      <div style="padding:10px 14px 14px;font-size:13.5px;line-height:1.65;color:#D4D4D8;border-top:1px solid rgba(255,255,255,0.08);">The producer originates core motifs or arrangements, uses AI selectively for exploration or textures, retracks or rebuilds parts inside a DAW, and maintains creative control from start to finish.</div>
+    </details>
   </section>
 </main>
 

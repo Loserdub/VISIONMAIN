@@ -41,9 +41,14 @@
       "url": "https://trustnodelogic.com/artists.html",
       "name": "Artist Roster · le vide, Flawed Future & disarray",
       "description": "Explore le vide, Flawed Future and disarray, three East Lansing recording aliases. Hear their tracks and find shared credits with loserdub and VISION.",
-      "isPartOf": {
-        "@id": "https://trustnodelogic.com/#website"
-      },
+      "isPartOf": [
+        {
+          "@id": "https://trustnodelogic.com/#website"
+        },
+        {
+          "@id": "https://trustnodelogic.com/music.html#webpage"
+        }
+      ],
       "breadcrumb": {
         "@id": "https://trustnodelogic.com/artists.html#breadcrumb"
       },
@@ -51,7 +56,7 @@
       "image": "https://trustnodelogic.com/assets/images/music-card-og.webp",
       "headline": "Artist roster for le vide, Flawed Future and disarray",
       "datePublished": "2026-11-17",
-      "dateModified": "2026-11-17",
+      "dateModified": "2026-12-24",
       "mainEntityOfPage": "https://trustnodelogic.com/artists.html",
       "author": {
         "@id": "https://trustnodelogic.com/#person"
@@ -61,7 +66,29 @@
       },
       "mainEntity": {
         "@id": "https://trustnodelogic.com/artists.html#roster"
-      }
+      },
+      "about": [
+        {
+          "@type": "DefinedTerm",
+          "name": "Electronic Music Production",
+          "url": "https://en.wikipedia.org/wiki/Electronic_music",
+          "sameAs": "https://www.wikidata.org/wiki/Q9778"
+        },
+        {
+          "@type": "DefinedTerm",
+          "name": "Music Industry",
+          "url": "https://en.wikipedia.org/wiki/Music_industry",
+          "sameAs": "https://www.wikidata.org/wiki/Q230711"
+        }
+      ],
+      "mentions": [
+        {
+          "@id": "https://trustnodelogic.com/music.html#webpage"
+        },
+        {
+          "@id": "https://trustnodelogic.com/loserdub.html#webpage"
+        }
+      ]
     },
     {
       "@type": "BreadcrumbList",
@@ -214,7 +241,13 @@
       "mainEntityOfPage": {
         "@id": "https://trustnodelogic.com/about.html#webpage"
       },
-      "image": "https://trustnodelogic.com/bio-avatar.jpg",
+      "image": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#person-image",
+        "url": "https://trustnodelogic.com/bio-avatar.jpg",
+        "contentUrl": "https://trustnodelogic.com/bio-avatar.jpg",
+        "caption": "Justin Ray (JRAY / loserdub)"
+      },
       "email": "mailto:trustnodelogic@gmail.com",
       "jobTitle": [
         "Author of HPS-1.0",
@@ -391,7 +424,15 @@
         "TNL"
       ],
       "url": "https://trustnodelogic.com/",
-      "logo": "https://trustnodelogic.com/favicon.png",
+      "logo": {
+        "@type": "ImageObject",
+        "@id": "https://trustnodelogic.com/#logo",
+        "url": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "contentUrl": "https://trustnodelogic.com/assets/images/tnl-logo-512.png",
+        "width": 512,
+        "height": 512,
+        "caption": "Trust Node Logic"
+      },
       "foundingDate": "2024-08-24",
       "email": "mailto:trustnodelogic@gmail.com",
       "founder": {
@@ -426,7 +467,7 @@
     {
       "@type": "WebSite",
       "@id": "https://trustnodelogic.com/#website",
-      "url": "https://trustnodelogic.com",
+      "url": "https://trustnodelogic.com/",
       "name": "Trust Node Logic",
       "description": "Independent music, audio engineering and hybrid production research.",
       "author": {
@@ -453,6 +494,8 @@
 <noscript><link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
 <link href="/llms.txt" rel="alternate" title="AI LLM Knowledge Graph Manifest" type="text/plain"/>
 <link rel="stylesheet" href="./assets/record-label.css?v=f8846d22">
+<meta name="twitter:site" content="@TheInnerVision">
+<meta name="twitter:creator" content="@TheInnerVision">
 </head>
 <body class="bg-[#0B0C0E] text-[#EAEAEA] antialiased overflow-x-hidden record-site selection:bg-[#FF9F1C] selection:text-black font-sans min-h-screen flex flex-col">
 
@@ -531,7 +574,7 @@ TNL // MUSIC
     </header>
     <div class="artist-wall" id="roster">
       <article class="roster-profile" id="levide" aria-labelledby="levide-name">
-        <div class="artist-print"><img src="./assets/images/records/le-vide.webp" width="300" height="300" decoding="async" alt=""></div>
+        <div class="artist-print"><img src="./assets/images/records/le-vide.webp" width="300" height="300" decoding="async" alt="le vide alias artwork on Trust Node Logic artist roster"></div>
         <div class="profile-copy">
           <span class="catalog-label">Ambient / downtempo</span>
           <h2 class="project-name" id="levide-name">le vide</h2>
@@ -540,7 +583,7 @@ TNL // MUSIC
         </div>
       </article>
       <article class="roster-profile" id="flawedfuture" aria-labelledby="flawedfuture-name">
-        <div class="artist-print"><img src="./assets/images/records/flawed-future.webp" width="320" height="320" decoding="async" alt=""></div>
+        <div class="artist-print"><img src="./assets/images/records/flawed-future.webp" width="320" height="320" decoding="async" alt="Flawed Future alias artwork on Trust Node Logic artist roster"></div>
         <div class="profile-copy">
           <span class="catalog-label">Hardstyle / bass</span>
           <h2 class="project-name" id="flawedfuture-name">Flawed Future</h2>
@@ -549,7 +592,7 @@ TNL // MUSIC
         </div>
       </article>
       <article class="roster-profile" id="disarray" aria-labelledby="disarray-name">
-        <div class="artist-print"><img src="./assets/images/records/disarray.webp" width="320" height="320" decoding="async" alt=""></div>
+        <div class="artist-print"><img src="./assets/images/records/disarray.webp" width="320" height="320" decoding="async" alt="disarray alias artwork on Trust Node Logic artist roster"></div>
         <div class="profile-copy">
           <span class="catalog-label">Alternative / noise rock</span>
           <h2 class="project-name" id="disarray-name">disarray</h2>
