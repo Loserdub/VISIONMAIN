@@ -24,9 +24,12 @@
 }
 
 @layer base {
-  /* Strict 0px border-radius rule across ALL elements */
-  *, *::before, *::after {
+  /* Strict 0px border-radius rule across ALL elements (explicit opt-out for .tnl-pill filter controls) */
+  *:not(.tnl-pill), *:not(.tnl-pill)::before, *:not(.tnl-pill)::after {
     border-radius: 0px !important;
+  }
+  .tnl-pill {
+    border-radius: 9999px !important;
   }
 
   :root {
