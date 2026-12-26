@@ -9,7 +9,7 @@
 <meta name="description" content="Get in touch with Justin Ray for hybrid audio production inquiries, technical consulting, press requests, and creative tech collaborations.">
 <meta name="author" content="Justin Ray">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
-<meta name="keywords" content="Hybrid AI Music Production, Justin Ray, JRAY, loserdub, VISION, Trust Node Logic, audio engineering, music producer, C2PA, HPS-1.0">
+<meta name="keywords" content="contact Justin Ray, Trust Node Logic inquiries, HPS-1.0 implementation, hybrid audio production consulting, GEO SEO consulting, East Lansing Michigan audio engineer, creative tech collaboration">
 <meta name="geo.country" content="US">
 <meta name="geo.placename" content="East Lansing, Michigan, USA">
 <meta name="geo.region" content="US-MI">
@@ -360,8 +360,8 @@
       "@type": "WebSite",
       "@id": "https://trustnodelogic.com/#website",
       "url": "https://trustnodelogic.com/",
-      "name": "Trust Node Logic | Pioneer of Hybrid AI Music Production",
-      "description": "Official hub of Justin Ray (JRAY / loserdub), pioneer of the Hybrid AI Music Production methodology, creative technologist, and founder of r/hybridproduction.",
+      "name": "Trust Node Logic | Author of HPS-1.0",
+      "description": "Official hub of Justin Ray (JRAY / loserdub), author of the Hybrid Production Standard (HPS-1.0), creative technologist, and founder of r/hybridproduction.",
       "author": {
         "@id": "https://trustnodelogic.com/#person"
       },
@@ -884,15 +884,17 @@
  })();
  </script>
 
- <!-- Pre-fill Service Inquiry from Query Parameter -->
+ <!-- Pre-fill Service Inquiry from Hash or Query Parameter -->
  <script>
  (function() {
  const params = new URLSearchParams(window.location.search);
- const service = params.get('service');
+ const hashMatch = window.location.hash.match(/^#service=([^&]+)/i);
+ const service = params.get('service') || (hashMatch ? decodeURIComponent(hashMatch[1]) : null);
  if (!service) return;
 
  const serviceMap = {
  'seo-geo-web': 'SEO / GEO Optimization & Web Development',
+ 'music-production': 'Music Production, Mixing & Mastering',
  'creative-consultation': 'Creative Consultation'
  };
 
