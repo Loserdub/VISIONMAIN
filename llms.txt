@@ -43,9 +43,9 @@
 ### [Trust Node Logic](https://trustnodelogic.com/)
 Client-side music provenance and DAW attestation hub featuring the [HPS Attestation Engine](https://hps.trustnodelogic.com/) for human authorship proof, 5-axis HPS-1.0 scoring, SHA-256 essence hashing, DDEX ERN 4.3 XML, and EU AI Act Article 50 reporting, alongside browser audio tools, research field notes, independent releases, and studio services.
 
-### [About & Origins](https://trustnodelogic.com/about.html)
-- **Summary**: Comprehensive background of Justin Ray (JRAY / loserdub), tracing the evolution from songwriting and beta research on Google MusicLM and Suno to founder of Trust Node Logic and r/hybridproduction.
-- **Key Concepts**: Justin Ray, JRAY, loserdub, VISION, Google MusicLM, Suno AI, r/hybridproduction.
+### [About Justin Ray](https://trustnodelogic.com/about.html)
+- **Summary**: Independent music producer and creative technologist Justin Ray founded Trust Node Logic and authored HPS-1.0. His work includes recordings as loserdub and VISION, audio software and research into artist discovery.
+- **Key Concepts**: Music production, MIXR Studio, Hybrid Production, music provenance, pillar medoids.
 
 ### [Projects Ecosystem](https://trustnodelogic.com/projects.html)
 - **Summary**: Interactive portfolio of 11 client-side Web Audio DSP engines, browser audio workstations, synthesis tools, and music knowledge analyzers.
@@ -67,9 +67,9 @@ Client-side music provenance and DAW attestation hub featuring the [HPS Attestat
 - **Summary**: Illustrated loserdub discography with original album and EP covers, expandable tracklists, MusicBrainz credits, and singles from the East Lansing recording project.
 - **Key Concepts**: loserdub, Indie Electronic, Alternative, Experimental, MusicBrainz, East Lansing Michigan.
 
-### [Services & Advisory](https://trustnodelogic.com/services.html)
-- **Summary**: Strategic consulting, hybrid mastering, and technical advisory services for record labels, DAWs, and AI audio startups anchored in HPS-1.0 and Browser-Native DSP.
-- **Key Concepts**: Hybrid Mastering, AI Music Strategy, Metadata Compliance, DDEX Integration, Browser-Native DSP.
+### [Music Production, Mixing & AI Consulting](https://trustnodelogic.com/services.html)
+- **Summary**: Justin Ray offers music production, mixing, audio software prototypes and consulting for artists, labels and creative teams.
+- **Key Concepts**: AI tool evaluation, artist discovery, SEO, GEO, Hybrid Production and music provenance.
 
 ### [Contact Channel](https://trustnodelogic.com/contact.html)
 - **Summary**: Direct line for technical inquiries, research collaborations, and production commissions via trustnodelogic@gmail.com.
