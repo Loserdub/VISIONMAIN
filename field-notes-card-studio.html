@@ -1,0 +1,289 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Field Notes · Social card studio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@600;700&family=Space+Grotesk:wght@700&display=swap">
+<style>
+  * { box-sizing:border-box }
+  body { margin:0; color:#f7f4ed; background:#0d1010; font:16px/1.45 'Space Grotesk',Arial,sans-serif }
+  main { width:min(1280px,92%); margin:0 auto; padding:28px 0 56px }
+  header,.controls,.actions { display:flex; gap:12px; align-items:center; flex-wrap:wrap }
+  header { justify-content:space-between; margin-bottom:22px }
+  h1,h2,p { margin:0 }
+  h1 { font-size:clamp(24px,3.2vw,42px); letter-spacing:-.05em }
+  h2,label,.tag { font:600 13px/1.45 'JetBrains Mono',monospace; text-transform:uppercase; letter-spacing:.055em; color:#ffb048 }
+  textarea { display:block; width:100%; color:inherit; font:700 20px 'Space Grotesk',Arial,sans-serif; resize:vertical; min-height:72px; background:#171c1b; padding:12px 14px; border:1px solid #565b5b; margin-top:6px }
+  .controls > div { flex:auto }
+  button { border:1px solid #636763; color:inherit; background:transparent; cursor:pointer; padding:10px 14px; font:700 14px 'Space Grotesk',Arial,sans-serif }
+  button:hover,button:focus-visible { background:#ffad31; color:#111; border-color:#ffad31 }
+  button:disabled { opacity:.55; cursor:wait }
+  textarea:focus-visible,button:focus-visible { outline:2px solid #ffad31; outline-offset:3px }
+  #grid { display:grid; grid-template-columns:1fr 1fr; gap:34px 26px; margin-top:26px }
+  section { min-width:0 }
+  .actions { margin-top:14px }
+  h2 { margin-right:auto }
+  canvas { width:100%; aspect-ratio:1200/630; display:block; outline:1px solid #ffffff20 }
+  p { color:#b3b9b5; font:14px/1.45 Arial,sans-serif; margin-top:10px }
+  #warning { color:#ffb048 }
+  @media(max-width:870px) { #grid { grid-template-columns:1fr } }
+</style>
+</head>
+<body>
+<main>
+  <header><h1>Field Notes / Social cards</h1><span class="tag">1200 × 630 &nbsp; · &nbsp; PNG</span></header>
+  <div class="controls">
+    <div>
+      <label for="headline">Headline</label>
+      <textarea id="headline" rows="2" spellcheck="true" maxlength="180">Neural Vocals</textarea>
+    </div>
+    <button id="clear">Clear title</button>
+    <button id="example">Load example</button>
+  </div>
+  <p>Each layout fits your title automatically. Press Enter to set a line break. Export a blank base to add your own lettering elsewhere.</p>
+  <p role="status" id="warning"></p>
+  <div id="grid"></div>
+</main>
+<script>
+'use strict';
+const W=1200,H=630, tau=Math.PI*2;
+const ivory='#f5f1e7', black='#101110', gold='#ffab28', mint='#a8efda';
+const makeCanvas=(w=W,h=H)=>Object.assign(document.createElement('canvas'),{width:w,height:h});
+function seeded(seed){
+  return ()=>{seed=(Math.imul(1664525,seed)+1013904223)>>>0;return seed/4294967296};
+}
+function circle(c,x,y,r,color,stroke=0) {
+  c.beginPath(); c.arc(x,y,r,0,tau);
+  if(stroke){c.lineWidth=stroke;c.strokeStyle=color;c.stroke()}else{c.fillStyle=color;c.fill()}
+}
+function line(c,x,y,u,v,color,w=1){
+  c.beginPath();c.moveTo(x,y);c.lineTo(u,v);c.lineWidth=w;c.strokeStyle=color;c.stroke()
+}
+function grain(c,k){
+  const random=seeded(71),im=c.getImageData(0,0,W,H),data=im.data;
+  for(let i=0;i<data.length;i+=4){
+    const v=(random()+random()-1)*k;
+    for(let j=0;j<3;j++)data[i+j]+=v;
+  }
+  c.putImageData(im,0,0);
+}
+function signal(c){
+  const light=c.createRadialGradient(950,320,40,950,320,430);
+  light.addColorStop(0,'#26180d');light.addColorStop(.6,'#140f0a');light.addColorStop(1,'#090a09');
+  c.fillStyle=light;c.fillRect(0,0,W,H);
+  c.save();c.translate(955,310);c.rotate(-.38);
+  c.globalCompositeOperation='lighter';
+  // Each strand follows a different slice through the same twisted loop.
+  for(let j=0;j<=91;j++){
+    const v=j/91,f=v-.5;
+    c.beginPath();
+    for(let n=0;n<=480;n++){
+      const t=n*tau/480;
+      const r=221+61*Math.sin(3*t+1.3)+132*f*Math.cos(2*t-.65);
+      const x=r*Math.cos(t)+45*Math.sin(2*t)+30*f;
+      const y=r*Math.sin(t)+92*f*Math.sin(2*t)+58*Math.cos(2*t);
+      c.lineTo(x,y);
+    }
+    const g=c.createLinearGradient(-260,-180,225,205);
+    g.addColorStop(0,'#ffdf9d');g.addColorStop(.19,'#ff8613');g.addColorStop(.37,'#a3450d');g.addColorStop(.52,'#ffb637');g.addColorStop(.78,'#e96705');g.addColorStop(1,'#ffebbe');
+    c.strokeStyle=g;c.lineWidth=1.25;
+    c.globalAlpha=.42+.24*Math.cos(v*tau)+.22*Math.pow(Math.cos(v*7),8);
+    c.stroke();
+  }
+  c.restore();grain(c,7);
+}
+function pressing(c){
+  const random=seeded(785);
+  c.fillStyle='#eeeae0';c.fillRect(0,0,W,H);
+  c.save();c.translate(1110,318);
+  c.shadowColor='#291c11a0';c.shadowBlur=25;c.shadowOffsetX=-9;c.shadowOffsetY=14;
+  circle(c,0,0,461,'#070807');c.shadowColor='transparent';
+  const g=c.createConicGradient(-2.63,0,0);
+  ['#1c1c1c','#767777','#242627','#090909','#151618','#353737','#171716','#0d0d0d','#1c1c1c','#646466','#1e1f20','#0b0c0c','#1e2021','#404242','#151615','#0d0d0e','#1c1c1c'].forEach((col,i)=>g.addColorStop(i/16,col));
+  circle(c,0,0,458,g);
+  for(let i=157;i<458;i+=1.95){
+    circle(c,0,0,i,'rgba(0,0,0,'+(.36+random()*.42)+')',1.3);
+    circle(c,0,0,i+.84,'rgba(255,251,230,'+(.03+random()*.15)+')',.48);
+  }
+  for(const r of [169,215,278,332,346,396,446,454]){
+    circle(c,0,0,r,'#080808be',5);circle(c,0,0,r+3,'#dddddd45',1)
+  }
+  circle(c,0,0,155,'#0c0c0c');circle(c,0,0,148,'#ff9e13');
+  circle(c,0,0,139,'#151615',1.7);circle(c,0,0,83,'#ec8e08',3);
+  for(let i=0;i<112;i++){
+    c.rotate(tau/112);line(c,0,-132,0,i%8?-127:-117,'#24221d',1.5);
+  }
+  circle(c,0,0,18,'#171613');circle(c,0,0,10,'#e9e5dc');
+  c.restore();grain(c,15);
+}
+function fold(c){
+  const g=c.createLinearGradient(0,0,1100,630);
+  g.addColorStop(0,'#ffc254');g.addColorStop(.74,'#ffa11b');g.addColorStop(1,'#f68905');
+  c.fillStyle=g;c.fillRect(0,0,W,H);
+  const shape=(i,z)=>Array.from({length:4},(_,j)=>{
+    const t=j*tau/4+.02+i*.063;
+    return [994+301*Math.cos(t),510-i*20+138*Math.sin(t)+z];
+  });
+  function panel(points,fill,stroke){
+    c.beginPath();for(const [x,y] of points)c.lineTo(x,y);
+    c.closePath();c.fillStyle=fill;c.fill();c.lineWidth=1;c.strokeStyle=stroke;c.stroke();
+  }
+  for(let i=0;i<21;i++){
+    const s=shape(i,0),b=shape(i,9);
+    const shade=c.createLinearGradient(704,0,1250,0);
+    shade.addColorStop(0,'#3a3b34');shade.addColorStop(.6,'#121311');shade.addColorStop(1,'#090909');
+    panel(b,'#100f0c','#14120d');
+    for(let j=0;j<4;j++){
+      const k=(j+1)%4;
+      panel([s[j],s[k],b[k],b[j]],j%2?'#121210':'#494236','#1e1a13');
+    }
+    panel(s,shade,'#ffb63b');
+    if(i===20){
+      for(let j=1;j<=25;j++){
+        const points=s.map(([x,y])=>[994+(x-994)*j/27,110+(y-110)*j/27]);
+        panel(points,'transparent','#c4873655');
+      }
+    }
+  }
+  grain(c,14);
+}
+function scope(c){
+  c.fillStyle='#091b19';c.fillRect(0,0,W,H);
+  for(let i=0;i<51;i++)line(c,624+i*24,0,624+i*24,630,'#84ae9c28');
+  for(let i=0;i<28;i++)line(c,624,i*24,1200,i*24,'#84ae9c28');
+  function hill(x,w){return Math.exp(-x*x/(w*w))}
+  for(let j=0;j<64;j++){
+    const u=j/63, y=135+u*480;
+    c.beginPath();
+    for(let x=571;x<1260;x+=2){
+      const t=x-915-u*135;
+      const env=hill(t,158);
+      const ripple=(Math.sin(x*.063+u*23)*.24+Math.cos(x*.1-u*14)*.18+Math.cos(x*.23+u*12)*.08);
+      const wave=hill(t+61*Math.sin(u*7),95)*(.64+.29*Math.sin(u*11))+.25*hill(t+160,58);
+      const v=y-(145*wave+env*38*ripple)*(1+.24*Math.cos(u*23));
+      c.lineTo(x,v);
+    }
+    c.lineTo(1260,660);c.lineTo(571,660);c.closePath();
+    c.fillStyle='#091b19';c.fill();
+    c.strokeStyle=j%16===0?'#ffb943':'rgba(181,255,229,'+(.93-.46*u)+')';
+    c.lineWidth=j%16===0?3:1.5;c.stroke();
+  }
+  const fade=c.createLinearGradient(600,0,800,0);fade.addColorStop(0,'#091b19');fade.addColorStop(1,'#091b1900');
+  c.fillStyle=fade;c.fillRect(0,0,W,H);
+  grain(c,9);
+}
+const variants=[
+  ['Signal',signal,ivory,gold],['Pressing',pressing,black,'#b94708'],
+  ['Fold',fold,black,black],['Scope',scope,ivory,mint]
+];
+const input=document.querySelector('#headline'),grid=document.querySelector('#grid');
+const font=(size,mono=false)=>'700 '+size+'px '+(mono?'"JetBrains Mono",Consolas,monospace':'"Space Grotesk",Arial,sans-serif');
+function label(c,text,x,y,color,sz,spacing,mono=false){
+  c.font=font(sz,mono);c.fillStyle=color;c.textBaseline='alphabetic';
+  for(const ch of text){c.fillText(ch,x,y);x+=c.measureText(ch).width+spacing}
+}
+function base([name,paint,ink,accent]){
+  const image=makeCanvas(), c=image.getContext('2d');
+  paint(c);
+  c.strokeStyle=accent;c.lineWidth=2;c.strokeRect(70,65,34,34);
+  c.fillStyle=accent;c.fillRect(81,76,12,12);
+  label(c,'TRUST NODE LOGIC',121,91,ink,25,2.4);
+  line(c,70,550,123,550,accent,4);
+  label(c,'FIELD NOTES',141,558,ink,22,2.4,true);
+  label(c,'/',341,558,accent,22,0,true);
+  label(c,'JUSTIN RAY',379,558,ink,22,2.4,true);
+  return image;
+}
+function fit(c,text){
+  const width=531;
+  const requested=text.trim().split(/\n/).map(s=>s.trim()).filter(Boolean);
+  for(let size=146;size>=26;size--){
+    c.font=font(size);
+    c.letterSpacing=(-size*.058)+'px';
+    // Honor editorial line breaks by shrinking the type before wrapping.
+    const lines=requested.length>1 ? requested : [];
+    if(requested.length===1){
+      let line='';
+      for(const word of requested[0].split(/\s+/)){
+        const next=line?line+' '+word:word;
+        if(line && c.measureText(next).width>width){lines.push(line);line=word}
+        else line=next;
+      }
+      if(line)lines.push(line);
+    }
+    if(lines.length*size<=367 && lines.every(s=>{
+      const m=c.measureText(s);
+      return m.actualBoundingBoxLeft+m.actualBoundingBoxRight<=width;
+    })){
+      return {size,lines};
+    }
+  }
+  return null;
+}
+function render(c,card,text){
+  c.drawImage(card.blank,0,0);
+  if(!text.trim())return true;
+  c.save();
+  const layout=fit(c,text);
+  if(layout){
+    const {size,lines}=layout;
+    c.fillStyle=card.variant[2];c.textBaseline='alphabetic';
+    lines.forEach((s,i)=>{
+      const m=c.measureText(s);
+      const y=310+(i-(lines.length-1)/2)*size*.97+size*.34;
+      c.fillText(s,70+m.actualBoundingBoxLeft,y);
+    });
+  }
+  c.restore();
+  return !!layout;
+}
+function save(canvas,file){
+  canvas.toBlob(blob=>{
+    const url=URL.createObjectURL(blob);
+    const a=document.createElement('a');a.href=url;a.download=file+'.png';a.click();
+    setTimeout(()=>URL.revokeObjectURL(url),30000);
+  },'image/png');
+}
+const cards=variants.map((variant,i)=>{
+  const section=document.createElement('section');
+  const canvas=makeCanvas(),name=variant[0];
+  const actions=document.createElement('div');actions.className='actions';
+  const title=document.createElement('h2');title.textContent='0'+(i+1)+' / '+name;
+  const blank=document.createElement('button');blank.textContent='Blank PNG';
+  const exportCard=document.createElement('button');exportCard.textContent='Save card';
+  blank.disabled=exportCard.disabled=true;
+  const card={canvas,variant,exportCard};
+  blank.onclick=()=>save(card.blank,'field-notes-'+name.toLowerCase()+'-base');
+  exportCard.onclick=()=>save(canvas,'field-notes-'+name.toLowerCase()+'-'+(input.value.trim().toLowerCase().replace(/[^a-z0-9]+/g,'-').slice(0,60)||'base'));
+  actions.append(title,blank,exportCard);section.append(canvas,actions);grid.append(section);
+  return card;
+});
+function redraw(){
+  let ok=true;
+  for(const card of cards){
+    if(!card.blank)continue;
+    card.canvas.setAttribute('aria-label',card.variant[0]+' / Field Notes / '+input.value);
+    const result=render(card.canvas.getContext('2d'),card,input.value);
+    card.exportCard.disabled=!result;
+    ok=ok&&result;
+  }
+  document.getElementById('warning').textContent=ok?'':'Try a shorter title or add a line break within a long word.';
+}
+function initialize(){
+  for(const card of cards){
+    card.blank=base(card.variant);
+  }
+  document.querySelectorAll('section button').forEach(b=>b.disabled=false);
+  redraw();
+}
+document.querySelector('#clear').onclick=()=>{input.value='';redraw();input.focus()};
+document.querySelector('#example').onclick=()=>{input.value='Neural Vocals';redraw()};
+input.addEventListener('input',redraw);
+Promise.allSettled([document.fonts.load(font(120)),document.fonts.load(font(22,true))]).then(initialize);
+</script>
+</body>
+</html>
