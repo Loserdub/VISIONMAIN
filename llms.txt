@@ -78,9 +78,9 @@ Client-side music provenance and DAW attestation hub featuring the [HPS Attestat
 - **Summary**: Central category hub and archive indexing all 30 research papers, technical analyses, prompt engineering guides, and streaming economic reports.
 - **Key Concepts**: Field Notes, Hybrid AI Music Production, HPS-1.0, C2PA Provenance, Multi-Agent DAW Systems.
 
-### [What is Hybrid AI Music? The Production & Provenance Standard](https://trustnodelogic.com/what-is-hybrid.html)
-- **Summary**: Definitive technical standard and guide to hybrid AI music production - combining neural generative audio models, manual DAW retracking, and C2PA provenance.
-- **Key Concepts**: Hybrid AI Music, Hybrid AI Music Production, Production & Provenance Standard, Generative Audio Seeds, DAW Retracking, C2PA Provenance, HPS-1.0.
+### [What Is Hybrid Production?](https://trustnodelogic.com/what-is-hybrid.html)
+- **Summary**: Justin Ray introduces six ways musicians direct a song with AI, from writing a hook to shaping the final mix, and explains how saved sessions document creative choices.
+- **Key Concepts**: Hybrid AI music, hybrid songwriting, instrumental layering, microsampling, spectral splitting, recomposition, mix automation, music provenance, HPS-1.0.
 
 ### [Hybrid Production Standard (HPS-1.0)](https://trustnodelogic.com/hybridproductionstandard.html)
 - **Summary**: The definitive open technical standard, multi-track scoring methodology, and interactive attestation engine for hybrid AI music production. Establishes a 5-axis ontology (Origination, Performance, Curation, Sound Source, Post-Production) scored into deterministic tiers (Tier H, Tier X1-X4, Tier A), exporting DDEX ERN 4.3 XML, C2PA JUMBF assertions, and EU AI Act Article 50 statutory compliance manifests. Includes live browser-based DAW attestation engine at https://hps.trustnodelogic.com/.
