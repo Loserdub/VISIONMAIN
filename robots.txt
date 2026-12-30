@@ -7,11 +7,13 @@ User-agent: Googlebot
 Allow: /
 Allow: /assets/
 Allow: /style.css
+Disallow: /field-notes-*.html
 
 User-agent: Bingbot
 Allow: /
 Allow: /assets/
 Allow: /style.css
+Disallow: /field-notes-*.html
 
 User-agent: OAI-SearchBot
 Allow: /
@@ -56,4 +58,5 @@ User-agent: *
 Allow: /
 Allow: /assets/
 Allow: /style.css
+Disallow: /field-notes-*.html
 
