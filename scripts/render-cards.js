@@ -18,6 +18,7 @@ const styles = {
 
 // Use short cover lines on small social previews. New notes default to their archive title.
 const headlines = {
+  "whocontrolsthemeans": "Who Controls\nthe Means?",
   "source-medoid": "The Source\nMedoid",
   "pillar-medoid": "The Pillar\nMedoid",
   "independentecon2027": "Independent\nArtist\nEconomics",

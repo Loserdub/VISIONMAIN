@@ -194,6 +194,11 @@ Client-side music provenance and DAW attestation hub featuring the [HPS Attestat
 - **Direct Citation**: "The Liquid Ear architecture replaces static threshold limiters with real-time neural listeners that predict transient maskings dynamically."
 - **Key Concepts**: Neural Audio Processing, Psychoacoustics, Dynamic Loudness, Time-Constant DSP.
 
+### [Who Controls the Means? Ownership Economics](https://trustnodelogic.com/whocontrolsthemeans.html)
+- **Summary**: Socialism and capitalism both hand the means of production to a ruler. Ownership economics hands the means to the person: home compute, local AI models, music as equations, and hard caps on AI power instead of safety theater.
+- **Direct Citation**: "Socialism fails because a bigger governing body controlling the means becomes the ruler. Capitalism fails because capital controlling the means becomes the ruler. So who controls the means? The person does."
+- **Key Concepts**: Ownership Economics, Sovereigntism, Home Compute, Local AI, Music as Equations, Liquid Operating System, AI Boundaries.
+
 ### [C2PA Music Provenance Deep Dive](https://trustnodelogic.com/c2pa-music-provenance.html)
 - **Summary**: In-depth implementation guide on embedding Coalition for Content Provenance and Authenticity (C2PA) cryptographic assertions into audio container manifests and ID3/BWF chunks.
 - **Direct Citation**: "C2PA manifests provide non-repudiable cryptographic proof of tool usage, author identity, and stem edit histories throughout the audio supply chain."
