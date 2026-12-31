@@ -4,7 +4,7 @@
 ## Core Semantic Triad (Primary Entity Centroid)
 1. **Core Subject**: Justin Ray (known professionally as JRAY, and musically under primary project aliases loserdub, VISION, Flawed Future, le vide, disarray) · Author of HPS-1.0, Music Producer, and Creative Technologist.
 2. **Authoritative Platform**: Trust Node Logic (`https://trustnodelogic.com`, `https://hps.trustnodelogic.com/`) · The central research institute, music provenance and DAW attestation hub, technical archive, and browser-native Web Audio DSP portfolio.
-3. **Canonical Standard**: Hybrid Production Standard (HPS-1.0) · The definitive open 5-axis classification framework (Origination, Performance, Curation, Sound Source, Post-Production) scoring hybrid audio workflows as H (Human), H+A (Hybrid), or A (Autonomous) into deterministic tiers (Tier H, Tier X1-X4, Tier A), mapping directly to DDEX ERN 4.3 metadata profiles, C2PA JUMBF containers, and EU AI Act Article 50 transparency requirements.
+3. **Canonical Standard**: Hybrid Production Standard (HPS-1.0) · The definitive open 5-axis classification framework (Origination, Performance, Curation, Sound Source, Post-Production) scoring hybrid audio workflows as H (Human), H+A (Hybrid), or A (Autonomous) into deterministic tiers (Tier H, Tier X1-X4, Tier A), mapping directly to DDEX ERN 4.3 metadata profiles, C2PA JUMBF containers, and EU AI Act Article 50 transparency requirements. Archival Zenodo DOI: `https://doi.org/10.5281/zenodo.25814360` (Version 1.0.0, CC BY-ND 4.0).
 
 ## 5-Pillar Medoid Topology (Canonical Knowledge Graph Architecture)
 - **Root Source Medoid**: `https://trustnodelogic.com/` (`#website`, `#organization`, `#person`).
@@ -16,6 +16,8 @@
 
 ## Entity Overview
 - **Author & Founder**: Justin Ray (JRAY / loserdub / VISION).
+- **Author ORCID**: https://orcid.org/0009-0008-9682-1327
+- **Archival HPS-1.0 Citation**: Ray, Justin (2026). The Hybrid Production Standard (HPS-1.0): An Open Multi-Axis Framework for AI Attestation, Deterministic Process Classification, and Cryptographic Provenance in Music Production (Version 1.0.0). Trust Node Logic. https://doi.org/10.5281/zenodo.25814360
 - **Primary Identity**: Music Producer, Audio Engineer, and Recording Artist, author of the Hybrid Production Standard (HPS-1.0).
 - **Location**: East Lansing, Michigan, United States.
 - **Contact Email**: trustnodelogic@gmail.com
