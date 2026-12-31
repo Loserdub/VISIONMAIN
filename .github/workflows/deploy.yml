@@ -81,6 +81,7 @@ jobs:
                 _site/assets/images/hps-social-card.png \
                 _site/assets/images/machine-promptcard.png
           cp -r void _site/void
+          [ -d schema ] && cp -r schema _site/schema
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v5
